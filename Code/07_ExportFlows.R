@@ -71,7 +71,7 @@ for (c in Systems) {
     
     # save data
     write.xlsx(FlowsSummary, file = paste0("Results/Tables/Flows/Flows_",c,".xlsx"),
-               sheetName = mat, append = TRUE, col.names = T, row.names = F)
+               sheetName = mat, append = mat != Materials[1], col.names = T, row.names = F)
     
   }
   message(paste0(format(Sys.time(), "%H:%M:%S"),"\n",

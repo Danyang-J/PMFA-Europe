@@ -26,7 +26,7 @@ water.comp <- c("SurfaceWaterMicro",
 NiceNames <- as.matrix(read.xlsx(paste0("Input/",excel.file), sheetName = "Label"))
 rownames(NiceNames) <- NiceNames[,"Name"]
 
-for (c in Systems) {
+for (c in setdiff(Systems, "EU")) {
   # import input data
   load(paste0("Input/InputReady.Mod2_",c,".Rdata"))
   
@@ -49,7 +49,8 @@ for (c in Systems) {
   # pre-consumer processes
   comp.pre <- c("PrimaryProduction",
                 "RecyclateRepelletizing",
-                "Transport",
+                intersect(c("TransportPrimary", "TransportSecondary", "Transport"),
+                          names(TC.Norm[["PP"]])),
                 "FibreProduction",
                 "NonTextileManufacturing",
                 "TextileManufacturing")
@@ -449,7 +450,7 @@ for (c in Systems) {
   
   ggsave(paste0("EmissionsByProd_",c,".png"),
          plot = save,
-         path = "Results/Graphs/EmissionsByProd/",
+         path = "Results/Graphs/EmissionsbyProd/",
          width = 9.5, height = 6,
          dpi = 500)
   

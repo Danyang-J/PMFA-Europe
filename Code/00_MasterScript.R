@@ -18,7 +18,7 @@ invisible(lapply(
   showWarnings = FALSE
 ))
 
-excel.file <- "20260618_FeedData.xlsx"
+excel.file <- "20261119_FeedData.xlsx"
 
 # source needed functions
 source("Code/functions.needed.R")
@@ -79,10 +79,12 @@ message(paste0("\n\n",format(Sys.time(), "%H:%M:%S"), " Results exported as maps
 
 source("Code/09.2_HeatMap_Polymer.R")
 source("Code/09.2_HeatMap_Product.R")
-source("Code/09.3_Country_MP_MaP_Scatter.R")
+source("Code/09.2_HeatMap_Europe_Product_Polymer.R")
+source("Code/09.3_Country_MaP_MP_MedianGroups.R")
 source("Code/09.3_GDP.R")
 source("Code/09.4_CountryHeterogeneity_ByPolymer.R")
 source("Code/09.4_CountryHeterogeneity_ByProduct.R")
+source("Code/09.4_Environments.R")
 source("Code/09.5_EmissionsByProduct_Countries.R")
 source("Code/09.5_EmissionsByProduct_Europe.R")
 source("Code/09.6_Uncertainty_Bubbles.R")

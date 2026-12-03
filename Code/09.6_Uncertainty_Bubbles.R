@@ -95,24 +95,26 @@ build_country_fullname_map <- function() {
 label_order <- build_label_order()
 country_fullname_map <- build_country_fullname_map()
 
-plot_bubbles_subset <- function(data_mat, sub_set = NULL, y_axis_side = 2) {
+plot_bubbles_subset <- function(data_mat, sub_set = NULL, y_axis_side = 2, paper_layout = FALSE) {
   if (is.null(sub_set)) {
     sub_set <- seq_len(ncol(data_mat))
   }
 
   data_sub <- data_mat[, sub_set, drop = FALSE]
 
-  cex_to_plot <- ((data_sub / max(data_mat, na.rm = TRUE))^(1 / 2)) * 6
+  cex_to_plot <- ((data_sub / max(data_mat, na.rm = TRUE))^(1 / 2)) * (if (paper_layout) 3.6 else 6)
 
   plot(c(1, nrow(data_sub)), c(1, ncol(data_sub)), type = "n",
        xlab = "", ylab = "", axes = FALSE,
-       xlim = c(0.8, nrow(data_sub) + 0.4), ylim = c(1 + 1.5, ncol(data_sub) - 1.5))
+       xlim = if (paper_layout) c(0.55, nrow(data_sub) + 0.80) else c(0.8, nrow(data_sub) + 0.4),
+       ylim = if (paper_layout) c(0.5, ncol(data_sub) + 0.5) else c(2.5, ncol(data_sub) - 1.5),
+       yaxs = if (paper_layout) "i" else "r")
 
-  abline(h = seq_len(ncol(data_sub)), col = "gray95", lwd = 2)
-  abline(v = seq_len(nrow(data_sub)), col = "gray95", lwd = 2)
+  abline(h = seq_len(ncol(data_sub)), col = "gray95", lwd = if (paper_layout) 0.5 else 2)
+  abline(v = seq_len(nrow(data_sub)), col = "gray95", lwd = if (paper_layout) 0.5 else 2)
 
   axis(y_axis_side, seq_len(ncol(data_sub)), colnames(data_sub), las = 2, cex.axis = 1.0)
-  axis(1, seq_len(nrow(data_sub)), rownames(data_sub), las = 1, cex.axis = 1.4, font = 2)
+  axis(1, seq_len(nrow(data_sub)), rownames(data_sub), las = 1, gap.axis = if (paper_layout) -1 else NA_real_, cex.axis = if (paper_layout) 1.13 else 1.4, font = 2)
   box()
   my_palette <- colorRampPalette(c("firebrick4", "tomato", "darkorange",
                                    "gold", "chartreuse3", "forestgreen"))(9)
@@ -149,14 +151,12 @@ plot_bubbles_subset <- function(data_mat, sub_set = NULL, y_axis_side = 2) {
 
   for (mat_i in seq_len(nrow(data_sub))) {
     for (comp_i in seq_len(ncol(data_sub))) {
-      themat <- rownames(data_sub)[mat_i]
-      thecomp <- colnames(data_sub)[comp_i]
-      vv <- data_sub[themat, thecomp]
+      vv <- data_sub[mat_i, comp_i]
       if (is.na(vv)) next
 
-      points(mat_i, comp_i, pch = 21, cex = cex_to_plot[themat, thecomp],
-             bg = colors[themat, thecomp], col = "black")
-      text(x = mat_i + 0.3, y = comp_i, labels = round(vv * 100, digits = 0), adj = 0, cex = 0.82)
+      points(mat_i, comp_i, pch = 21, cex = cex_to_plot[mat_i, comp_i],
+             bg = colors[mat_i, comp_i], col = "black")
+      text(x = mat_i + (if (paper_layout) 0.17 + 0.13 * sqrt(vv / max(data_mat, na.rm = TRUE)) else 0.3), y = comp_i, labels = round(vv * 100, digits = 0), adj = 0, cex = if (paper_layout) 1.14 else 0.82)
     }
   }
 }
@@ -168,7 +168,12 @@ plot_country <- function(unc_mat, out_file, country_code) {
   left_set <- seq_len(split_idx)
   right_set <- seq(from = split_idx + 1, to = n_comp)
 
-  png(filename = out_file, width = 7200, height = 5200, res = 320)
+  paper_layout <- identical(country_code, "EU")
+  if (paper_layout) {
+    png(out_file, width = 7.2, height = 8.35, units = "in", res = 500, pointsize = 7)
+  } else {
+    png(filename = out_file, width = 7200, height = 5200, res = 320)
+  }
   on.exit(dev.off(), add = TRUE)
 
   par(mfrow = c(1, 2), mgp = c(3, 1, 0), xpd = FALSE, oma = c(0, 0, 2.3, 0), family = plot_family)
@@ -179,15 +184,21 @@ plot_country <- function(unc_mat, out_file, country_code) {
     country_code
   }
 
-  par(mar = c(3, 18, 1.2, 0.05))
-  plot_bubbles_subset(unc_mat, right_set, y_axis_side = 2)
+  if (paper_layout) {
+    par(cex = 1, mgp = c(1, 0.35, 0), tcl = -0.18, oma = c(0, 0, 1.8, 0))
+    left_margin <- 1.22
+    right_margin <- 1.18
+  }
 
-  par(mar = c(3, 0.8, 1.2, 18))
-  plot_bubbles_subset(unc_mat, left_set, y_axis_side = 4)
+  if (paper_layout) par(mai = c(0.27, left_margin, 0.05, 0.025)) else par(mar = c(3, 18, 1.2, 0.05))
+  plot_bubbles_subset(unc_mat, right_set, y_axis_side = 2, paper_layout = paper_layout)
+
+  if (paper_layout) par(mai = c(0.27, 0.025, 0.05, right_margin)) else par(mar = c(3, 0.8, 1.2, 18))
+  plot_bubbles_subset(unc_mat, left_set, y_axis_side = 4, paper_layout = paper_layout)
 
   mtext(
     paste0("Relative Uncertainty in ", country_title, " (%)"),
-    side = 3, outer = TRUE, line = 0.0, cex = 1.6, font = 2
+    side = 3, outer = TRUE, line = 0.0, cex = if (paper_layout) 1.4 else 1.6, font = 2
   )
 }
 
@@ -248,6 +259,10 @@ for (idx in seq_along(proc_files)) {
 
   if (!is.null(label_map)) {
     nice_comp <- ifelse(comp_names %in% names(label_map), label_map[comp_names], comp_names)
+    if (cc == "EU") {
+      nice_comp[comp_names == "AutomotivePC"] <- "Automotive (category)"
+      nice_comp[comp_names == "EEEPC"] <- "EEE (category)"
+    }
     colnames(unc_mat) <- unname(nice_comp)
   }
 

@@ -263,7 +263,8 @@ for(mat in Materials){
   
   Flow.List[[mat]] <- agg.flows(Flows = Flow.agg[[mat]],
                                 comps = list("Pre-consumer processes" = c("PrimaryProduction", "RecyclateRepelletizing",
-                                                                          "Transport", "FibreProduction", 
+                                                                          intersect(c("TransportPrimary", "TransportSecondary", "Transport"),
+                                                                                    names(TC.Norm[["PP"]])), "FibreProduction",
                                                                           "NonTextileManufacturing", "TextileManufacturing"),
                                              "Consumer packaging" = c("ConsumerFilms", "ConsumerBags",
                                                                       "ConsumerBottles", "ConsumerOther"),

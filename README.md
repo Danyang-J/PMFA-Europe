@@ -29,7 +29,7 @@ The framework repository contains a simplified model and a synthetic input datas
 
 The geographical scope comprises the 27 Member States of the European Union, Norway, Switzerland, and the United Kingdom. Results are calculated for each of the 30 modeled countries and are additionally aggregated across the complete modeled region. The regional aggregate is identified as `EU` in the model outputs.
 
-The numerical values in `Input/20260618_FeedData.xlsx` are the model inputs used to generate the results provided in this repository. The data sources, proxy assumptions, geographical adaptations, and uncertainty distributions should be interpreted together with the methods and supporting information of the associated study.
+The revised workflow and heatmaps use `Input/20261119_FeedData.xlsx`. The other archived outputs were generated with `Input/20260618_FeedData.xlsx`. The data sources, proxy assumptions, geographical adaptations, and uncertainty distributions should be interpreted together with the methods and supporting information of the associated study.
 
 ## Repository structure
 
@@ -52,6 +52,7 @@ The numerical values in `Input/20260618_FeedData.xlsx` are the model inputs used
 │   ├── TC_Textiles.R
 │   └── functions.needed*.R
 ├── Input/
+│   ├── 20261119_FeedData.xlsx
 │   └── 20260618_FeedData.xlsx
 ├── Results/
 │   ├── Graphs/
@@ -116,7 +117,7 @@ install.packages(c(
 ))
 ```
 
-The `xlsx` package requires a working Java installation. Generation of the PDF flow charts from the exported TeX files also requires a LaTeX installation.
+Maps also require [rnaturalearthhires](https://github.com/ropensci/rnaturalearthhires). The `xlsx` package requires a working Java installation. Generation of the PDF flow charts from the exported TeX files also requires a LaTeX installation.
 
 ## Quick start
 
@@ -133,12 +134,12 @@ The relative file paths used by the scripts assume that the current working dire
 To use another workbook, place it in `Input/` and change the following setting in `Code/00_MasterScript.R`:
 
 ``` r
-excel.file <- "20260618_FeedData.xlsx"
+excel.file <- "20261119_FeedData.xlsx"
 ```
 
 ## Input data
 
-`Input/20260618_FeedData.xlsx` contains the input data used for the European model application.
+`Input/20261119_FeedData.xlsx` contains the input data used for the European model application.
 
 | Worksheet | Content |
 |----|----|

@@ -3,7 +3,7 @@
 # within every simulation, thereby retaining covariance among components.
 
 load_heatmap_exact_emissions <- function(Systems, prod_groups = NULL,
-                                         excel.file = "20260618_FeedData.xlsx") {
+                                         excel.file = "20261119_FeedData.xlsx") {
   geo <- openxlsx::read.xlsx(file.path("Input", excel.file), sheet = "GeoCode")
   pop <- setNames(geo[["Population.2020"]], geo[["Abbreviation"]])
   missing_pop <- setdiff(Systems, names(pop))

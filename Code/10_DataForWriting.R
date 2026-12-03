@@ -2,8 +2,8 @@
 load("Input/InputReady.Mod2_EU.Rdata")
 load("Results/Emissions/ProcessedMass_EU.Rdata")
 
-env <- c("Soil", "Soil (MP)", "Water", "Water (MP)", 
-         "Subsurface (MP)", "Ocean", "Ocean (MP)")
+env <- c("Soil", "Soil (MP)", "Fresh water", "Fresh water (MP)",
+         "Subsurface soil (MP)", "Coastal and ocean water", "Coastal and ocean water (MP)")
 
 # EF, whole life cycle #############################################################
 ## 1 ##################################################################################
@@ -91,9 +91,9 @@ for(env_name in env) {
 ## 4 #################################################################################
 
 env_groups <- list(
-  Soil  = c("Soil", "Soil (MP)", "Subsurface (MP)"),
-  Water = c("Water", "Water (MP)"),
-  Ocean = c("Ocean", "Ocean (MP)")
+  Soil  = c("Soil", "Soil (MP)", "Subsurface soil (MP)"),
+  Water = c("Fresh water", "Fresh water (MP)"),
+  Ocean = c("Coastal and ocean water", "Coastal and ocean water (MP)")
 )
 
 perc_group <- matrix(0, nrow = length(env_groups), ncol = SIM,

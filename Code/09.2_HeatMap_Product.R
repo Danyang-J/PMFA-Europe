@@ -16,13 +16,11 @@ Systems <- c("AT","BE","BG","HR","CY",
              "SI","ES","SE","CH","UK",
              "EU")
 
-Systems.fullname <- c("Austria","Belgium","Bulgaria","Croatia","Cyprus",
-                      "Czech Republic","Denmark","Estonia","Finland","France",
-                      "Germany","Greece","Hungary","Ireland","Italy",
-                      "Latvia","Lithuania","Luxembourg","Malta","Netherlands",
-                      "Norway","Poland","Portugal","Romania","Slovakia",
-                      "Slovenia","Spain","Sweden","Switzerland","United Kingdom",
-                      "Europe")
+Systems.fullname <- Systems
+
+fs_cell  <- 2.45   # mm
+fs_axis  <- 7.5    # pt, axis labels
+fs_title <- 8.5    # pt, panel titles
 
 # ------------------------------------------------------------------------------
 # Settings (Systems must be defined)
@@ -78,7 +76,7 @@ prod_to_sector <- imap_dfr(prod_groups, ~ tibble(prod = .x, sector = .y))
 # Exact aggregation: sum flows within each Monte Carlo iteration, then calculate
 # the mean and standard deviation. This retains covariance across pathways.
 # ------------------------------------------------------------------------------
-heatmap_exact <- load_heatmap_exact_emissions(Systems, prod_groups = prod_groups)
+heatmap_exact <- load_heatmap_exact_emissions(Systems, prod_groups = prod_groups, excel.file = excel.file)
 df_sector <- heatmap_exact$sector %>%
   mutate(sector = factor(sector, levels = sector_levels))
 df_phase_total <- heatmap_exact$total
@@ -91,11 +89,7 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
                          sector_abbrev) {
   
   fmt_mean_sd <- function(m, s){
-    paste0(
-      sub("\\.$", "", formatC(signif(m, 3), format = "fg", digits = 3, flag = "#")),
-      " \u00B1 ",
-      sub("\\.$", "", formatC(signif(s, 2), format = "fg", digits = 2, flag = "#"))
-    )
+    paste0(round(m), " \u00B1 ", round(s))
   }
   
   df0 <- df_sector %>%
@@ -126,8 +120,7 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
     pull(sector) %>%
     as.character()
   
-  # bar colors: MaP #C4A3E6, MP #9ED8F0
-  bar_col <- if (phase_target == "MP") "#9ED8F0" else "#C4A3E6"
+  bar_col <- if (phase_target == "MP") "#CC79A7" else "#0072B2"
   eu_red  <- "#FB8072"
   
   # Heatmap data
@@ -135,14 +128,13 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
     mutate(
       country_full = factor(country_full, levels = y_levels_display),
       sector       = factor(as.character(sector), levels = ord_sector),
-      lab_mean = ifelse(
-        EM.mean == 0,
-        "0",
-        sub("\\.$", "", formatC(signif(EM.mean, 3), format = "fg", digits = 3, flag = "#"))
+      lab_mean = dplyr::case_when(
+        EM.mean == 0  ~ "0",
+        EM.mean < 1   ~ "<1",
+        TRUE          ~ as.character(round(EM.mean))
       )
     )
   
-  # White text on very dark tiles
   cutoff <- stats::quantile(df_plot$EM.mean, probs = 0.95, na.rm = TRUE)
   df_plot <- df_plot %>%
     mutate(text_col = ifelse(EM.mean >= cutoff, "white", "grey20"))
@@ -156,18 +148,17 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
     ) %>%
     mutate(
       lab = fmt_mean_sd(tot_mean, tot_sd),
-      bar_fill = ifelse(as.character(country_full) == "Europe", eu_red, bar_col)
+      bar_fill = ifelse(as.character(country_full) == "EU", eu_red, bar_col)
     )
   
-  # palettes
-  pal_map <- c("#F8F5FB", "#C4A3E6", "#9A6FD6", "#6F3CC3", "#4B1688", "#2E0B57")
-  pal_mp  <- c("#F4FCFF", "#D6EFFA", "#9ED8F0", "#5BB7E3", "#0094C8", "#00558C", "#00388C")
+  pal_map <- c("#EDF6FA", "#C8E3F0", "#9DCEE4", "#6CAFCF", "#388FBE", "#0072B2", "#00527F")
+  pal_mp  <- c("#F8EFF5", "#EACFE0", "#DDAFCB", "#CC8FBA", "#BB6EA6", "#CC79A7", "#8F3E70")
   pal <- if (phase_target == "MP") pal_mp else pal_map
   
   # EU highlight row (heatmap)
   eu_rect <- NULL
-  if ("Europe" %in% y_levels_display) {
-    eu_y <- which(y_levels_display == "Europe")
+  if ("EU" %in% y_levels_display) {
+    eu_y <- which(y_levels_display == "EU")
     eu_rect <- data.frame(
       xmin = 0.5,
       xmax = length(ord_sector) + 0.5,
@@ -176,12 +167,12 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
     )
   }
   
-  border_lw <- 0.8
+  border_lw <- 0.45
   
   # -------- heatmap ----------
   p_heat <- ggplot(df_plot, aes(x = sector, y = country_full, fill = EM.mean)) +
-    geom_tile(color = "white", linewidth = 0.2) +
-    geom_text(aes(label = lab_mean, color = text_col), size = 3.2) +
+    geom_tile(color = "white", linewidth = 0.15) +
+    geom_text(aes(label = lab_mean, color = text_col), size = fs_cell) +
     scale_color_identity() +
     { if (!is.null(eu_rect)) geom_rect(
       data = eu_rect,
@@ -189,8 +180,18 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
       inherit.aes = FALSE,
       fill = NA, color = eu_red, linewidth = border_lw
     ) } +
-    scale_fill_gradientn(colors = pal) +
-    scale_x_discrete(labels = sector_abbrev, position = "top") +
+    scale_fill_gradientn(
+      colors = pal,
+      values = c(0, 0.10, 0.22, 0.36, 0.52, 0.70, 1)
+    ) +
+    scale_x_discrete(position = "top") +
+    annotate("text", x = seq_along(ord_sector) - 0.15,
+             y = length(y_levels_display) + 0.75,
+             label = unname(sector_abbrev[ord_sector]), angle = 45, hjust = 0, vjust = 0,
+             size = fs_axis / ggplot2::.pt, colour = "black") +
+    coord_cartesian(xlim = c(0.4, length(ord_sector) + 0.6),
+                    ylim = c(0.4, length(y_levels_display) + 0.6),
+                    expand = FALSE, clip = "off") +
     labs(x = NULL, y = NULL) +
     theme_bw() +
     theme(
@@ -199,9 +200,13 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
       axis.text.x.bottom  = element_blank(),
       axis.ticks.x.bottom = element_blank(),
       axis.title.x        = element_blank(),
-      axis.text.x.top     = element_text(angle = 0, hjust = 0.5, vjust = 0.5),
+      axis.text.x.top     = element_blank(),
+      axis.ticks.x.top    = element_blank(),
+      axis.text.y         = element_text(size = fs_axis, colour = "black"),
+      axis.ticks          = element_line(linewidth = 0.25),
+      axis.ticks.length   = unit(1.2, "pt"),
       panel.grid  = element_blank(),
-      plot.margin = margin(t = 0, r = 0, b = 0, l = 0),
+      plot.margin = margin(t = 22, r = 0, b = 0, l = 0),
       panel.border = element_rect(color = "black", fill = NA, linewidth = border_lw)
     )
   
@@ -211,25 +216,25 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
     scale_fill_identity() +
     geom_errorbarh(
       aes(xmin = pmax(0, tot_mean - tot_sd), xmax = tot_mean + tot_sd),
-      height = 0.2, linewidth = 0.3
+      height = 0.3, linewidth = 0.25
     ) +
     geom_text(
       aes(x = tot_mean + tot_sd, label = lab),
       hjust = 0,
       nudge_x = 0.1 * max(df_country_tot$tot_mean + df_country_tot$tot_sd, na.rm = TRUE),
-      size = 3.2, color = "grey20"
+      size = fs_cell, color = "grey20"
     ) +
     theme_void() +
     theme(
-      plot.margin = margin(t = 0, r = 0, b = 0, l = 0)
+      plot.margin = margin(t = 22, r = 0, b = 0, l = 0)
     ) +
     annotate("segment", x = -Inf, xend = Inf, y = -Inf, yend = -Inf, linewidth = border_lw) +  # bottom
     annotate("segment", x = -Inf, xend = Inf, y =  Inf, yend =  Inf, linewidth = border_lw) +  # top
     annotate("segment", x =  Inf, xend = Inf, y = -Inf, yend =  Inf, linewidth = border_lw) +  # right
-    scale_x_continuous(expand = expansion(mult = c(0, 1.0)))
+    scale_x_continuous(expand = expansion(mult = c(0, 1.45)))
   
   # Combine (2 panels)
-  p_heat + p_right + plot_layout(ncol = 2, widths = c(1, 0.25))
+  p_heat + p_right + plot_layout(ncol = 2, widths = c(1, 0.32))
 }
 
 # ------------------------------------------------------------------------------
@@ -238,31 +243,31 @@ make_heatmap <- function(df_sector, df_phase_total, phase_target,
 p_map <- wrap_elements(
   full = make_heatmap(df_sector, df_phase_total, "MaP", Systems, Systems.fullname, sector_abbrev) +
     plot_annotation(title = "Macroplastic emissions per capita (g/cap)") &
-    theme(plot.title = element_text(size = 11, hjust = 0.5, margin = margin(b = 8)))
+    theme(plot.title = element_text(size = fs_title, hjust = 0.5, margin = margin(b = 7)))
 )
 
 p_mp <- wrap_elements(
   full = make_heatmap(df_sector, df_phase_total, "MP", Systems, Systems.fullname, sector_abbrev) +
     plot_annotation(title = "Microplastic emissions per capita (g/cap)") &
-    theme(plot.title = element_text(size = 11, hjust = 0.5, margin = margin(b = 8)))
+    theme(plot.title = element_text(size = fs_title, hjust = 0.5, margin = margin(b = 7)))
 )
 
-p_final <- (p_map | plot_spacer() | p_mp) +
-  plot_layout(widths = c(1, 0.005, 1))
+p_final <- (p_map + theme(plot.margin = margin(2, 0, 2, 2))) |
+           (p_mp  + theme(plot.margin = margin(2, 2, 2, 0)))
 
 # Save combined
 ggsave(
   filename = "Results/Graphs/Heatmap_percap_Total_MaP_MP.png",
-  plot = p_final, width = 16, height = 10
+  plot = p_final, width = 7.2, height = 6.0, dpi = 600
 )
 
 # Save separately
 ggsave(
   filename = "Results/Graphs/Heatmap_percap_Total_MaP.png",
-  plot = p_map, width = 8, height = 9
+  plot = p_map, width = 3.6, height = 6.0, dpi = 600
 )
 
 ggsave(
   filename = "Results/Graphs/Heatmap_percap_Total_MP.png",
-  plot = p_mp, width = 8, height = 9
+  plot = p_mp, width = 3.6, height = 6.0, dpi = 600
 )

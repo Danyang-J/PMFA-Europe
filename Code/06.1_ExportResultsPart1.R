@@ -113,7 +113,8 @@ for (c in Systems) {
   ### --- Pre-consumer processes
   comp.pre <- c("PrimaryProduction",
                 "RecyclateRepelletizing",
-                "Transport",
+                intersect(c("TransportPrimary", "TransportSecondary", "Transport"),
+                          names(TC.Norm[["PP"]])),
                 "FibreProduction",
                 "NonTextileManufacturing",
                 "TextileManufacturing")

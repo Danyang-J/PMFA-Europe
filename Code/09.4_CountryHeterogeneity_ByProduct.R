@@ -52,13 +52,13 @@ phase_labels <- c(
 note_text <- "Boxplots: 30 European countries\nRed diamonds: EU mean ± SD"
 
 phase_fill <- c(
-  "MaP" = "#E3D6F2",
-  "MP" = "#D7EEF8"
+  "MaP" = "#9DCEE4",
+  "MP" = "#DDAFCB"
 )
 
 phase_line <- c(
-  "MaP" = "#8D63C9",
-  "MP" = "#0094C8"
+  "MaP" = "#0072B2",
+  "MP" = "#CC79A7"
 )
 
 eu_col <- "#FB8072"
@@ -70,9 +70,10 @@ label_suppress <- tibble(
 )
 
 label_force_outliers <- tibble(
-  phase = c("MaP", "MaP", "MP"),
-  sector = c("Consumer packaging", "Non-consumer packaging", "Pre-consumer processes"),
-  country = c("RO", "EL", "LT"),
+  phase = c("MaP", "MaP", "MP", "MP", "MP", "MP"),
+  sector = c("Consumer packaging", "Non-consumer packaging", "Pre-consumer processes",
+             "Pre-consumer processes", "Pre-consumer processes", "Post-consumer processes"),
+  country = c("RO", "EL", "LT", "BE", "IE", "NO"),
   force_label = TRUE
 )
 
@@ -360,10 +361,15 @@ plot_phase <- function(phase_target,
   p
 }
 
+map_zoom_max <- 140   # x-axis range of the lower (zoomed) macroplastic panel
+# Include sectors that exceed the lower panel’s scale.
 map_top_sectors <- df_eu %>%
   filter(phase == "MaP") %>%
   arrange(sector_rank) %>%
-  slice_head(n = 2) %>%
+  mutate(beyond_zoom = sector %in% (df_country %>%
+                                     filter(phase == "MaP", em_percap_mean > map_zoom_max) %>%
+                                     pull(sector))) %>%
+  filter(row_number() <= 2 | beyond_zoom) %>%
   pull(sector)
 
 map_bottom_sectors <- df_eu %>%
@@ -383,7 +389,7 @@ p_map_top <- plot_phase(
 p_map_bottom <- plot_phase(
   "MaP",
   sector_keep = map_bottom_sectors,
-  x_limits = c(0, 140),
+  x_limits = c(0, map_zoom_max),
   title_override = "",
   show_note = TRUE,
   plot_margins = margin(t = 2, r = 20, b = 1, l = 20)
@@ -457,7 +463,7 @@ map_top_xmax <- max(
 )
 
 map_top_display_range <- c(0, map_top_xmax * 1.08)
-map_bottom_display_range <- c(0, 140)
+map_bottom_display_range <- c(0, map_zoom_max)
 
 aligned_map <- cowplot::align_plots(p_map_top, p_map_bottom, align = "v", axis = "lr")
 
@@ -503,7 +509,7 @@ p_map_top <- plot_phase(
 p_map_bottom <- plot_phase(
   "MaP",
   sector_keep = map_bottom_sectors,
-  x_limits = c(0, 140),
+  x_limits = c(0, map_zoom_max),
   title_override = "",
   show_note = TRUE,
   plot_margins = margin(t = 2, r = 20, b = 1, l = 20),
