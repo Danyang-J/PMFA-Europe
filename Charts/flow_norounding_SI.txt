@@ -1,115 +1,117 @@
 Hoi,Text_LDPE,Text_HDPE,Text_PP,Text_PS,Text_EPS,Text_PVC,Text_PET,Text_Plastic,Text_AllPE,Text_AllPS,Width_LDPE,Width_HDPE,Width_PP,Width_PS,Width_EPS,Width_PVC,Width_PET,Width_Plastic,Width_AllPE,Width_AllPS
-Import to Pre-consumer processes,13243.2,18877.22,28383.44,6742.61,6693.76,16164.51,18150.87,108255.61,32120.42,13436.37,10,10,10,8,8,10,10,10,10,10
-Production to Pre-consumer processes,260.66,0,0,0,0,0,0,260.66,260.66,0,6,0,0,0,0,0,0,6,6,0
-Pre-consumer processes to Waste collection and recycling,588.76,843.38,1422.98,297.08,297.61,711.48,1146.81,5308.1,1432.14,594.69,6,6,8,6,6,6,8,8,8,6
-Pre-consumer processes to Storm water and wastewater (MP),0.01,0.04,0.38,0.01,0,0.01,0.75,1.21,0.05,0.01,1,1,1,1,1,1,1,2,1,1
-Pre-consumer processes to ExcludedFlow,12914.51,18033.04,26959.02,6445.25,6395.86,15452.35,17002.8,103202.83,30947.54,12841.11,10,10,10,8,8,10,10,10,10,10
-Pre-consumer processes to Soil (MP),0.58,0.77,1.06,0.28,0.28,0.66,0.51,4.13,1.35,0.56,1,1,2,1,1,1,1,2,2,1
-Pre-consumer processes to Fresh water (MP),0,0,0,0,0,0,0,0.01,0,0,1,1,1,1,1,1,1,1,1,1
-Consumer packaging to Waste collection and recycling,2487.6,5403.81,7890.15,1932.29,318.52,760.28,6505.04,25297.7,7891.41,2250.81,8,8,8,8,6,6,8,10,8,8
-Consumer packaging to On-the-go consumption,245.17,453.02,893.37,138.18,0,107.61,2448.67,4286.02,698.18,138.18,6,6,6,6,0,6,8,8,6,6
-Consumer packaging to Dumping,1.66,3.5,5.27,1.22,0.19,0.52,5.37,17.74,5.17,1.41,2,2,2,2,1,1,2,4,2,2
-Consumer packaging to Organic waste collection,68.44,62,127.73,15.32,1.84,12.47,60.06,347.86,130.43,17.16,4,4,6,4,2,4,4,6,6,4
-Non-consumer packaging to Waste collection and recycling,4157.51,3851.39,2972.28,933.37,415.17,24.36,2475.51,14829.59,8008.91,1348.53,8,8,8,6,6,4,8,10,8,8
-Non-consumer packaging to Litter,67.99,62.51,48.66,15.25,6.65,0.4,40.18,241.64,130.5,21.9,4,4,4,4,2,1,4,6,6,4
-Non-consumer packaging to Dumping,2.49,2.31,1.78,0.56,0.25,0.01,1.49,8.9,4.8,0.81,2,2,2,1,1,1,2,2,2,1
-Construction to Waste collection and recycling,1864.14,5139.14,2764.12,0,5601.47,10493.26,649.94,26512.07,7003.28,5601.47,8,8,8,0,8,10,6,10,8,8
-Construction to Soil (MP),0.01,0.07,0.65,0,0,0.02,0.41,1.16,0.08,0,1,1,1,0,0,1,1,2,1,0
-Construction to UnintendedCDWaste,16.75,0.58,0,0,90.75,49.19,0,157.27,17.33,90.75,4,1,0,0,4,4,0,6,4,4
-Construction to Soil,0,0.42,8.09,0,0,0,10.48,18.99,0.42,0,0,1,2,0,0,0,4,4,1,0
+Import to Pre-consumer processes,68833.06,50820.53,78402.91,11444.76,12463.49,37501.31,35507.3,294973.36,119653.59,23908.25,10,10,10,10,10,10,10,10,10,10
+Production to Pre-consumer processes,9561.31,3769.09,2687.44,93.19,67.78,3224.92,9674.23,29077.97,13330.4,160.97,8,8,8,4,4,8,8,10,10,6
+Pre-consumer processes to Waste collection and recycling,3473.99,2412.13,3669.92,505.37,555.55,1785.12,2247.07,14649.16,5886.12,1060.92,8,8,8,6,6,8,8,10,8,8
+Pre-consumer processes to Storm water and wastewater (MP),0.2,0.11,0.31,0.01,0.01,0.08,0.6,1.32,0.31,0.02,1,1,1,1,1,1,1,2,1,1
+Pre-consumer processes to ExcludedFlow,74916.25,52174.83,77416.58,11032.09,11975.19,38939.09,42931.37,309385.39,127091.08,23007.27,10,10,10,10,10,10,10,10,10,10
+Pre-consumer processes to Soil (MP),3.93,2.54,3.52,0.48,0.52,1.94,2.47,15.4,6.47,1.01,2,2,2,1,1,2,2,4,2,2
+Pre-consumer processes to Fresh water (MP),0.02,0.01,0.01,0,0,0.01,0.01,0.05,0.02,0,1,1,1,1,1,1,1,1,1,1
+Consumer packaging to Waste collection and recycling,2477.4,5420.71,8000.19,1929.82,316.24,760.52,6480.51,25385.39,7898.11,2246.06,8,8,8,8,6,6,8,10,8,8
+Consumer packaging to On-the-go consumption,242.35,457.69,906.1,135.62,0,108,2427.05,4276.8,700.03,135.62,6,6,6,6,0,6,8,8,6,6
+Consumer packaging to Dumping,1.63,3.52,5.37,1.22,0.19,0.52,5.32,17.78,5.16,1.41,2,2,2,2,1,1,2,4,2,2
+Consumer packaging to Organic waste collection,68.09,62.27,128.82,15.29,1.83,12.48,59.77,348.54,130.36,17.11,4,4,6,4,2,4,4,6,6,4
+Non-consumer packaging to Waste collection and recycling,4139.65,3862.33,3009.65,932.37,413.28,24.4,2463.28,14844.96,8001.98,1345.65,8,8,8,6,6,4,8,10,8,8
+Non-consumer packaging to Litter,66.55,62.76,48.78,15.23,6.74,0.39,39.88,240.33,129.31,21.96,4,4,4,4,2,1,4,6,6,4
+Non-consumer packaging to Dumping,2.49,2.33,1.81,0.56,0.25,0.01,1.49,8.95,4.83,0.81,2,2,2,1,1,1,2,2,2,1
+Construction to Waste collection and recycling,1867.89,5143.77,2787.04,68.41,5653.44,10488.58,652.44,26661.58,7011.66,5721.85,8,8,8,4,8,10,6,10,8,8
+Construction to Soil (MP),0.01,0.07,0.66,0,0,0.02,0.41,1.17,0.08,0,1,1,1,0,0,1,1,2,1,0
+Construction to UnintendedCDWaste,16.79,0.57,0,1.12,92.09,48.71,0,159.28,17.36,93.21,4,1,0,2,4,4,0,6,4,4
+Construction to Soil,0,0.42,8.15,0,0,0,10.64,19.21,0.42,0,0,1,2,0,0,0,4,4,1,0
 Construction to Indoor air (MP),0,0,0,0,0,2.56,0,2.56,0,0,0,0,0,0,0,2,0,2,0,0
-Construction to Air (MP),0,0,0,0,0.57,0,0,0.57,0,0.57,0,0,0,0,1,0,0,1,0,1
-Automotive to Waste collection and recycling,264.45,698.7,3194.03,119.06,0,860.99,592.75,5729.98,963.15,119.06,6,6,8,6,0,6,6,8,6,6
-Automotive to Soil,0.17,0.59,2.77,0,0,0.2,0,3.73,0.76,0,1,1,2,1,0,1,1,2,1,1
-Automotive to Export,35.2,93.28,425.32,15.84,0,115.33,79.3,764.28,128.49,15.84,4,4,6,4,0,6,4,6,6,4
-Agriculture to Waste collection and recycling,1523.03,140.27,686.61,2.87,0,27.65,63.01,2443.44,1663.3,2.87,8,6,6,2,0,4,4,8,8,2
-Agriculture to Dumping,0.95,0.09,0.42,0,0,0.02,0.04,1.51,1.03,0,1,1,1,1,0,1,1,2,2,1
-Agriculture to Organic waste collection,43.91,1.87,19.82,0.02,0,0.33,1.85,67.79,45.78,0.02,4,2,4,1,0,1,2,4,4,1
-Agriculture to Soil (MP),29.04,0.54,4.73,0,0,0.21,0.8,35.31,29.57,0,4,1,2,1,0,1,1,4,4,1
-Agriculture to Soil,3.52,1.48,0.84,0.06,0,0.56,0.04,6.5,5,0.06,2,2,1,1,0,1,1,2,2,1
-Hygiene products to Waste collection and recycling,0,70.25,99.02,0,0,0,145.79,315.06,70.25,0,0,4,4,0,0,0,6,6,4,0
-Hygiene products to Storm water and wastewater,0,39.8,42.93,0,0,0,40.63,123.36,39.8,0,0,4,4,0,0,0,4,6,4,0
-Hygiene products to Dumping,0,0.06,0.08,0,0,0,0.11,0.26,0.06,0,0,1,1,0,0,0,1,1,1,0
+Construction to Air (MP),0,0,0,0.05,0.57,0,0,0.62,0,0.62,0,0,0,1,1,0,0,1,0,1
+Automotive to Waste collection and recycling,264.98,694.27,3212.64,118.76,0,865.13,596.05,5751.82,959.24,118.76,6,6,8,6,0,6,6,8,6,6
+Automotive to Soil,0.17,0.59,2.79,0,0,0.2,0,3.75,0.76,0,1,1,2,1,0,1,1,2,1,1
+Automotive to Export,35.55,92.64,429.38,15.89,0,115.56,79.52,768.53,128.18,15.89,4,4,6,4,0,6,4,6,6,4
+Agriculture to Waste collection and recycling,1519.28,140.89,692.58,2.85,0,27.46,63.28,2446.34,1660.17,2.85,8,6,6,2,0,4,4,8,8,2
+Agriculture to Dumping,0.94,0.09,0.43,0,0,0.02,0.04,1.51,1.03,0,1,1,1,1,0,1,1,2,2,1
+Agriculture to Organic waste collection,43.99,1.87,19.97,0.02,0,0.33,1.87,68.04,45.86,0.02,4,2,4,1,0,1,2,4,4,1
+Agriculture to Soil (MP),29.03,0.54,4.75,0,0,0.2,0.8,35.34,29.57,0,4,1,2,1,0,1,1,4,4,1
+Agriculture to Soil,3.5,1.47,0.85,0.06,0,0.56,0.04,6.47,4.97,0.06,2,2,1,1,0,1,1,2,2,1
+Hygiene products to Waste collection and recycling,0,70.52,98.31,0,0,0,146.68,315.52,70.52,0,0,4,4,0,0,0,6,6,4,0
+Hygiene products to Storm water and wastewater,0,39.53,42.94,0,0,0,40.43,122.91,39.53,0,0,4,4,0,0,0,4,6,4,0
+Hygiene products to Dumping,0,0.07,0.08,0,0,0,0.11,0.26,0.07,0,0,1,1,0,0,0,1,1,1,0
 PCCP to Waste collection and recycling,0,0.03,0,0,0,0,0,0.03,0.03,0,0,1,1,0,0,0,1,1,1,0
-PCCP to Storm water and wastewater (MP),0,0.65,0,0,0,0,0,0.65,0.65,0,0,1,1,0,0,0,1,1,1,0
-Clothing to Waste collection and recycling,0,20.14,529.47,0,0,0,2785.35,3334.96,20.14,0,0,4,6,0,0,0,8,8,4,0
-Clothing to Storm water and wastewater (MP),0,0.16,4.11,0,0,0,21.65,25.92,0.16,0,0,1,2,0,0,0,4,4,1,0
-Clothing to Dumping,0,0.01,0.31,0,0,0,1.64,1.97,0.01,0,0,1,1,0,0,0,2,2,1,0
-Clothing to Indoor air (MP),0,0.06,1.53,0,0,0,7.99,9.58,0.06,0,0,1,2,0,0,0,2,2,1,0
-Clothing to Air (MP),0,0.02,0.63,0,0,0,3.35,4,0.02,0,0,1,1,0,0,0,2,2,1,0
-Household textiles to Waste collection and recycling,0,2.87,415.16,0,0,0,1272.01,1690.03,2.87,0,0,2,6,0,0,0,8,8,2,0
-Household textiles to Storm water and wastewater (MP),0,0,0.26,0,0,0,0.79,1.05,0,0,0,1,1,0,0,0,1,2,1,0
+PCCP to Storm water and wastewater (MP),0,0.64,0,0,0,0,0,0.65,0.64,0,0,1,1,0,0,0,1,1,1,0
+Clothing to Waste collection and recycling,0,20.38,534.9,0,0,0,2780.78,3336.06,20.38,0,0,4,6,0,0,0,8,8,4,0
+Clothing to Storm water and wastewater (MP),0,0.18,4.65,0,0,0,24.18,29.01,0.18,0,0,1,2,0,0,0,4,4,1,0
+Clothing to Dumping,0,0.01,0.32,0,0,0,1.66,2,0.01,0,0,1,1,0,0,0,2,2,1,0
+Clothing to Indoor air (MP),0,0.06,1.63,0,0,0,8.48,10.17,0.06,0,0,1,2,0,0,0,2,4,1,0
+Clothing to Air (MP),0,0.03,0.7,0,0,0,3.66,4.39,0.03,0,0,1,1,0,0,0,2,2,1,0
+Household textiles to Waste collection and recycling,0,2.89,415.81,0,0,0,1270.11,1688.82,2.89,0,0,2,6,0,0,0,8,8,2,0
+Household textiles to Storm water and wastewater (MP),0,0,0.45,0,0,0,1.38,1.84,0,0,0,1,1,0,0,0,2,2,1,0
 Household textiles to Dumping,0,0,0.25,0,0,0,0.75,1,0,0,0,1,1,0,0,0,1,1,1,0
-Household textiles to Indoor air (MP),0,0.01,0.74,0,0,0,2.25,3,0.01,0,0,1,1,0,0,0,2,2,1,0
-Household textiles to Air (MP),0,0,0.04,0,0,0,0.11,0.15,0,0,0,1,1,0,0,0,1,1,1,0
-Other products to Waste collection and recycling,2731.21,2708.85,8271.98,3521.4,219.06,3756.27,802.89,22011.66,5440.06,3740.47,8,8,8,8,6,8,6,10,8,8
-Other products to Storm water and wastewater (MP),0,0,0,0,0,2.11,0,2.11,0,0,0,0,0,0,0,2,0,2,0,0
-Other products to Dumping,1.61,1.59,4.62,2.08,0.13,2.23,0.43,12.69,3.2,2.21,2,2,2,2,1,2,1,4,2,2
-Other products to Organic waste collection,1.48,3.49,4.01,2.82,0.61,2.55,0.13,15.09,4.97,3.43,2,2,2,2,1,2,1,4,2,2
+Household textiles to Indoor air (MP),0,0.01,0.78,0,0,0,2.38,3.16,0.01,0,0,1,1,0,0,0,2,2,1,0
+Household textiles to Air (MP),0,0,0.06,0,0,0,0.19,0.26,0,0,0,1,1,0,0,0,1,1,1,0
+Other products to Waste collection and recycling,2712.91,2689.45,7833.24,3264.74,219.74,3675.56,811.61,21207.25,5402.35,3484.48,8,8,8,8,6,8,6,10,8,8
+Other products to Storm water and wastewater (MP),0,0,0,0,0,2.1,0,2.1,0,0,0,0,0,0,0,2,0,2,0,0
+Other products to Dumping,1.61,1.6,4.57,2.08,0.13,2.25,0.43,12.67,3.21,2.21,2,2,2,2,1,2,1,4,2,2
+Other products to Organic waste collection,1.47,3.49,4.03,2.8,0.61,2.58,0.12,15.11,4.97,3.41,2,2,2,2,1,2,1,4,2,2
 Other products to Soil (MP),0,0,0,0,0,1.41,0,1.41,0,0,0,0,0,0,0,2,0,2,0,0
 Other products to Soil,0.1,0,0,0,0,0,0,0.1,0.1,0,1,0,0,0,0,0,0,1,1,0
-Other products to Indoor air (MP),0.26,0.61,0.7,0.49,0.11,1.15,0.02,3.33,0.87,0.59,1,1,1,1,1,2,1,2,1,1
-Other products to Air (MP),0,0,0,0,0,1.39,0,1.39,0,0,0,0,0,0,0,2,0,2,0,0
+Other products to Indoor air (MP),0.26,0.61,0.71,0.49,0.11,1.15,0.02,3.34,0.87,0.6,1,1,1,1,1,2,1,2,1,1
+Other products to Air (MP),0,0,0,0,0,1.4,0,1.4,0,0,0,0,0,0,0,2,0,2,0,0
+Other products to Export,13,12.5,456.69,261.21,0,107.39,0.05,850.83,25.5,261.21,4,4,6,6,0,6,1,6,4,6
 Other products to Fresh water,0.02,0,0,0,0,0,0,0.02,0.02,0,1,0,0,0,0,0,0,1,1,0
-Fishing gear to Waste collection and recycling,5.07,5.08,2.22,0,0,0,0,12.37,10.15,0,2,2,2,0,0,0,0,4,4,0
+Fishing gear to Waste collection and recycling,5.07,5.06,2.21,0,0,0,0,12.35,10.14,0,2,2,2,0,0,0,0,4,4,0
 Fishing gear to Fresh water (MP),0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0
-Fishing gear to Coastal and ocean water,0.02,0.02,0,0,0,0,0,0.04,0.04,0,1,1,1,0,0,0,0,1,1,0
-Fishing gear to Coastal and ocean water (MP),0,0,0,0,0,0,0,0.01,0.01,0,1,1,1,0,0,0,0,1,1,0
-Waste collection and recycling to Storm water and wastewater (MP),2.37,6.05,22.89,1.04,0.02,7.11,0.6,40.06,8.41,1.05,2,2,4,2,1,2,1,4,2,2
-Waste collection and recycling to Litter,29.66,82.37,43.87,0,89.77,168.31,10.33,424.31,112.03,89.77,4,4,4,0,4,6,4,6,6,4
-Waste collection and recycling to Soil (MP),0.2,0.48,1.6,0.09,0.02,0.5,0.17,3.06,0.68,0.11,1,1,2,1,1,1,1,2,1,1
-Waste collection and recycling to Soil,1.12,1.28,2.05,0.58,0.11,0.45,1.66,7.24,2.4,0.69,2,2,2,1,1,1,2,2,2,1
-Waste collection and recycling to Air (MP),0.14,0.35,1.42,0.06,0,0.45,0,2.41,0.49,0.06,1,1,2,1,0,1,1,2,1,1
-Waste collection and recycling to Landfill,5799.3,8168.41,12659.98,3256.8,540.37,2631.46,7093.66,40149.97,13967.71,3797.16,8,8,10,8,6,8,8,10,10,8
-Waste collection and recycling to Reuse,1526.83,2259.04,3093.13,456.77,306.52,966.68,4482.03,13091,3785.88,763.28,8,8,8,6,6,6,8,10,8,6
-Waste collection and recycling to End-of-life,6613.51,8965.84,13417.09,3244.14,6081.02,13147.62,7335.93,58805.14,15579.35,9325.16,8,8,10,8,8,10,8,10,10,8
-Storm water and wastewater to Waste collection and recycling,0.34,25.11,26.97,0.1,0.03,0.04,26.12,78.7,25.44,0.13,1,4,4,1,1,1,4,4,4,1
-Storm water and wastewater to Compost,0.01,0.55,0.61,0,0,0,0.59,1.76,0.56,0,1,1,1,1,1,1,1,2,1,1
-Storm water and wastewater to Fresh water,0.38,0.74,0.86,0.11,0.03,0.04,1.34,3.5,1.12,0.14,1,1,1,1,1,1,2,2,2,1
-Storm water and wastewater to Landfill,0.01,0.83,0.92,0,0,0,0.88,2.64,0.84,0,1,1,1,1,1,1,1,2,1,1
-Storm water and wastewater to End-of-life,0.17,13.59,14.82,0.05,0.01,0.02,14.15,42.82,13.76,0.07,1,4,4,1,1,1,4,4,4,1
-Storm water and wastewater (MP) to Compost (MP),0.07,0.22,0.88,0.03,0,0.3,0.78,2.29,0.29,0.03,1,1,1,1,1,1,1,2,1,1
-Storm water and wastewater (MP) to Soil (MP),0.31,0.89,3.24,0.13,0.01,1,2.89,8.48,1.21,0.14,1,1,2,1,1,2,2,2,2,1
-Storm water and wastewater (MP) to Fresh water (MP),0.1,0.28,0.94,0.04,0,0.6,0.85,2.81,0.38,0.04,1,1,1,1,1,1,1,2,1,1
-Storm water and wastewater (MP) to Coastal and ocean water (MP),0.01,0.01,0.06,0,0,0.02,0.05,0.15,0.02,0,1,1,1,1,1,1,1,1,1,1
-Storm water and wastewater (MP) to Landfill,0.11,0.32,1.32,0.05,0,0.45,1.17,3.43,0.43,0.05,1,1,2,1,1,1,2,2,1,1
-Storm water and wastewater (MP) to End-of-life,1.8,5.23,21.47,0.83,0.02,7.2,19,55.54,7.02,0.84,2,2,4,1,1,2,4,4,2,1
-On-the-go consumption to Waste collection and recycling,209.45,386.76,762.51,118.09,0,91.96,2092,3660.78,596.21,118.09,6,6,6,6,0,4,8,8,6,6
-On-the-go consumption to Litter,35.72,66.25,130.86,20.09,0,15.65,356.67,625.23,101.97,20.09,4,4,6,4,0,4,6,6,6,4
-Litter to Waste collection and recycling,124.89,187.11,203.02,34.96,76.24,145.78,361.91,1133.92,312,111.21,6,6,6,4,4,6,6,8,6,6
-Litter to Storm water and wastewater,0.9,1.02,1.25,0.27,0.07,0.1,2.44,6.06,1.93,0.34,1,2,2,1,1,1,2,2,2,1
-Litter to Soil,14.19,30.44,31.71,3.94,20.68,41.25,52.34,194.54,44.63,24.62,4,4,4,2,4,4,4,6,4,4
-Litter to Fresh water,0.08,0.1,0.12,0.03,0.01,0.01,0.25,0.6,0.18,0.03,1,1,1,1,1,1,1,1,1,1
+Fishing gear to Coastal and ocean water,0.03,0.03,0.01,0,0,0,0,0.08,0.06,0,1,1,1,0,0,0,0,1,1,0
+Fishing gear to Coastal and ocean water (MP),0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0
+Waste collection and recycling to Storm water and wastewater (MP),2.75,6.24,27,3.92,0.15,8.42,0.8,49.3,9,4.08,2,2,4,2,1,2,1,4,2,2
+Waste collection and recycling to Litter,29.72,82.73,44.61,1.11,90.75,167.66,10.58,427.15,112.45,91.86,4,4,4,2,4,6,4,6,6,4
+Waste collection and recycling to Soil (MP),0.46,0.63,2.08,0.3,0.06,0.71,0.27,4.5,1.09,0.36,1,1,2,1,1,1,1,2,2,1
+Waste collection and recycling to Soil,1.12,1.28,2.06,0.57,0.11,0.46,1.65,7.24,2.4,0.69,2,2,2,1,1,1,2,2,2,1
+Waste collection and recycling to Air (MP),0.14,0.33,1.62,0.23,0,0.49,0,2.81,0.47,0.23,1,1,2,1,0,1,1,2,1,1
+Waste collection and recycling to Export,393.17,553.3,854.41,156.46,85.32,530.26,1309.14,3882.06,946.47,241.78,6,6,6,6,4,6,8,8,6,6
+Waste collection and recycling to Landfill,5593.75,7608.79,11202.44,2772.45,3143.14,6561.75,7075.7,43958.02,13202.53,5915.59,8,8,10,8,8,8,8,10,10,8
+Waste collection and recycling to Reuse,4873.43,5049.58,7246.79,1270.74,888.76,3886.91,4270.56,27486.78,9923.02,2159.5,8,8,8,8,6,8,8,10,8,8
+Waste collection and recycling to End-of-life,5913.75,7764.42,11883.08,2769.36,3117.78,6757.81,7307.32,45513.53,13678.17,5887.14,8,8,10,8,8,8,8,10,10,8
+Storm water and wastewater to Waste collection and recycling,0.33,25.06,27.14,0.1,0.03,0.04,26.14,78.84,25.39,0.13,1,4,4,1,1,1,4,4,4,1
+Storm water and wastewater to Compost,0.01,0.55,0.6,0,0,0,0.57,1.74,0.56,0,1,1,1,1,1,1,1,2,1,1
+Storm water and wastewater to Fresh water,0.37,0.75,0.87,0.11,0.03,0.04,1.34,3.51,1.12,0.14,1,1,1,1,1,1,2,2,2,1
+Storm water and wastewater to Landfill,0.01,0.83,0.91,0,0,0,0.86,2.61,0.84,0,1,1,1,1,1,1,1,2,1,1
+Storm water and wastewater to End-of-life,0.17,13.38,14.69,0.05,0.01,0.02,13.97,42.29,13.55,0.07,1,4,4,1,1,1,4,4,4,1
+Storm water and wastewater (MP) to Compost (MP),0.09,0.22,1.02,0.12,0,0.33,0.88,2.66,0.3,0.13,1,1,2,1,1,1,1,2,1,1
+Storm water and wastewater (MP) to Soil (MP),0.5,1.05,3.92,0.5,0.05,1.33,3.3,10.66,1.55,0.56,1,2,2,1,1,2,2,4,2,1
+Storm water and wastewater (MP) to Fresh water (MP),0.18,0.35,1.18,0.15,0.02,0.72,1,3.59,0.52,0.18,1,1,2,1,1,1,1,2,1,1
+Storm water and wastewater (MP) to Coastal and ocean water (MP),0.01,0.01,0.07,0.01,0,0.02,0.06,0.18,0.02,0.01,1,1,1,1,1,1,1,1,1,1
+Storm water and wastewater (MP) to Landfill,0.13,0.33,1.54,0.18,0.01,0.5,1.31,3.99,0.45,0.19,1,1,2,1,1,1,2,2,1,1
+Storm water and wastewater (MP) to End-of-life,2.08,5.28,24.97,3,0.09,8.04,21.4,64.87,7.36,3.09,2,2,4,2,1,2,4,4,2,2
+On-the-go consumption to Waste collection and recycling,207.17,391.09,774.25,115.88,0,92.3,2073.52,3654.22,598.26,115.88,6,6,6,6,0,4,8,8,6,6
+On-the-go consumption to Litter,35.18,66.6,131.84,19.74,0,15.7,353.52,622.58,101.77,19.74,4,4,6,4,0,4,6,6,6,4
+Litter to Waste collection and recycling,122.9,187.79,204.61,35.49,76.75,145.34,358.99,1131.88,310.69,112.24,6,6,6,4,4,6,6,8,6,6
+Litter to Storm water and wastewater,0.89,1.03,1.26,0.27,0.07,0.1,2.45,6.08,1.93,0.34,1,2,2,1,1,1,2,2,2,1
+Litter to Soil,14.24,30.77,32.02,4.15,21.23,41.1,52.04,195.55,45.01,25.37,4,4,4,2,4,4,4,6,4,4
+Litter to Fresh water,0.08,0.1,0.13,0.03,0.01,0.01,0.24,0.59,0.18,0.03,1,1,1,1,1,1,1,1,1,1
 Litter to Coastal and ocean water,0.02,0.02,0.03,0.01,0,0,0.06,0.13,0.04,0.01,1,1,1,1,1,1,1,1,1,1
-Dumping to Litter,6.72,7.56,12.74,3.87,0.57,2.78,9.83,44.07,14.27,4.44,2,2,4,2,1,2,2,4,4,2
-Unintended C&D waste to Waste collection and recycling,16.55,0.57,0,0,89.67,48.6,0,155.4,17.12,89.67,4,1,0,0,4,4,0,6,4,4
-Unintended C&D waste to Soil,0.2,0.01,0,0,1.06,0.59,0,1.86,0.2,1.06,1,1,0,0,2,1,0,2,1,2
+Dumping to Litter,6.68,7.63,12.82,3.87,0.57,2.8,9.81,44.17,14.3,4.44,2,2,4,2,1,2,2,4,4,2
+Unintended C&D waste to Waste collection and recycling,16.59,0.57,0,1.1,90.99,48.13,0,157.38,17.16,92.09,4,1,0,2,4,4,0,6,4,4
+Unintended C&D waste to Soil,0.2,0.01,0,0.01,1.08,0.58,0,1.88,0.21,1.1,1,1,0,1,2,1,0,2,1,2
 Unintended C&D waste to Fresh water,0,0,0,0,0.01,0,0,0.01,0,0.01,0,0,0,0,1,0,0,1,0,1
 Unintended C&D waste to Coastal and ocean water,0,0,0,0,0.01,0,0,0.01,0,0.01,0,0,0,0,1,0,0,1,0,1
-Indoor air to Waste collection and recycling,0.13,0.35,1.51,0.25,0.05,1.89,5.23,9.41,0.48,0.3,1,1,2,1,1,2,2,2,1,1
-Indoor air to Storm water and wastewater (MP),0.02,0.06,0.27,0.04,0.01,0.34,0.93,1.67,0.09,0.05,1,1,1,1,1,1,1,2,1,1
-Indoor air to Air (MP),0.1,0.27,1.19,0.2,0.04,1.48,4.1,7.38,0.37,0.24,1,1,2,1,1,2,2,2,1,1
-Air to Soil (MP),0.23,0.63,3.19,0.25,0.6,3.23,7.36,15.5,0.86,0.85,1,1,2,1,1,2,2,4,1,1
-Air to Fresh water (MP),0,0.01,0.03,0,0.01,0.03,0.06,0.14,0.01,0.01,1,1,1,1,1,1,1,1,1,1
-Air to Coastal and ocean water (MP),0,0.01,0.06,0,0.01,0.06,0.13,0.28,0.02,0.02,1,1,1,1,1,1,1,1,1,1
-Organic waste collection to Compost,0.73,0.43,0.97,0.12,0.02,0.1,0.4,2.75,1.15,0.13,1,1,1,1,1,1,1,2,2,1
-Organic waste collection to Compost (MP),0.61,0.36,0.81,0.1,0.01,0.08,0.33,2.3,0.97,0.11,1,1,1,1,1,1,1,2,1,1
-Organic waste collection to End-of-life,112.49,66.57,149.79,17.94,2.42,15.17,61.31,425.69,179.06,20.36,6,4,6,4,2,4,4,6,6,4
-Compost to Soil,0.73,0.98,1.58,0.12,0.02,0.1,0.98,4.51,1.72,0.13,1,1,2,1,1,1,1,2,2,1
-Compost (MP) to Soil (MP),0.68,0.58,1.69,0.13,0.01,0.38,1.11,4.59,1.26,0.14,1,1,2,1,1,1,2,2,2,1
-Total to Soil (MP),31.06,3.95,16.16,0.89,0.92,7.41,13.24,73.63,35.01,1.81,4,2,4,1,1,2,4,4,4,2
-Total to Fresh water (MP),0.1,0.29,0.97,0.04,0.01,0.63,0.91,2.95,0.39,0.05,1,1,1,1,1,1,1,2,1,1
-Total to Soil,20.04,35.19,47.04,4.7,21.87,43.14,65.5,237.48,55.24,26.56,4,4,4,2,4,4,4,6,4,4
-Total to Fresh water,0.48,0.84,0.98,0.14,0.04,0.05,1.58,4.12,1.32,0.18,1,1,1,1,1,1,2,2,2,1
-Total to Coastal and ocean water,0.03,0.04,0.03,0.01,0.01,0,0.06,0.19,0.07,0.02,1,1,1,1,1,1,1,1,1,1
-Total to Coastal and ocean water (MP),0.01,0.03,0.12,0.01,0.01,0.08,0.18,0.43,0.04,0.02,1,1,1,1,1,1,1,1,1,1
-Total to Landfill,5799.42,8169.57,12662.22,3256.85,540.37,2631.91,7095.7,40156.04,13968.99,3797.22,8,8,10,8,6,8,8,10,10,8
+Indoor air to Waste collection and recycling,0.13,0.34,1.58,0.25,0.05,1.89,5.55,9.79,0.47,0.3,1,1,2,1,1,2,2,2,1,1
+Indoor air to Storm water and wastewater (MP),0.02,0.06,0.28,0.04,0.01,0.33,0.98,1.73,0.08,0.05,1,1,1,1,1,1,1,2,1,1
+Indoor air to Air (MP),0.1,0.27,1.25,0.2,0.04,1.49,4.35,7.7,0.38,0.24,1,1,2,1,1,2,2,2,1,1
+Air to Soil (MP),0.23,0.62,3.54,0.46,0.6,3.29,7.99,16.74,0.85,1.06,1,1,2,1,1,2,2,4,1,2
+Air to Fresh water (MP),0,0.01,0.03,0,0.01,0.03,0.07,0.15,0.01,0.01,1,1,1,1,1,1,1,1,1,1
+Air to Coastal and ocean water (MP),0,0.01,0.06,0.01,0.01,0.06,0.14,0.3,0.02,0.02,1,1,1,1,1,1,1,1,1,1
+Organic waste collection to Compost,0.72,0.43,0.96,0.11,0.02,0.1,0.39,2.73,1.15,0.13,1,1,1,1,1,1,1,2,2,1
+Organic waste collection to Compost (MP),0.61,0.36,0.83,0.1,0.01,0.08,0.33,2.32,0.97,0.11,1,1,1,1,1,1,1,2,1,1
+Organic waste collection to End-of-life,112.22,66.84,151.03,17.89,2.41,15.2,61.04,426.63,179.06,20.3,6,4,6,4,2,4,4,6,6,4
+Compost to Soil,0.73,0.98,1.57,0.12,0.02,0.1,0.96,4.47,1.71,0.13,1,1,2,1,1,1,1,2,2,1
+Compost (MP) to Soil (MP),0.7,0.58,1.85,0.22,0.02,0.42,1.21,4.98,1.27,0.24,1,1,2,1,1,1,2,2,2,1
+Total to Soil (MP),34.85,6.03,20.32,1.98,1.25,9.33,16.44,90.19,40.88,3.23,4,2,4,2,2,2,4,4,4,2
+Total to Fresh water (MP),0.19,0.36,1.22,0.16,0.03,0.75,1.08,3.79,0.55,0.19,1,1,2,1,1,1,2,2,1,1
+Total to Soil,20.06,35.52,47.43,4.92,22.44,42.99,65.33,238.68,55.58,27.35,4,4,4,2,4,4,4,6,4,4
+Total to Fresh water,0.47,0.84,0.99,0.14,0.04,0.05,1.59,4.13,1.31,0.18,1,1,1,1,1,1,2,2,2,1
+Total to Coastal and ocean water,0.05,0.05,0.04,0.01,0.01,0,0.06,0.22,0.1,0.02,1,1,1,1,1,1,1,1,1,1
+Total to Coastal and ocean water (MP),0.01,0.03,0.13,0.02,0.01,0.08,0.21,0.48,0.04,0.03,1,1,1,1,1,1,1,1,1,1
+Total to Landfill,5593.88,7609.94,11204.89,2772.64,3143.15,6562.25,7077.87,43964.62,13203.82,5915.79,8,8,10,8,8,8,8,10,10,8
 External to Import,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
-External to Production,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+External to Production,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Pre-consumer processes,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Consumer packaging,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Non-consumer packaging,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
-External to Construction,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,1,1,1
+External to Construction,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Automotive,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,1,1,1
 External to Agriculture,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,1,1,1
 External to Hygiene products,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,1,0
@@ -124,7 +126,7 @@ External to Storm water and wastewater (MP),0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,
 External to On-the-go consumption,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,1,1,1
 External to Litter,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Dumping,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
-External to Unintended C&D waste,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,1,1,1
+External to Unintended C&D waste,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,1,1,1
 External to Indoor air,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Air,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1
 External to Organic waste collection,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1

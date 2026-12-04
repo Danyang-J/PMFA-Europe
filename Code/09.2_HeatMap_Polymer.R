@@ -3,7 +3,7 @@ library(purrr)
 library(tidyr)
 library(ggplot2)
 library(patchwork)
-source("Code/heatmap_exact_uncertainty.R")
+source("Code/functions.needed.analysis.R")
 
 # ------------------------------------------------------------------------------
 # Countries to include in the heatmaps

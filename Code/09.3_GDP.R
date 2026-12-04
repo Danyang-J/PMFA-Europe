@@ -96,7 +96,7 @@ df_em_pc <- purrr::map_dfr(Systems, function(cty) {
     .groups = "drop"
   )
 
-source("Code/heatmap_exact_uncertainty.R")
+source("Code/functions.needed.analysis.R")
 exact_tot <- load_heatmap_exact_emissions(Systems, excel.file = excel.file)$total %>%
   dplyr::select(country, phase, tot_sd)
 df_em_pc <- df_em_pc %>%

@@ -1,59 +1,59 @@
 dest,pol,prod,mean,sd,mean_percap,sd_percap
 Incineration,LDPE,Pre-consumer processes,0,0,0,0
-Landfill,LDPE,Pre-consumer processes,3.354803429148827e-6,2.0130250652883578e-6,0.0065160160222758395,0.0039098873766174125
+Landfill,LDPE,Pre-consumer processes,2.5467412560093214e-6,1.5868944695741102e-6,0.00494652136234342,0.00308221629308079
 Sludge amended soil,LDPE,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),LDPE,Pre-consumer processes,0,0,0,0
-Release,LDPE,Pre-consumer processes,1.6353547096769407e-4,1.4933780168445212e-4,0.31763403476259156,0.29005798076050954
+Release,LDPE,Pre-consumer processes,1.5899711342822254e-4,1.4461044988656825e-4,0.30881920818137637,0.28087607168342205
 Incineration,HDPE,Pre-consumer processes,0,0,0,0
-Landfill,HDPE,Pre-consumer processes,9.589990089641448e-6,6.220081410663657e-6,0.018626584358006522,0.012081229493087679
+Landfill,HDPE,Pre-consumer processes,5.562079717088573e-6,3.663275543794658e-6,0.010803196467138463,0.007115159693107103
 Sludge amended soil,HDPE,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),HDPE,Pre-consumer processes,0,0,0,0
-Release,HDPE,Pre-consumer processes,2.2345567040297934e-4,2.0597239715500453e-4,0.43401670451482327,0.4000590402249265
+Release,HDPE,Pre-consumer processes,1.1722258881793652e-4,1.0583427059471005e-4,0.2276807816141176,0.20556131453459722
 Incineration,PP,Pre-consumer processes,0,0,0,0
-Landfill,PP,Pre-consumer processes,8.600007579761565e-5,6.404114442111308e-5,0.1670374684088057,0.12438675825448539
+Landfill,PP,Pre-consumer processes,5.056670448402096e-5,3.812810347455922e-5,0.09821542858478788,0.0740560030971035
 Sludge amended soil,PP,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),PP,Pre-consumer processes,0,0,0,0
-Release,PP,Pre-consumer processes,3.2681775044433094e-4,2.847883731133456e-4,0.6347762971017683,0.5531428715140101
+Release,PP,Pre-consumer processes,1.8740680794486765e-4,1.6345729652914674e-4,0.3639991996676106,0.31748219698584407
 Incineration,PS,Pre-consumer processes,0,0,0,0
-Landfill,PS,Pre-consumer processes,7.219774069912702e-7,6.601661183511662e-7,0.0014022926979271255,0.0012822369761411778
+Landfill,PS,Pre-consumer processes,2.3501048108583433e-7,2.178407958173561e-7,4.564595489717189e-4,4.2311096486847e-4
 Sludge amended soil,PS,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),PS,Pre-consumer processes,0,0,0,0
-Release,PS,Pre-consumer processes,8.083854000897959e-5,7.391083593289889e-5,0.15701224618383738,0.1435566051274609
+Release,PS,Pre-consumer processes,2.5880354444710222e-5,2.3713016921746852e-5,0.05026726834683595,0.04605766074282439
 Incineration,EPS,Pre-consumer processes,0,0,0,0
-Landfill,EPS,Pre-consumer processes,7.349347204555006e-7,6.777269429581766e-7,0.0014274596157277306,0.0013163452680039556
+Landfill,EPS,Pre-consumer processes,2.5233720562912183e-7,2.315865668086306e-7,4.901131495841e-4,4.4980929933404666e-4
 Sludge amended soil,EPS,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),EPS,Pre-consumer processes,0,0,0,0
-Release,EPS,Pre-consumer processes,8.098265936403443e-5,7.49378716945716e-5,0.15729216840476334,0.1455514109692469
+Release,EPS,Pre-consumer processes,2.794581592464191e-5,2.5680951477583006e-5,0.054279002679670806,0.049879969073978125
 Incineration,PVC,Pre-consumer processes,0,0,0,0
-Landfill,PVC,Pre-consumer processes,1.7311090539538956e-6,1.5988381563114542e-6,0.0033623234773944035,0.0031054144493332186
+Landfill,PVC,Pre-consumer processes,7.650176763310811e-7,7.04639819143355e-7,0.0014858895734353966,0.0013686179975786485
 Sludge amended soil,PVC,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),PVC,Pre-consumer processes,0,0,0,0
-Release,PVC,Pre-consumer processes,1.9331904391909152e-4,1.7958872607747506e-4,0.3754825026834575,0.34881418278442483
+Release,PVC,Pre-consumer processes,8.5868032574413e-5,7.937255457425396e-5,0.1667810015915413,0.15416487083597122
 Incineration,PET,Pre-consumer processes,0,0,0,0
-Landfill,PET,Pre-consumer processes,1.7051482329576113e-4,1.3187989360911946e-4,0.331189991931245,0.25614958310421276
+Landfill,PET,Pre-consumer processes,1.0091684878182513e-4,7.731357038809408e-5,0.19601023352560454,0.15016571731476647
 Sludge amended soil,PET,Pre-consumer processes,0,0,0,0
 Sludge amended soil (MP),PET,Pre-consumer processes,0,0,0,0
-Release,PET,Pre-consumer processes,1.86581059124275e-4,1.393587682134914e-4,0.3623953523308019,0.2706757596089994
+Release,PET,Pre-consumer processes,1.0140364431257235e-4,7.366851647568688e-5,0.1969557337746984,0.1430859493948527
 Incineration,LDPE,ConsumerFilms,0,0,0,0
 Landfill,LDPE,ConsumerFilms,0,0,0,0
 Sludge amended soil,LDPE,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),LDPE,ConsumerFilms,0,0,0,0
-Release,LDPE,ConsumerFilms,0.0015769302769948115,0.0011584869770315867,3.062862897310527,2.250122805511429
+Release,LDPE,ConsumerFilms,0.0016006771476526375,0.001168784248433105,3.1089863119764547,2.2701231384236435
 Incineration,HDPE,ConsumerFilms,0,0,0,0
 Landfill,HDPE,ConsumerFilms,0,0,0,0
 Sludge amended soil,HDPE,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),HDPE,ConsumerFilms,0,0,0,0
-Release,HDPE,ConsumerFilms,0.0016855745688177629,0.001393892452825422,3.2738821004317,2.7073495505053304
+Release,HDPE,ConsumerFilms,0.0016821089593989647,0.0013636251871401717,3.26715086655265,2.6485616088805033
 Incineration,PP,ConsumerFilms,0,0,0,0
 Landfill,PP,ConsumerFilms,0,0,0,0
 Sludge amended soil,PP,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PP,ConsumerFilms,0,0,0,0
-Release,PP,ConsumerFilms,0.004032736922573465,0.003195940696255502,7.832762472100814,6.207457820659219
+Release,PP,ConsumerFilms,0.0040038776478767335,0.003076248872833082,7.776709263533876,5.974981058420491
 Incineration,PS,ConsumerFilms,0,0,0,0
 Landfill,PS,ConsumerFilms,0,0,0,0
 Sludge amended soil,PS,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PS,ConsumerFilms,0,0,0,0
-Release,PS,ConsumerFilms,1.9044970574321878e-4,1.5099518788418292e-4,0.3699094031197498,0.2932771127486048
+Release,PS,ConsumerFilms,1.890356288750895e-4,1.5213273643601493e-4,0.3671628494917783,0.29548656696742753
 Incineration,EPS,ConsumerFilms,0,0,0,0
 Landfill,EPS,ConsumerFilms,0,0,0,0
 Sludge amended soil,EPS,ConsumerFilms,0,0,0,0
@@ -63,22 +63,22 @@ Incineration,PVC,ConsumerFilms,0,0,0,0
 Landfill,PVC,ConsumerFilms,0,0,0,0
 Sludge amended soil,PVC,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PVC,ConsumerFilms,0,0,0,0
-Release,PVC,ConsumerFilms,4.1365232670311105e-4,3.2465237308354494e-4,0.8034346111101398,0.6305704967098404
+Release,PVC,ConsumerFilms,4.072939040048102e-4,3.2134677202848576e-4,0.7910846821043016,0.6241500461848205
 Incineration,PET,ConsumerFilms,0,0,0,0
 Landfill,PET,ConsumerFilms,0,0,0,0
 Sludge amended soil,PET,ConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PET,ConsumerFilms,0,0,0,0
-Release,PET,ConsumerFilms,4.651654742338503e-4,3.731454311792916e-4,0.9034883107551647,0.72475829345989
+Release,PET,ConsumerFilms,4.593190739668944e-4,3.70443446313532e-4,0.8921328800669982,0.7195102432986608
 Incineration,LDPE,ConsumerBags,0,0,0,0
 Landfill,LDPE,ConsumerBags,0,0,0,0
 Sludge amended soil,LDPE,ConsumerBags,0,0,0,0
 Sludge amended soil (MP),LDPE,ConsumerBags,0,0,0,0
-Release,LDPE,ConsumerBags,1.6447252147623552e-4,1.2744478540938284e-4,0.31945406274822136,0.24753529714071504
+Release,LDPE,ConsumerBags,1.641636051732886e-4,1.244166954389729e-4,0.3188540563329259,0.24165385485034213
 Incineration,HDPE,ConsumerBags,0,0,0,0
 Landfill,HDPE,ConsumerBags,0,0,0,0
 Sludge amended soil,HDPE,ConsumerBags,0,0,0,0
 Sludge amended soil (MP),HDPE,ConsumerBags,0,0,0,0
-Release,HDPE,ConsumerBags,3.730282781047575e-4,3.078695222545462e-4,0.7245307476954823,0.5979732589846583
+Release,HDPE,ConsumerBags,3.641737640587026e-4,2.950547644773553e-4,0.707332674362107,0.5730832263012989
 Incineration,PP,ConsumerBags,0,0,0,0
 Landfill,PP,ConsumerBags,0,0,0,0
 Sludge amended soil,PP,ConsumerBags,0,0,0,0
@@ -113,12 +113,12 @@ Incineration,HDPE,ConsumerBottles,0,0,0,0
 Landfill,HDPE,ConsumerBottles,0,0,0,0
 Sludge amended soil,HDPE,ConsumerBottles,0,0,0,0
 Sludge amended soil (MP),HDPE,ConsumerBottles,0,0,0,0
-Release,HDPE,ConsumerBottles,6.1802274931691e-4,4.482348812786618e-4,1.2003821451028154,0.8706041143208512
+Release,HDPE,ConsumerBottles,6.17130131166715e-4,4.414257203845335e-4,1.1986484178394208,0.8573787190267813
 Incineration,PP,ConsumerBottles,0,0,0,0
 Landfill,PP,ConsumerBottles,0,0,0,0
 Sludge amended soil,PP,ConsumerBottles,0,0,0,0
 Sludge amended soil (MP),PP,ConsumerBottles,0,0,0,0
-Release,PP,ConsumerBottles,8.596072922872501e-5,6.300919767560683e-5,0.16696104578711485,0.12238241383614189
+Release,PP,ConsumerBottles,8.62729090252982e-5,6.276040964944923e-5,0.16756739086791075,0.12189919423808494
 Incineration,PS,ConsumerBottles,0,0,0,0
 Landfill,PS,ConsumerBottles,0,0,0,0
 Sludge amended soil,PS,ConsumerBottles,0,0,0,0
@@ -138,57 +138,57 @@ Incineration,PET,ConsumerBottles,0,0,0,0
 Landfill,PET,ConsumerBottles,0,0,0,0
 Sludge amended soil,PET,ConsumerBottles,0,0,0,0
 Sludge amended soil (MP),PET,ConsumerBottles,0,0,0,0
-Release,PET,ConsumerBottles,0.012144491918773077,0.010138802632194124,23.588179038317737,19.692539903845013
+Release,PET,ConsumerBottles,0.011955625690668022,0.01012080889916008,23.22134521499844,19.657590776354663
 Incineration,LDPE,ConsumerOther,0,0,0,0
 Landfill,LDPE,ConsumerOther,0,0,0,0
 Sludge amended soil,LDPE,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),LDPE,ConsumerOther,0,0,0,0
-Release,LDPE,ConsumerOther,7.69715106998397e-5,5.739811608678351e-5,0.14950133668671703,0.11148404130635521
+Release,LDPE,ConsumerOther,7.702313273388085e-5,5.6264323065722464e-5,0.149601601876025,0.10928188143403961
 Incineration,HDPE,ConsumerOther,0,0,0,0
 Landfill,HDPE,ConsumerOther,0,0,0,0
 Sludge amended soil,HDPE,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),HDPE,ConsumerOther,0,0,0,0
-Release,HDPE,ConsumerOther,6.990741532019357e-4,5.49698038625729e-4,1.3578078356079588,1.0676754399311048
+Release,HDPE,ConsumerOther,6.933989247068323e-4,5.382373169996947e-4,1.3467848708992478,1.045415344125423
 Incineration,PP,ConsumerOther,0,0,0,0
 Landfill,PP,ConsumerOther,0,0,0,0
 Sludge amended soil,PP,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),PP,ConsumerOther,0,0,0,0
-Release,PP,ConsumerOther,0.002094666967268753,0.0014915227073530187,4.068459988285543,2.8969762503093466
+Release,PP,ConsumerOther,0.00208818184651816,0.0014509676475088311,4.0558639743581395,2.8182063833678046
 Incineration,PS,ConsumerOther,0,0,0,0
 Landfill,PS,ConsumerOther,0,0,0,0
 Sludge amended soil,PS,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),PS,ConsumerOther,0,0,0,0
-Release,PS,ConsumerOther,8.708926260079816e-4,6.26301164221134e-4,1.691529898724848,1.2164612642804944
+Release,PS,ConsumerOther,8.60962898862763e-4,6.132640037681379e-4,1.6722434449753096,1.1911392601181652
 Incineration,EPS,ConsumerOther,0,0,0,0
 Landfill,EPS,ConsumerOther,0,0,0,0
 Sludge amended soil,EPS,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),EPS,ConsumerOther,0,0,0,0
-Release,EPS,ConsumerOther,5.181128552008785e-5,3.768143298134153e-5,0.1006327714018274,0.0731884374850036
+Release,EPS,ConsumerOther,5.18805237682276e-5,3.7904109431383505e-5,0.10076725246569927,0.07362094071414962
 Incineration,PVC,ConsumerOther,0,0,0,0
 Landfill,PVC,ConsumerOther,0,0,0,0
 Sludge amended soil,PVC,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),PVC,ConsumerOther,0,0,0,0
-Release,PVC,ConsumerOther,3.021502526158977e-4,2.22242009905422e-4,0.58686475340804245,0.43165941848757805
+Release,PVC,ConsumerOther,2.99700652613472e-4,2.195029178374192e-4,0.5821069089616921,0.4263392952140296
 Incineration,PET,ConsumerOther,0,0,0,0
 Landfill,PET,ConsumerOther,0,0,0,0
 Sludge amended soil,PET,ConsumerOther,0,0,0,0
 Sludge amended soil (MP),PET,ConsumerOther,0,0,0,0
-Release,PET,ConsumerOther,0.0015323095320662775,0.001173484170595232,2.9761962728657148,2.2792517710719173
+Release,PET,ConsumerOther,0.0015200020253271945,0.001139929922965305,2.9522914710495076,2.2140795427165023
 Incineration,LDPE,AgriculturalPackagingFilms,0,0,0,0
 Landfill,LDPE,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil,LDPE,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil (MP),LDPE,AgriculturalPackagingFilms,0,0,0,0
-Release,LDPE,AgriculturalPackagingFilms,1.778689056197382e-4,9.977695129336026e-5,0.3454737850846125,0.19379621698023766
+Release,LDPE,AgriculturalPackagingFilms,1.7806823019727417e-4,9.91654947453175e-5,0.34586093210180374,0.19260858833131173
 Incineration,HDPE,AgriculturalPackagingFilms,0,0,0,0
 Landfill,HDPE,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil,HDPE,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil (MP),HDPE,AgriculturalPackagingFilms,0,0,0,0
-Release,HDPE,AgriculturalPackagingFilms,1.3025061275068553e-6,7.320010826852362e-7,0.0025298503996403947,0.001421761627419829
+Release,HDPE,AgriculturalPackagingFilms,1.2965489111634154e-6,7.195121597049685e-7,0.0025182797315038514,0.0013975044618484203
 Incineration,PP,AgriculturalPackagingFilms,0,0,0,0
 Landfill,PP,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil,PP,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil (MP),PP,AgriculturalPackagingFilms,0,0,0,0
-Release,PP,AgriculturalPackagingFilms,1.363210586177867e-4,7.55881046717745e-5,0.26477563317397457,0.1468143548606394
+Release,PP,AgriculturalPackagingFilms,1.3561832282843955e-4,7.493931523482645e-5,0.26341071336286825,0.14555421474944683
 Incineration,PS,AgriculturalPackagingFilms,0,0,0,0
 Landfill,PS,AgriculturalPackagingFilms,0,0,0,0
 Sludge amended soil,PS,AgriculturalPackagingFilms,0,0,0,0
@@ -218,7 +218,7 @@ Incineration,HDPE,AgriculturalPackagingBottles,0,0,0,0
 Landfill,HDPE,AgriculturalPackagingBottles,0,0,0,0
 Sludge amended soil,HDPE,AgriculturalPackagingBottles,0,0,0,0
 Sludge amended soil (MP),HDPE,AgriculturalPackagingBottles,0,0,0,0
-Release,HDPE,AgriculturalPackagingBottles,3.150399497912712e-4,2.4323931207517806e-4,0.6119003404672602,0.47244236158758884
+Release,HDPE,AgriculturalPackagingBottles,3.182621302527107e-4,2.4360463962778262e-4,0.6181587636377441,0.4731519352590197
 Incineration,PP,AgriculturalPackagingBottles,0,0,0,0
 Landfill,PP,AgriculturalPackagingBottles,0,0,0,0
 Sludge amended soil,PP,AgriculturalPackagingBottles,0,0,0,0
@@ -248,12 +248,12 @@ Incineration,LDPE,BuildingPackagingFilms,0,0,0,0
 Landfill,LDPE,BuildingPackagingFilms,0,0,0,0
 Sludge amended soil,LDPE,BuildingPackagingFilms,0,0,0,0
 Sludge amended soil (MP),LDPE,BuildingPackagingFilms,0,0,0,0
-Release,LDPE,BuildingPackagingFilms,2.485208726046833e-5,2.379417319457423e-5,0.04827007071984992,0.0462152901196924
+Release,LDPE,BuildingPackagingFilms,2.5596211219436317e-5,2.4240220755616917e-5,0.04971537854237856,0.04708164581409701
 Incineration,HDPE,BuildingPackagingFilms,0,0,0,0
 Landfill,HDPE,BuildingPackagingFilms,0,0,0,0
 Sludge amended soil,HDPE,BuildingPackagingFilms,0,0,0,0
 Sludge amended soil (MP),HDPE,BuildingPackagingFilms,0,0,0,0
-Release,HDPE,BuildingPackagingFilms,8.614262380158962e-7,8.420650837979369e-7,0.0016731433860327591,0.0016355383239901272
+Release,HDPE,BuildingPackagingFilms,8.675444829351558e-7,8.284438078670106e-7,0.0016850268190755763,0.0016090817955871277
 Incineration,PP,BuildingPackagingFilms,0,0,0,0
 Landfill,PP,BuildingPackagingFilms,0,0,0,0
 Sludge amended soil,PP,BuildingPackagingFilms,0,0,0,0
@@ -283,17 +283,17 @@ Incineration,LDPE,OtherNonConsumerFilms,0,0,0,0
 Landfill,LDPE,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,LDPE,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil (MP),LDPE,OtherNonConsumerFilms,0,0,0,0
-Release,LDPE,OtherNonConsumerFilms,8.296132532986327e-4,5.607276238613792e-4,1.611353202937978,1.0890981419261332
+Release,LDPE,OtherNonConsumerFilms,8.337591983790699e-4,5.580959036111803e-4,1.6194058489848013,1.0839865663365031
 Incineration,HDPE,OtherNonConsumerFilms,0,0,0,0
 Landfill,HDPE,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,HDPE,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil (MP),HDPE,OtherNonConsumerFilms,0,0,0,0
-Release,HDPE,OtherNonConsumerFilms,4.4022089815903676e-5,3.0116884458563908e-5,0.08550385995261515,0.05849585700549457
+Release,HDPE,OtherNonConsumerFilms,4.40252420077497e-5,2.9590755927567534e-5,0.0855099824372876,0.05747396048900668
 Incineration,PP,OtherNonConsumerFilms,0,0,0,0
 Landfill,PP,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,PP,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PP,OtherNonConsumerFilms,0,0,0,0
-Release,PP,OtherNonConsumerFilms,1.4952804727761187e-4,1.01730682894288e-4,0.2904274937168948,0.19759093899114896
+Release,PP,OtherNonConsumerFilms,1.4961334971875744e-4,1.0043122497328036e-4,0.2905931761734031,0.19506700910602084
 Incineration,PS,OtherNonConsumerFilms,0,0,0,0
 Landfill,PS,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,PS,OtherNonConsumerFilms,0,0,0,0
@@ -308,17 +308,17 @@ Incineration,PVC,OtherNonConsumerFilms,0,0,0,0
 Landfill,PVC,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,PVC,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PVC,OtherNonConsumerFilms,0,0,0,0
-Release,PVC,OtherNonConsumerFilms,2.827205782608672e-7,1.927447398147889e-7,5.491266050846689e-4,3.743670350191586e-4
+Release,PVC,OtherNonConsumerFilms,2.8399997579074037e-7,1.9127920826538838e-7,5.516115717837844e-4,3.7152054125023237e-4
 Incineration,PET,OtherNonConsumerFilms,0,0,0,0
 Landfill,PET,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil,PET,OtherNonConsumerFilms,0,0,0,0
 Sludge amended soil (MP),PET,OtherNonConsumerFilms,0,0,0,0
-Release,PET,OtherNonConsumerFilms,9.273531376483165e-6,6.267796994525499e-6,0.018011928361350602,0.01217390720596187
+Release,PET,OtherNonConsumerFilms,9.277535585223447e-6,6.192906112138296e-6,0.01801970571369307,0.012028447062062709
 Incineration,LDPE,NonConsumerBags,0,0,0,0
 Landfill,LDPE,NonConsumerBags,0,0,0,0
 Sludge amended soil,LDPE,NonConsumerBags,0,0,0,0
 Sludge amended soil (MP),LDPE,NonConsumerBags,0,0,0,0
-Release,LDPE,NonConsumerBags,3.739509399193419e-7,2.5539903758740774e-7,7.263228286009495e-4,4.96060128749663e-4
+Release,LDPE,NonConsumerBags,3.7427627629642445e-7,2.5184776618882187e-7,7.269547276348185e-4,4.891625140842021e-4
 Incineration,HDPE,NonConsumerBags,0,0,0,0
 Landfill,HDPE,NonConsumerBags,0,0,0,0
 Sludge amended soil,HDPE,NonConsumerBags,0,0,0,0
@@ -328,7 +328,7 @@ Incineration,PP,NonConsumerBags,0,0,0,0
 Landfill,PP,NonConsumerBags,0,0,0,0
 Sludge amended soil,PP,NonConsumerBags,0,0,0,0
 Sludge amended soil (MP),PP,NonConsumerBags,0,0,0,0
-Release,PP,NonConsumerBags,6.271879359544833e-5,4.1807949504279646e-5,0.12181836360810001,0.0812033475527666
+Release,PP,NonConsumerBags,6.30319699434764e-5,4.218699912029501e-5,0.12242664428523836,0.08193957351156152
 Incineration,PS,NonConsumerBags,0,0,0,0
 Landfill,PS,NonConsumerBags,0,0,0,0
 Sludge amended soil,PS,NonConsumerBags,0,0,0,0
@@ -358,47 +358,47 @@ Incineration,HDPE,NonConsumerOther,0,0,0,0
 Landfill,HDPE,NonConsumerOther,0,0,0,0
 Sludge amended soil,HDPE,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),HDPE,NonConsumerOther,0,0,0,0
-Release,HDPE,NonConsumerOther,7.355965915087831e-4,4.862824352229688e-4,1.4287451641894964,0.9445036665138123
+Release,HDPE,NonConsumerOther,7.359643372109164e-4,4.888194178069277e-4,1.4294594346192937,0.9494312336617644
 Incineration,PP,NonConsumerOther,0,0,0,0
 Landfill,PP,NonConsumerOther,0,0,0,0
 Sludge amended soil,PP,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),PP,NonConsumerOther,0,0,0,0
-Release,PP,NonConsumerOther,3.9079406682918316e-4,2.60672369876914e-4,0.75903714022236,0.5063024926958348
+Release,PP,NonConsumerOther,3.8604460618758113e-4,2.5683874164092186e-4,0.7498122892612117,0.49885645791712596
 Incineration,PS,NonConsumerOther,0,0,0,0
 Landfill,PS,NonConsumerOther,0,0,0,0
 Sludge amended soil,PS,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),PS,NonConsumerOther,0,0,0,0
-Release,PS,NonConsumerOther,1.8776635492423162e-4,1.2520395880496148e-4,0.36469754576382013,0.24318295210294447
+Release,PS,NonConsumerOther,1.8692005851557908e-4,1.265322565772302e-4,0.36305378896112317,0.2457628974706086
 Incineration,EPS,NonConsumerOther,0,0,0,0
 Landfill,EPS,NonConsumerOther,0,0,0,0
 Sludge amended soil,EPS,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),EPS,NonConsumerOther,0,0,0,0
-Release,EPS,NonConsumerOther,8.420575440533936e-5,5.594123228309221e-5,0.16355236795862788,0.1086543440057729
+Release,EPS,NonConsumerOther,8.2501631814632e-5,5.558535928095729e-5,0.16024246013854773,0.10796313385508015
 Incineration,PVC,NonConsumerOther,0,0,0,0
 Landfill,PVC,NonConsumerOther,0,0,0,0
 Sludge amended soil,PVC,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),PVC,NonConsumerOther,0,0,0,0
-Release,PVC,NonConsumerOther,4.6325638041083625e-6,3.1656357666059248e-6,0.008997802884517703,0.006148596724526177
+Release,PVC,NonConsumerOther,4.586994680023605e-6,3.0749610161422357e-6,0.00890929422851794,0.0059724796615401145
 Incineration,PET,NonConsumerOther,0,0,0,0
 Landfill,PET,NonConsumerOther,0,0,0,0
 Sludge amended soil,PET,NonConsumerOther,0,0,0,0
 Sludge amended soil (MP),PET,NonConsumerOther,0,0,0,0
-Release,PET,NonConsumerOther,4.846098044466158e-4,3.2946218533963463e-4,0.9412549250694192,0.6399125682757953
+Release,PET,NonConsumerOther,4.888382819660064e-4,3.250898849861119e-4,0.9494678734129152,0.6314202736423107
 Incineration,LDPE,PipesDucts,0,0,0,0
 Landfill,LDPE,PipesDucts,0,0,0,0
 Sludge amended soil,LDPE,PipesDucts,0,0,0,0
 Sludge amended soil (MP),LDPE,PipesDucts,0,0,0,0
-Release,LDPE,PipesDucts,1.7093017782198044e-6,7.774887210473986e-7,0.0033199673271499825,0.0015101120141542738
+Release,LDPE,PipesDucts,1.711914499398325e-6,7.891723197979799e-7,0.0033250420009484707,0.0015328050029580753
 Incineration,HDPE,PipesDucts,0,0,0,0
 Landfill,HDPE,PipesDucts,0,0,0,0
 Sludge amended soil,HDPE,PipesDucts,0,0,0,0
 Sludge amended soil (MP),HDPE,PipesDucts,0,0,0,0
-Release,HDPE,PipesDucts,1.0357083673581182e-5,4.6994924694269e-6,0.02011650595523241,0.009127798058534732
+Release,HDPE,PipesDucts,1.0460101037509408e-5,4.774219840193313e-6,0.020316596007632068,0.0092729406147232
 Incineration,PP,PipesDucts,0,0,0,0
 Landfill,PP,PipesDucts,0,0,0,0
 Sludge amended soil,PP,PipesDucts,0,0,0,0
 Sludge amended soil (MP),PP,PipesDucts,0,0,0,0
-Release,PP,PipesDucts,4.638774539985855e-6,2.126645221298788e-6,0.009009865962233746,0.0041305711730463684
+Release,PP,PipesDucts,4.6546245165691865e-6,2.1461711594427784e-6,0.009040651283505428,0.004168496293991082
 Incineration,PS,PipesDucts,0,0,0,0
 Landfill,PS,PipesDucts,0,0,0,0
 Sludge amended soil,PS,PipesDucts,0,0,0,0
@@ -413,7 +413,7 @@ Incineration,PVC,PipesDucts,0,0,0,0
 Landfill,PVC,PipesDucts,0,0,0,0
 Sludge amended soil,PVC,PipesDucts,0,0,0,0
 Sludge amended soil (MP),PVC,PipesDucts,0,0,0,0
-Release,PVC,PipesDucts,6.542327093867447e-6,2.999259666196892e-6,0.012707125489443529,0.005825445351015125
+Release,PVC,PipesDucts,6.495050501563871e-6,2.9794111640679452e-6,0.012615300427428831,0.0057868937158383335
 Incineration,PET,PipesDucts,0,0,0,0
 Landfill,PET,PipesDucts,0,0,0,0
 Sludge amended soil,PET,PipesDucts,0,0,0,0
@@ -438,12 +438,12 @@ Incineration,PS,Insulation,0,0,0,0
 Landfill,PS,Insulation,0,0,0,0
 Sludge amended soil,PS,Insulation,0,0,0,0
 Sludge amended soil (MP),PS,Insulation,0,0,0,0
-Release,PS,Insulation,0,0,0,0
+Release,PS,Insulation,1.4758741836674344e-5,9.735926029634685e-6,0.028665822098793533,0.018910034921744347
 Incineration,EPS,Insulation,0,0,0,0
 Landfill,EPS,Insulation,0,0,0,0
 Sludge amended soil,EPS,Insulation,0,0,0,0
 Sludge amended soil (MP),EPS,Insulation,0,0,0,0
-Release,EPS,Insulation,2.9815172342705754e-4,1.681305802806213e-4,0.5790984324267173,0.3265590899974193
+Release,EPS,Insulation,3.0159475341729337e-4,1.7242841015458014e-4,0.5857858104073834,0.33490674103306783
 Incineration,PVC,Insulation,0,0,0,0
 Landfill,PVC,Insulation,0,0,0,0
 Sludge amended soil,PVC,Insulation,0,0,0,0
@@ -480,10 +480,10 @@ Sludge amended soil,EPS,WallFloorCoverings,0,0,0,0
 Sludge amended soil (MP),EPS,WallFloorCoverings,0,0,0,0
 Release,EPS,WallFloorCoverings,0,0,0,0
 Incineration,PVC,WallFloorCoverings,0,0,0,0
-Landfill,PVC,WallFloorCoverings,5.221486917132114e-5,4.6946460215461715e-5,0.10141664968063074,0.09118384829799014
+Landfill,PVC,WallFloorCoverings,5.158192433316691e-5,4.6061380891011255e-5,0.10018728444545923,0.08946476365386614
 Sludge amended soil,PVC,WallFloorCoverings,0,0,0,0
 Sludge amended soil (MP),PVC,WallFloorCoverings,0,0,0,0
-Release,PVC,WallFloorCoverings,3.6555836388802435e-4,2.980650859930602e-4,0.7100219749017186,0.5789301570210257
+Release,PVC,WallFloorCoverings,3.6512501052802734e-4,2.9199738897417465e-4,0.7091802750833289,0.5671449028836753
 Incineration,PET,WallFloorCoverings,0,0,0,0
 Landfill,PET,WallFloorCoverings,0,0,0,0
 Sludge amended soil,PET,WallFloorCoverings,0,0,0,0
@@ -553,7 +553,7 @@ Incineration,PVC,Lining,0,0,0,0
 Landfill,PVC,Lining,0,0,0,0
 Sludge amended soil,PVC,Lining,0,0,0,0
 Sludge amended soil (MP),PVC,Lining,0,0,0,0
-Release,PVC,Lining,1.1996957684485876e-5,1.1467675568632457e-5,0.023301624116471385,0.022273602409673514
+Release,PVC,Lining,1.180748882562707e-5,1.1247266490505557e-5,0.022933619806794283,0.02184550308437435
 Incineration,PET,Lining,0,0,0,0
 Landfill,PET,Lining,0,0,0,0
 Sludge amended soil,PET,Lining,0,0,0,0
@@ -563,22 +563,22 @@ Incineration,LDPE,AutomotivePC,0,0,0,0
 Landfill,LDPE,AutomotivePC,0,0,0,0
 Sludge amended soil,LDPE,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),LDPE,AutomotivePC,0,0,0,0
-Release,LDPE,AutomotivePC,4.9165361218442365e-5,2.519264079304647e-5,0.09549360736215509,0.048931525950115025
+Release,LDPE,AutomotivePC,4.91285344921554e-5,2.5295643918286602e-5,0.09542207901672392,0.04913158834679007
 Incineration,HDPE,AutomotivePC,0,0,0,0
 Landfill,HDPE,AutomotivePC,0,0,0,0
 Sludge amended soil,HDPE,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),HDPE,AutomotivePC,0,0,0,0
-Release,HDPE,AutomotivePC,1.6761082558174918e-4,8.60748829408792e-5,0.32554957333957946,0.1671827659066712
+Release,HDPE,AutomotivePC,1.6799337839170503e-4,8.603289689095348e-5,0.32629260353246065,0.16710121663566144
 Incineration,PP,AutomotivePC,0,0,0,0
 Landfill,PP,AutomotivePC,0,0,0,0
 Sludge amended soil,PP,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),PP,AutomotivePC,0,0,0,0
-Release,PP,AutomotivePC,7.843510217151698e-4,3.991009964458382e-4,1.5234406225348298,0.7751716433672359
+Release,PP,AutomotivePC,7.899413110450306e-4,4.087269896765657e-4,1.5342986103757963,0.7938681564257232
 Incineration,PS,AutomotivePC,0,0,0,0
 Landfill,PS,AutomotivePC,0,0,0,0
 Sludge amended soil,PS,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),PS,AutomotivePC,0,0,0,0
-Release,PS,AutomotivePC,1.0458114502897277e-6,5.357263807935371e-7,0.002031273757251513,0.001040538366712059
+Release,PS,AutomotivePC,1.045700317587468e-6,5.326388823508213e-7,0.002031057904822655,0.0010345415356766883
 Incineration,EPS,AutomotivePC,0,0,0,0
 Landfill,EPS,AutomotivePC,0,0,0,0
 Sludge amended soil,EPS,AutomotivePC,0,0,0,0
@@ -588,32 +588,32 @@ Incineration,PVC,AutomotivePC,0,0,0,0
 Landfill,PVC,AutomotivePC,0,0,0,0
 Sludge amended soil,PVC,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),PVC,AutomotivePC,0,0,0,0
-Release,PVC,AutomotivePC,5.580008762112086e-5,2.836041467638862e-5,0.10838019951466114,0.05508427552687382
+Release,PVC,AutomotivePC,5.57480791474563e-5,2.8306322814228412e-5,0.10827918374582415,0.054979213204161194
 Incineration,PET,AutomotivePC,0,0,0,0
 Landfill,PET,AutomotivePC,0,0,0,0
 Sludge amended soil,PET,AutomotivePC,0,0,0,0
 Sludge amended soil (MP),PET,AutomotivePC,0,0,0,0
-Release,PET,AutomotivePC,3.71373428521735e-8,1.882316665056332e-8,7.213165425638966e-5,3.656013178577137e-5
+Release,PET,AutomotivePC,3.6853750212468884e-8,1.9046494038701272e-8,7.158083385121808e-5,3.6993899328357054e-5
 Incineration,LDPE,EEEPC,0,0,0,0
 Landfill,LDPE,EEEPC,0,0,0,0
 Sludge amended soil,LDPE,EEEPC,0,0,0,0
 Sludge amended soil (MP),LDPE,EEEPC,0,0,0,0
-Release,LDPE,EEEPC,6.670477680720699e-6,5.112426279957875e-6,0.012956031660799058,0.009929837099684135
+Release,LDPE,EEEPC,6.668578525687745e-6,5.051378927668236e-6,0.012952342942552262,0.009811265167218414
 Incineration,HDPE,EEEPC,0,0,0,0
 Landfill,HDPE,EEEPC,0,0,0,0
 Sludge amended soil,HDPE,EEEPC,0,0,0,0
 Sludge amended soil (MP),HDPE,EEEPC,0,0,0,0
-Release,HDPE,EEEPC,6.333121409063931e-6,4.872578639485872e-6,0.012300786452620506,0.009463982362967966
+Release,HDPE,EEEPC,6.262152512987647e-6,4.789872547188232e-6,0.012162943960897043,0.009303342780371622
 Incineration,PP,EEEPC,0,0,0,0
 Landfill,PP,EEEPC,0,0,0,0
 Sludge amended soil,PP,EEEPC,0,0,0,0
 Sludge amended soil (MP),PP,EEEPC,0,0,0,0
-Release,PP,EEEPC,2.2988988201922507e-4,1.7932217482253691e-4,0.44651383791402444,0.3482964617660058
+Release,PP,EEEPC,2.306890100756018e-4,1.7720048392577193e-4,0.44806597988871,0.3441755133499178
 Incineration,PS,EEEPC,0,0,0,0
 Landfill,PS,EEEPC,0,0,0,0
 Sludge amended soil,PS,EEEPC,0,0,0,0
 Sludge amended soil (MP),PS,EEEPC,0,0,0,0
-Release,PS,EEEPC,1.3526360389386693e-4,1.0344329215824817e-4,0.2627217447511764,0.20091733042943777
+Release,PS,EEEPC,1.3319477525355588e-4,1.0304501653385033e-4,0.25870347040148367,0.20014376190160402
 Incineration,EPS,EEEPC,0,0,0,0
 Landfill,EPS,EEEPC,0,0,0,0
 Sludge amended soil,EPS,EEEPC,0,0,0,0
@@ -623,17 +623,17 @@ Incineration,PVC,EEEPC,0,0,0,0
 Landfill,PVC,EEEPC,0,0,0,0
 Sludge amended soil,PVC,EEEPC,0,0,0,0
 Sludge amended soil (MP),PVC,EEEPC,0,0,0,0
-Release,PVC,EEEPC,5.435023032050411e-5,4.138744182488147e-5,0.10556414975187987,0.08038659782828461
+Release,PVC,EEEPC,5.381560662978487e-5,4.088989842196064e-5,0.10452575313395979,0.07942022204690764
 Incineration,PET,EEEPC,0,0,0,0
 Landfill,PET,EEEPC,0,0,0,0
 Sludge amended soil,PET,EEEPC,0,0,0,0
 Sludge amended soil (MP),PET,EEEPC,0,0,0,0
-Release,PET,EEEPC,2.467131251115595e-8,1.8882180243277422e-8,4.791895293073962e-5,3.667475355833666e-5
+Release,PET,EEEPC,2.420968681260793e-8,1.8123057573005045e-8,4.702233990659104e-5,3.520031382234812e-5
 Incineration,LDPE,AgriculturalFilms,0,0,0,0
 Landfill,LDPE,AgriculturalFilms,0,0,0,0
 Sludge amended soil,LDPE,AgriculturalFilms,0,0,0,0
 Sludge amended soil (MP),LDPE,AgriculturalFilms,0,0,0,0
-Release,LDPE,AgriculturalFilms,0.009089120661223317,0.0044263970300109,17.6537484558241,8.597366307039653
+Release,LDPE,AgriculturalFilms,0.00908904644724206,0.004458519113786115,17.653604310421496,8.659756851513757
 Incineration,HDPE,AgriculturalFilms,0,0,0,0
 Landfill,HDPE,AgriculturalFilms,0,0,0,0
 Sludge amended soil,HDPE,AgriculturalFilms,0,0,0,0
@@ -658,7 +658,7 @@ Incineration,PVC,AgriculturalFilms,0,0,0,0
 Landfill,PVC,AgriculturalFilms,0,0,0,0
 Sludge amended soil,PVC,AgriculturalFilms,0,0,0,0
 Sludge amended soil (MP),PVC,AgriculturalFilms,0,0,0,0
-Release,PVC,AgriculturalFilms,5.707409107978055e-5,2.8259492144047403e-5,0.11085468933929077,0.05488825425420245
+Release,PVC,AgriculturalFilms,5.690920584190686e-5,2.85314884277374e-5,0.11053443365978162,0.055416551121650566
 Incineration,PET,AgriculturalFilms,0,0,0,0
 Landfill,PET,AgriculturalFilms,0,0,0,0
 Sludge amended soil,PET,AgriculturalFilms,0,0,0,0
@@ -668,17 +668,17 @@ Incineration,LDPE,AgriculturalPipes,0,0,0,0
 Landfill,LDPE,AgriculturalPipes,0,0,0,0
 Sludge amended soil,LDPE,AgriculturalPipes,0,0,0,0
 Sludge amended soil (MP),LDPE,AgriculturalPipes,0,0,0,0
-Release,LDPE,AgriculturalPipes,1.032137800206875e-4,7.90216471943541e-5,0.20047155028248245,0.15348330538569907
+Release,LDPE,AgriculturalPipes,1.0333530963310372e-4,7.948112686034014e-5,0.20070759657205178,0.15437575018275074
 Incineration,HDPE,AgriculturalPipes,0,0,0,0
 Landfill,HDPE,AgriculturalPipes,0,0,0,0
 Sludge amended soil,HDPE,AgriculturalPipes,0,0,0,0
 Sludge amended soil (MP),HDPE,AgriculturalPipes,0,0,0,0
-Release,HDPE,AgriculturalPipes,9.775255033867835e-5,7.421501656091274e-5,0.1898642342769874,0.1441474134677001
+Release,HDPE,AgriculturalPipes,9.880720355606343e-5,7.517125743278473e-5,0.19191268134924094,0.14600471478918284
 Incineration,PP,AgriculturalPipes,0,0,0,0
 Landfill,PP,AgriculturalPipes,0,0,0,0
 Sludge amended soil,PP,AgriculturalPipes,0,0,0,0
 Sludge amended soil (MP),PP,AgriculturalPipes,0,0,0,0
-Release,PP,AgriculturalPipes,9.75593909086497e-5,7.3240596718844e-5,0.18948906179147468,0.14225480323361722
+Release,PP,AgriculturalPipes,9.820707882949851e-5,7.509521363523403e-5,0.19074706243408052,0.14585701534458057
 Incineration,PS,AgriculturalPipes,0,0,0,0
 Landfill,PS,AgriculturalPipes,0,0,0,0
 Sludge amended soil,PS,AgriculturalPipes,0,0,0,0
@@ -693,7 +693,7 @@ Incineration,PVC,AgriculturalPipes,0,0,0,0
 Landfill,PVC,AgriculturalPipes,0,0,0,0
 Sludge amended soil,PVC,AgriculturalPipes,0,0,0,0
 Sludge amended soil (MP),PVC,AgriculturalPipes,0,0,0,0
-Release,PVC,AgriculturalPipes,9.822075636529066e-5,7.518911389237021e-5,0.1907736282356987,0.14603939729121831
+Release,PVC,AgriculturalPipes,9.830864734424823e-5,7.544807678403098e-5,0.19094433839478733,0.14654237947389262
 Incineration,PET,AgriculturalPipes,0,0,0,0
 Landfill,PET,AgriculturalPipes,0,0,0,0
 Sludge amended soil,PET,AgriculturalPipes,0,0,0,0
@@ -703,22 +703,22 @@ Incineration,LDPE,AgriculturalOther,0,0,0,0
 Landfill,LDPE,AgriculturalOther,0,0,0,0
 Sludge amended soil,LDPE,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),LDPE,AgriculturalOther,0,0,0,0
-Release,LDPE,AgriculturalOther,2.286441984012383e-4,1.5353070597395058e-4,0.44409435355826066,0.298201835417643
+Release,LDPE,AgriculturalOther,2.283504632520908e-4,1.5143956792254413e-4,0.44352383341346746,0.29414022962298925
 Incineration,HDPE,AgriculturalOther,0,0,0,0
 Landfill,HDPE,AgriculturalOther,0,0,0,0
 Sludge amended soil,HDPE,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),HDPE,AgriculturalOther,0,0,0,0
-Release,HDPE,AgriculturalOther,1.4269648121802881e-5,9.428724451629012e-6,0.027715858099470494,0.018313359007155434
+Release,HDPE,AgriculturalOther,1.4119717409392368e-5,9.447310103572157e-6,0.02742464851150784,0.018349457815447372
 Incineration,PP,AgriculturalOther,0,0,0,0
 Landfill,PP,AgriculturalOther,0,0,0,0
 Sludge amended soil,PP,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),PP,AgriculturalOther,0,0,0,0
-Release,PP,AgriculturalOther,8.978161481651555e-6,6.0032375670367815e-6,0.01743823305911675,0.011660054902908161
+Release,PP,AgriculturalOther,9.012849843780092e-6,6.010029781091443e-6,0.017505608071748537,0.011673247382450288
 Incineration,PS,AgriculturalOther,0,0,0,0
 Landfill,PS,AgriculturalOther,0,0,0,0
 Sludge amended soil,PS,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),PS,AgriculturalOther,0,0,0,0
-Release,PS,AgriculturalOther,1.8663007478926018e-5,1.2231259298561249e-5,0.03624905551840036,0.023756706836995364
+Release,PS,AgriculturalOther,1.8544832558018838e-5,1.2063939129675855e-5,0.036019525027471494,0.02343172180453886
 Incineration,EPS,AgriculturalOther,0,0,0,0
 Landfill,EPS,AgriculturalOther,0,0,0,0
 Sludge amended soil,EPS,AgriculturalOther,0,0,0,0
@@ -728,57 +728,57 @@ Incineration,PVC,AgriculturalOther,0,0,0,0
 Landfill,PVC,AgriculturalOther,0,0,0,0
 Sludge amended soil,PVC,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),PVC,AgriculturalOther,0,0,0,0
-Release,PVC,AgriculturalOther,6.509561128987211e-5,4.274660404498967e-5,0.12643484338284006,0.08302649104114687
+Release,PVC,AgriculturalOther,6.47728268091018e-5,4.2890133776876015e-5,0.12580790088297053,0.08330526804027545
 Incineration,PET,AgriculturalOther,0,0,0,0
 Landfill,PET,AgriculturalOther,0,0,0,0
 Sludge amended soil,PET,AgriculturalOther,0,0,0,0
 Sludge amended soil (MP),PET,AgriculturalOther,0,0,0,0
 Release,PET,AgriculturalOther,0,0,0,0
 Incineration,LDPE,Household,0,0,0,0
-Landfill,LDPE,Household,5.233957985404642e-6,4.625844435010777e-6,0.010165887454535047,0.008984751891330136
+Landfill,LDPE,Household,5.25714113164928e-6,4.673778073729722e-6,0.010210915950411825,0.009077853130939239
 Sludge amended soil,LDPE,Household,0,0,0,0
 Sludge amended soil (MP),LDPE,Household,0,0,0,0
-Release,LDPE,Household,7.326037213936747e-5,4.7670926116409583e-5,0.14229321292279862,0.09259097438387426
+Release,LDPE,Household,7.316591433372079e-5,4.7205043291050655e-5,0.14210974805279308,0.09168609276602277
 Incineration,HDPE,Household,0,0,0,0
-Landfill,HDPE,Household,1.2530019948146693e-5,1.1241357360930413e-5,0.024336987983309268,0.021834025814900144
+Landfill,HDPE,Household,1.2508815183913515e-5,1.1090656390381104e-5,0.024295802087798538,0.021541320158842983
 Sludge amended soil,HDPE,Household,0,0,0,0
 Sludge amended soil (MP),HDPE,Household,0,0,0,0
-Release,HDPE,Household,1.7210017496839812e-4,1.1163744274622285e-4,0.33426921165842444,0.21683278349481477
+Release,HDPE,Household,1.7348907288739735e-4,1.1045607837486353e-4,0.33696686035368667,0.21453822605367245
 Incineration,PP,Household,0,0,0,0
-Landfill,PP,Household,1.4279694573750432e-5,1.2739699648662127e-5,0.027735371267153728,0.024744247698210424
+Landfill,PP,Household,1.4270753799984492e-5,1.2686633196838858e-5,0.027718005652046677,0.024641177024286174
 Sludge amended soil,PP,Household,0,0,0,0
 Sludge amended soil (MP),PP,Household,0,0,0,0
-Release,PP,Household,1.986411501320409e-4,1.287104315208989e-4,0.3858195999495798,0.2499935545365179
+Release,PP,Household,2.0056692524320102e-4,1.2990399706278504e-4,0.3895600222260656,0.25231181024324334
 Incineration,PS,Household,0,0,0,0
-Landfill,PS,Household,1.0054304324524804e-5,8.765409838782103e-6,0.019528419311310573,0.017025006727684693
+Landfill,PS,Household,1.0017578992583108e-5,8.980617878897513e-6,0.019457087903551697,0.01744300410581137
 Sludge amended soil,PS,Household,0,0,0,0
 Sludge amended soil (MP),PS,Household,0,0,0,0
-Release,PS,Household,1.38367861914401e-4,8.812979528061225e-5,0.26875112782123317,0.1711740107032315
+Release,PS,Household,1.379036422241185e-4,8.88647009274743e-5,0.26784947650138097,0.17260141384948052
 Incineration,EPS,Household,0,0,0,0
-Landfill,EPS,Household,2.1611635097417627e-6,1.941089950319291e-6,0.004197615852505584,0.0037701682033180034
+Landfill,EPS,Household,2.1571999950022492e-6,1.9836546034157067e-06,0.004189917539894241,0.0038528412920447635
 Sludge amended soil,EPS,Household,0,0,0,0
 Sludge amended soil (MP),EPS,Household,0,0,0,0
-Release,EPS,Household,3.013577644507465e-5,1.9206060163604772e-5,0.058532550805711604,0.037303823724358844
+Release,EPS,Household,2.991558819225441e-5,1.937995429844018e-5,0.05810488038817611,0.037641577334278926
 Incineration,PVC,Household,0,0,0,0
-Landfill,PVC,Household,8.993694189658512e-6,8.114058571564112e-6,0.01746840215139896,0.015759890787822032
+Landfill,PVC,Household,9.062371972673651e-6,8.058587819097344e-6,0.017601794626979736,0.015652150254144067
 Sludge amended soil,PVC,Household,0,0,0,0
 Sludge amended soil (MP),PVC,Household,0,0,0,0
-Release,PVC,Household,1.2575093659226346e-4,8.155084172646403e-5,0.24424534401387468,0.15839574584390562
+Release,PVC,Household,1.2679102114331e-4,8.142396765418449e-5,0.24626549444661117,0.15814931903969953
 Incineration,PET,Household,0,0,0,0
-Landfill,PET,Household,4.465826313209072e-7,4.0244829840011896e-7,8.673949584269496e-4,7.816730893166405e-4
+Landfill,PET,Household,4.443275166172742e-7,3.952845921360925e-7,8.630148616936307e-4,7.677590625245796e-4
 Sludge amended soil,PET,Household,0,0,0,0
 Sludge amended soil (MP),PET,Household,0,0,0,0
-Release,PET,Household,6.2226650162152665e-6,4.02705682889688e-6,0.012086247615766122,0.007821730057777199
+Release,PET,Household,6.115757610804719e-6,3.99256428608782e-6,0.011878601957453494,0.007754735383919395
 Incineration,LDPE,TamponApplicators,0,0,0,0
 Landfill,LDPE,TamponApplicators,0,0,0,0
 Sludge amended soil,LDPE,TamponApplicators,0,0,0,0
 Sludge amended soil (MP),LDPE,TamponApplicators,0,0,0,0
 Release,LDPE,TamponApplicators,0,0,0,0
 Incineration,HDPE,TamponApplicators,0,0,0,0
-Landfill,HDPE,TamponApplicators,0.0013774130265374713,0.002266125077797329,2.675341652576883,4.401482121757249
+Landfill,HDPE,TamponApplicators,0.001393220800613166,0.00237039221276627,2.706045004152948,4.603999597491081
 Sludge amended soil,HDPE,TamponApplicators,0,0,0,0
 Sludge amended soil (MP),HDPE,TamponApplicators,0,0,0,0
-Release,HDPE,TamponApplicators,3.374496473862121e-5,5.140642251251733e-5,0.06554265713379731,0.09984640823633321
+Release,HDPE,TamponApplicators,3.3727859162919754e-5,5.233232701943382e-5,0.06550943306934914,0.1016447874050632
 Incineration,PP,TamponApplicators,0,0,0,0
 Landfill,PP,TamponApplicators,0,0,0,0
 Sludge amended soil,PP,TamponApplicators,0,0,0,0
@@ -808,37 +808,37 @@ Incineration,LDPE,Furniture,0,0,0,0
 Landfill,LDPE,Furniture,0,0,0,0
 Sludge amended soil,LDPE,Furniture,0,0,0,0
 Sludge amended soil (MP),LDPE,Furniture,0,0,0,0
-Release,LDPE,Furniture,3.4593056151050354e-5,2.6724446561811984e-5,0.06718990036233571,0.05190674376632641
+Release,LDPE,Furniture,3.430984080392584e-5,2.628927528043731e-5,0.06663981277044184,0.051061513009366344
 Incineration,HDPE,Furniture,0,0,0,0
 Landfill,HDPE,Furniture,0,0,0,0
 Sludge amended soil,HDPE,Furniture,0,0,0,0
 Sludge amended soil (MP),HDPE,Furniture,0,0,0,0
-Release,HDPE,Furniture,2.5512256353812282e-5,1.964724720380868e-5,0.04955231347430302,0.038160738856199666
+Release,HDPE,Furniture,2.5854194815718025e-5,1.9772268359634285e-5,0.05021645864509042,0.03840356675109358
 Incineration,PP,Furniture,0,0,0,0
 Landfill,PP,Furniture,0,0,0,0
 Sludge amended soil,PP,Furniture,0,0,0,0
 Sludge amended soil (MP),PP,Furniture,0,0,0,0
-Release,PP,Furniture,9.272487822111581e-5,7.200775780166963e-5,0.18009901471504755,0.13986026706872737
+Release,PP,Furniture,9.29003811843552e-5,7.115954487479116e-5,0.1804398931434194,0.13821278782335059
 Incineration,PS,Furniture,0,0,0,0
 Landfill,PS,Furniture,0,0,0,0
 Sludge amended soil,PS,Furniture,0,0,0,0
 Sludge amended soil (MP),PS,Furniture,0,0,0,0
-Release,PS,Furniture,3.395580781542539e-5,2.591656235427421e-5,0.06595217646798689,0.0503375947679914
+Release,PS,Furniture,3.346294123165176e-5,2.5818818096927234e-5,0.06499488444640095,0.05014774664114602
 Incineration,EPS,Furniture,0,0,0,0
 Landfill,EPS,Furniture,0,0,0,0
 Sludge amended soil,EPS,Furniture,0,0,0,0
 Sludge amended soil (MP),EPS,Furniture,0,0,0,0
-Release,EPS,Furniture,1.6765893203806306e-7,1.2769317391665603e-7,3.2564301024184104e-4,2.480177407554671e-4
+Release,EPS,Furniture,1.6930032054538666e-7,1.3051877511148559e-7,3.2883107000104237e-4,2.5350589022440413e-4
 Incineration,PVC,Furniture,0,0,0,0
 Landfill,PVC,Furniture,0,0,0,0
 Sludge amended soil,PVC,Furniture,0,0,0,0
 Sludge amended soil (MP),PVC,Furniture,0,0,0,0
-Release,PVC,Furniture,5.718312490376013e-5,4.444353838541074e-5,0.111066465128551,0.08632243716271715
+Release,PVC,Furniture,5.735124470353683e-5,4.376961115852906e-5,0.1113930032796357,0.08501347206209332
 Incineration,PET,Furniture,0,0,0,0
 Landfill,PET,Furniture,0,0,0,0
 Sludge amended soil,PET,Furniture,0,0,0,0
 Sludge amended soil (MP),PET,Furniture,0,0,0,0
-Release,PET,Furniture,3.638640894316828e-6,2.7718318642314635e-06,0.007067311950581869,0.005383713597481744
+Release,PET,Furniture,3.6222602800448393e-6,2.832809578798841e-6,0.00703549597468188,0.005502150272987232
 Incineration,LDPE,FabricCoatings,0,0,0,0
 Landfill,LDPE,FabricCoatings,0,0,0,0
 Sludge amended soil,LDPE,FabricCoatings,0,0,0,0
@@ -865,10 +865,10 @@ Sludge amended soil,EPS,FabricCoatings,0,0,0,0
 Sludge amended soil (MP),EPS,FabricCoatings,0,0,0,0
 Release,EPS,FabricCoatings,0,0,0,0
 Incineration,PVC,FabricCoatings,0,0,0,0
-Landfill,PVC,FabricCoatings,3.2888747877817264e-4,2.2474709902449503e-4,0.6387963189211965,0.436525039136252
+Landfill,PVC,FabricCoatings,3.279409859754125e-4,2.230950092782222e-4,0.6369579512200765,0.43331619442021974
 Sludge amended soil,PVC,FabricCoatings,0,0,0,0
 Sludge amended soil (MP),PVC,FabricCoatings,0,0,0,0
-Release,PVC,FabricCoatings,0.001243313772694918,6.498373597012969e-4,2.414881418447753,1.262175485721799
+Release,PVC,FabricCoatings,0.0012483828572328738,6.493140475762283e-4,2.4247270731232557,1.2611590594948643
 Incineration,PET,FabricCoatings,0,0,0,0
 Landfill,PET,FabricCoatings,0,0,0,0
 Sludge amended soil,PET,FabricCoatings,0,0,0,0
@@ -880,15 +880,15 @@ Sludge amended soil,LDPE,Cosmetics,0,0,0,0
 Sludge amended soil (MP),LDPE,Cosmetics,0,0,0,0
 Release,LDPE,Cosmetics,0,0,0,0
 Incineration,HDPE,Cosmetics,0,0,0,0
-Landfill,HDPE,Cosmetics,1.4514066086428242e-4,9.776789524003595e-5,0.28190589751344053,0.1898940385934602
+Landfill,HDPE,Cosmetics,1.4717864383810005e-4,9.826117075121734e-5,0.28586426049683905,0.1908521248724735
 Sludge amended soil,HDPE,Cosmetics,0,0,0,0
 Sludge amended soil (MP),HDPE,Cosmetics,0,0,0,0
-Release,HDPE,Cosmetics,3.815289113046574e-5,3.767364855714838e-5,0.0741041480231633,0.0731733178412337
+Release,HDPE,Cosmetics,3.9421924115216466e-5,3.8286409810159514e-5,0.07656898372399311,0.07436348061135566
 Incineration,PP,Cosmetics,0,0,0,0
-Landfill,PP,Cosmetics,3.4404789261189484e-7,2.33386766906052e-7,6.682423063035123e-4,4.533058179604976e-4
+Landfill,PP,Cosmetics,3.472696482401057e-7,2.3134242653795887e-7,6.744999043227815e-4,4.493351070455932e-4
 Sludge amended soil,PP,Cosmetics,0,0,0,0
 Sludge amended soil (MP),PP,Cosmetics,0,0,0,0
-Release,PP,Cosmetics,9.247410663834399e-8,9.214939483816786e-8,1.7961194246602245e-4,1.7898125654440157e-4
+Release,PP,Cosmetics,9.144689356113071e-8,8.824115835122058e-8,1.7761679222524926e-4,1.7139031057525046e-4
 Incineration,PS,Cosmetics,0,0,0,0
 Landfill,PS,Cosmetics,0,0,0,0
 Sludge amended soil,PS,Cosmetics,0,0,0,0
@@ -905,15 +905,15 @@ Sludge amended soil,PVC,Cosmetics,0,0,0,0
 Sludge amended soil (MP),PVC,Cosmetics,0,0,0,0
 Release,PVC,Cosmetics,0,0,0,0
 Incineration,PET,Cosmetics,0,0,0,0
-Landfill,PET,Cosmetics,7.501156162756986e-7,5.026034404555092e-7,0.0014569453851583428,9.76203864108359e-4
+Landfill,PET,Cosmetics,7.487327638073954e-7,5.007111723793051e-7,0.0014542594785083088,9.725285223593148e-4
 Sludge amended soil,PET,Cosmetics,0,0,0,0
 Sludge amended soil (MP),PET,Cosmetics,0,0,0,0
-Release,PET,Cosmetics,1.9941586899347715e-7,1.967160551229583e-7,3.8732433208083276e-4,3.8208049863157264e-4
+Release,PET,Cosmetics,1.9901132771978846e-7,1.957344419960228e-7,3.8653859381726594e-4,3.8017391692034226e-4
 Incineration,LDPE,ShotgunCartridges,0,0,0,0
 Landfill,LDPE,ShotgunCartridges,0,0,0,0
 Sludge amended soil,LDPE,ShotgunCartridges,0,0,0,0
 Sludge amended soil (MP),LDPE,ShotgunCartridges,0,0,0,0
-Release,LDPE,ShotgunCartridges,3.444593581573039e-5,2.007446367612555e-5,0.06690414935414901,0.03899051903181585
+Release,LDPE,ShotgunCartridges,3.425806927678068e-5,2.0115636083362912e-5,0.06653925722151029,0.03907048796916202
 Incineration,HDPE,ShotgunCartridges,0,0,0,0
 Landfill,HDPE,ShotgunCartridges,0,0,0,0
 Sludge amended soil,HDPE,ShotgunCartridges,0,0,0,0
@@ -948,52 +948,52 @@ Incineration,LDPE,OtherOther,0,0,0,0
 Landfill,LDPE,OtherOther,0,0,0,0
 Sludge amended soil,LDPE,OtherOther,0,0,0,0
 Sludge amended soil (MP),LDPE,OtherOther,0,0,0,0
-Release,LDPE,OtherOther,3.311967545239235e-4,2.545824617788916e-4,0.6432816123450749,0.4944740981031389
+Release,LDPE,OtherOther,3.334969349298677e-4,2.5806231880302894e-4,0.6477492399410857,0.5012330050267142
 Incineration,HDPE,OtherOther,0,0,0,0
 Landfill,HDPE,OtherOther,0,0,0,0
 Sludge amended soil,HDPE,OtherOther,0,0,0,0
 Sludge amended soil (MP),HDPE,OtherOther,0,0,0,0
-Release,HDPE,OtherOther,2.8392598506702836e-4,2.1869813141155655e-4,0.5514678600130685,0.424776163019795
+Release,HDPE,OtherOther,2.867692526763385e-4,2.1809032788240232e-4,0.5569903228604918,0.42359562960911773
 Incineration,PP,OtherOther,0,0,0,0
 Landfill,PP,OtherOther,0,0,0,0
 Sludge amended soil,PP,OtherOther,0,0,0,0
 Sludge amended soil (MP),PP,OtherOther,0,0,0,0
-Release,PP,OtherOther,7.295662454235779e-4,5.554761930977508e-4,1.4170324565626786,1.0788983171917352
+Release,PP,OtherOther,7.420663118038646e-4,5.660356677732761e-4,1.4413112658979026,1.0994079260632141
 Incineration,PS,OtherOther,0,0,0,0
 Landfill,PS,OtherOther,0,0,0,0
 Sludge amended soil,PS,OtherOther,0,0,0,0
 Sludge amended soil (MP),PS,OtherOther,0,0,0,0
-Release,PS,OtherOther,2.9260901898171186e-4,2.1955487961560456e-4,0.5683328684420115,0.4264402202864973
+Release,PS,OtherOther,0.00028713302467015737,2.1857892329251065e-4,0.5576968751787539,0.42454462575387375
 Incineration,EPS,OtherOther,0,0,0,0
 Landfill,EPS,OtherOther,0,0,0,0
 Sludge amended soil,EPS,OtherOther,0,0,0,0
 Sludge amended soil (MP),EPS,OtherOther,0,0,0,0
-Release,EPS,OtherOther,1.7094075158138264e-5,1.3059268039442771e-5,0.03320172700690149,0.025364943604398855
+Release,EPS,OtherOther,1.7097600399747154e-5,1.3479303240258546e-5,0.03320857406405134,0.02618077563636081
 Incineration,PVC,OtherOther,0,0,0,0
 Landfill,PVC,OtherOther,0,0,0,0
 Sludge amended soil,PVC,OtherOther,0,0,0,0
 Sludge amended soil (MP),PVC,OtherOther,0,0,0,0
-Release,PVC,OtherOther,3.0478321793559203e-4,2.3624596236705237e-4,0.5919787472892213,0.45885921738557917
+Release,PVC,OtherOther,3.069662943994898e-4,2.3700364841076042e-4,0.5962189245505818,0.4603308667697904
 Incineration,PET,OtherOther,0,0,0,0
 Landfill,PET,OtherOther,0,0,0,0
 Sludge amended soil,PET,OtherOther,0,0,0,0
 Sludge amended soil (MP),PET,OtherOther,0,0,0,0
-Release,PET,OtherOther,4.1621064363419156e-5,3.1702504298762155e-5,0.08084036158417254,0.06157559759303523
+Release,PET,OtherOther,4.181296541921946e-5,3.194157078378893e-5,0.08121308993642765,0.06203993509587929
 Incineration,LDPE,FishingGearOcean,0,0,0,0
 Landfill,LDPE,FishingGearOcean,0,0,0,0
 Sludge amended soil,LDPE,FishingGearOcean,0,0,0,0
 Sludge amended soil (MP),LDPE,FishingGearOcean,0,0,0,0
-Release,LDPE,FishingGearOcean,2.9601070869280337e-4,1.4330550635278686e-4,0.5749399514286613,0.2783414871231451
+Release,LDPE,FishingGearOcean,4.166642710000188e-4,1.0659371859530173e-4,0.8092846937487619,0.20703638615785364
 Incineration,HDPE,FishingGearOcean,0,0,0,0
 Landfill,HDPE,FishingGearOcean,0,0,0,0
 Sludge amended soil,HDPE,FishingGearOcean,0,0,0,0
 Sludge amended soil (MP),HDPE,FishingGearOcean,0,0,0,0
-Release,HDPE,FishingGearOcean,2.9243000604750765e-4,1.4011837251692028e-4,0.5679851726165768,0.2721511348183863
+Release,HDPE,FishingGearOcean,4.162891998837079e-4,1.0561739233145923e-4,0.8085561952077924,0.20514007309137375
 Incineration,PP,FishingGearOcean,0,0,0,0
 Landfill,PP,FishingGearOcean,0,0,0,0
 Sludge amended soil,PP,FishingGearOcean,0,0,0,0
 Sludge amended soil (MP),PP,FishingGearOcean,0,0,0,0
-Release,PP,FishingGearOcean,6.140183133704959e-5,1.3710494115002689e-5,0.11926043514591407,0.026629816385201052
+Release,PP,FishingGearOcean,1.816494564779952e-4,4.6208293432023026e-5,0.35281672796805935,0.08975011106432496
 Incineration,PS,FishingGearOcean,0,0,0,0
 Landfill,PS,FishingGearOcean,0,0,0,0
 Sludge amended soil,PS,FishingGearOcean,0,0,0,0
@@ -1090,15 +1090,15 @@ Sludge amended soil,LDPE,ApparelPC,0,0,0,0
 Sludge amended soil (MP),LDPE,ApparelPC,0,0,0,0
 Release,LDPE,ApparelPC,0,0,0,0
 Incineration,HDPE,ApparelPC,0,0,0,0
-Landfill,HDPE,ApparelPC,4.155491595660501e-7,1.9524496829965928e-7,8.071188190190443e-4,3.7922321488508275e-4
+Landfill,HDPE,ApparelPC,4.6279734404952823e-7,2.134615420077588e-7,8.988887046829267e-4,4.1460516457596567e-4
 Sludge amended soil,HDPE,ApparelPC,0,0,0,0
 Sludge amended soil (MP),HDPE,ApparelPC,0,0,0,0
-Release,HDPE,ApparelPC,2.961279667571849e-7,1.8812804050769163e-7,5.751677011142651e-4,3.654000456588586e-4
+Release,HDPE,ApparelPC,3.261710734771675e-7,2.0847440678325193e-7,6.335202600288771e-4,4.0491867959571514e-4
 Incineration,PP,ApparelPC,0,0,0,0
-Landfill,PP,ApparelPC,2.80039746821491e-4,1.3218115566425385e-4,0.5439196411057307,0.2567347227165976
+Landfill,PP,ApparelPC,3.1224995091613415e-4,1.4619181348321994e-4,0.6064813411856429,0.2839475453928192
 Sludge amended soil,PP,ApparelPC,0,0,0,0
 Sludge amended soil (MP),PP,ApparelPC,0,0,0,0
-Release,PP,ApparelPC,2.023634255986856e-4,1.299280496376625e-4,0.39304935486435133,0.252358527425513
+Release,PP,ApparelPC,2.1913988949856135e-4,1.4123651947076479e-4,0.42563418729265784,0.27432290542145804
 Incineration,PS,ApparelPC,0,0,0,0
 Landfill,PS,ApparelPC,0,0,0,0
 Sludge amended soil,PS,ApparelPC,0,0,0,0
@@ -1115,25 +1115,25 @@ Sludge amended soil,PVC,ApparelPC,0,0,0,0
 Sludge amended soil (MP),PVC,ApparelPC,0,0,0,0
 Release,PVC,ApparelPC,0,0,0,0
 Incineration,PET,ApparelPC,0,0,0,0
-Landfill,PET,ApparelPC,0.0035035159827487916,0.0016256047577006935,6.804859587162971,3.1574030701861564
+Landfill,PET,ApparelPC,0.003937052616522809,0.0018236189579417693,7.646915377189323,3.542004948853113
 Sludge amended soil,PET,ApparelPC,0,0,0,0
 Sludge amended soil (MP),PET,ApparelPC,0,0,0,0
-Release,PET,ApparelPC,0.002532663365032279,0.0016660541995984386,4.919177953078592,3.23596779597836
+Release,PET,ApparelPC,0.0027397961902534376,0.001744174852642681,5.321490886275626,3.3877011054426607
 Incineration,LDPE,HouseholdTextilesPC,0,0,0,0
 Landfill,LDPE,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil,LDPE,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil (MP),LDPE,HouseholdTextilesPC,0,0,0,0
 Release,LDPE,HouseholdTextilesPC,0,0,0,0
 Incineration,HDPE,HouseholdTextilesPC,0,0,0,0
-Landfill,HDPE,HouseholdTextilesPC,4.081770364024457e-8,2.10029948326046e-8,7.927999852433125e-5,4.0793999927367124e-5
+Landfill,HDPE,HouseholdTextilesPC,6.539273498127398e-8,3.1921332433351755e-8,1.270119450743879e-4,6.200062626050393e-5
 Sludge amended soil,HDPE,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil (MP),HDPE,HouseholdTextilesPC,0,0,0,0
-Release,HDPE,HouseholdTextilesPC,9.720412778163275e-8,7.344264864706721e-8,1.88799036197828e-4,1.4264724756886347e-4
+Release,HDPE,HouseholdTextilesPC,1.1125584664536573e-7,7.777604913704405e-8,2.1609161151268946e-4,1.5106398721396132e-4
 Incineration,PP,HouseholdTextilesPC,0,0,0,0
-Landfill,PP,HouseholdTextilesPC,5.432415259331802e-5,2.7920880038976154e-5,0.10551349912755634,0.05423056984777492
+Landfill,PP,HouseholdTextilesPC,8.622105147784378e-5,4.2197167745670994e-5,0.16746666824221146,0.0819593239760146
 Sludge amended soil,PP,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil (MP),PP,HouseholdTextilesPC,0,0,0,0
-Release,PP,HouseholdTextilesPC,1.3140106691606873e-4,9.82649795567444e-5,0.2552195606842096,0.19085952269424283
+Release,PP,HouseholdTextilesPC,1.4862081809207683e-4,1.0621484953571322e-4,0.2886653875209075,0.20630051089280133
 Incineration,PS,HouseholdTextilesPC,0,0,0,0
 Landfill,PS,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil,PS,HouseholdTextilesPC,0,0,0,0
@@ -1150,10 +1150,10 @@ Sludge amended soil,PVC,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil (MP),PVC,HouseholdTextilesPC,0,0,0,0
 Release,PVC,HouseholdTextilesPC,0,0,0,0
 Incineration,PET,HouseholdTextilesPC,0,0,0,0
-Landfill,PET,HouseholdTextilesPC,1.392274471661393e-4,7.27131649409037e-5,0.2704206954698688,0.14123037542784608
+Landfill,PET,HouseholdTextilesPC,2.2381280980697085e-4,1.0822346543094006e-4,0.4347103743907913,0.21020183436295667
 Sludge amended soil,PET,HouseholdTextilesPC,0,0,0,0
 Sludge amended soil (MP),PET,HouseholdTextilesPC,0,0,0,0
-Release,PET,HouseholdTextilesPC,3.368835549715778e-4,2.574443711195256e-4,0.6543270531927976,0.5000327686815231
+Release,PET,HouseholdTextilesPC,3.80532330025128e-4,2.6894580388621626e-4,0.739105825960956,0.522371937509039
 Incineration,LDPE,HygieneMedicalTextiles,0,0,0,0
 Landfill,LDPE,HygieneMedicalTextiles,0,0,0,0
 Sludge amended soil,LDPE,HygieneMedicalTextiles,0,0,0,0
@@ -1220,25 +1220,25 @@ Sludge amended soil,PVC,DisposableCleaningCloths,0,0,0,0
 Sludge amended soil (MP),PVC,DisposableCleaningCloths,0,0,0,0
 Release,PVC,DisposableCleaningCloths,0,0,0,0
 Incineration,PET,DisposableCleaningCloths,0,0,0,0
-Landfill,PET,DisposableCleaningCloths,4.105922894011039e-5,5.749137557136471e-5,0.07974911176954752,0.11166517868402698
+Landfill,PET,DisposableCleaningCloths,4.199419398540014e-5,6.114475652246162e-5,0.08156508917151459,0.11876112016482625
 Sludge amended soil,PET,DisposableCleaningCloths,0,0,0,0
 Sludge amended soil (MP),PET,DisposableCleaningCloths,0,0,0,0
-Release,PET,DisposableCleaningCloths,7.730940977572578e-6,8.438463801901334e-6,0.015015763618052807,0.016389981260551675
+Release,PET,DisposableCleaningCloths,7.823079155444751e-6,8.532682955416984e-6,0.015194723087946609,0.01657298259785179
 Incineration,LDPE,WetWipes,0,0,0,0
 Landfill,LDPE,WetWipes,0,0,0,0
 Sludge amended soil,LDPE,WetWipes,0,0,0,0
 Sludge amended soil (MP),LDPE,WetWipes,0,0,0,0
 Release,LDPE,WetWipes,0,0,0,0
 Incineration,HDPE,WetWipes,0,0,0,0
-Landfill,HDPE,WetWipes,7.869443263056529e-4,0.0010700627514930456,1.5284775836024762,2.0783769245574883
+Landfill,HDPE,WetWipes,7.890003875000744e-4,0.0010559546974848633,1.5324710598131015,2.050974929805214
 Sludge amended soil,HDPE,WetWipes,0,0,0,0
 Sludge amended soil (MP),HDPE,WetWipes,0,0,0,0
-Release,HDPE,WetWipes,2.193978811725764e-5,2.5212943131687438e-5,0.04261352830847062,0.04897095906942234
+Release,HDPE,WetWipes,2.188830751631187e-5,2.453964579035189e-5,0.04251353782387638,0.04766321739198782
 Incineration,PP,WetWipes,0,0,0,0
-Landfill,PP,WetWipes,0.00166000147993631,0.0022892662963615268,3.224211632277651,4.446429181733744
+Landfill,PP,WetWipes,0.0017104293129913345,0.002332095203734118,3.322157331659078,4.529615530069861
 Sludge amended soil,PP,WetWipes,0,0,0,0
 Sludge amended soil (MP),PP,WetWipes,0,0,0,0
-Release,PP,WetWipes,4.7472132841843336e-5,5.444503461374367e-5,0.09220485931348309,0.10574828760280792
+Release,PP,WetWipes,4.8023685013280844e-5,5.396570685089957e-5,0.09327613602525146,0.10481729195773484
 Incineration,PS,WetWipes,0,0,0,0
 Landfill,PS,WetWipes,0,0,0,0
 Sludge amended soil,PS,WetWipes,0,0,0,0
@@ -1255,25 +1255,25 @@ Sludge amended soil,PVC,WetWipes,0,0,0,0
 Sludge amended soil (MP),PVC,WetWipes,0,0,0,0
 Release,PVC,WetWipes,0,0,0,0
 Incineration,PET,WetWipes,0,0,0,0
-Landfill,PET,WetWipes,0.002407693507796116,0.0032884927352488857,4.676449695149345,6.38722113070454
+Landfill,PET,WetWipes,0.002423757706063475,0.003370219311365474,4.707651098005215,6.545958204475967
 Sludge amended soil,PET,WetWipes,0,0,0,0
 Sludge amended soil (MP),PET,WetWipes,0,0,0,0
-Release,PET,WetWipes,6.802339665505529e-5,7.721301787099904e-5,0.1321214645969356,0.14997041472064762
+Release,PET,WetWipes,6.920973699191135e-5,7.912336215658895e-5,0.13442568682815814,0.1536808657905409
 Incineration,LDPE,Tampons,0,0,0,0
 Landfill,LDPE,Tampons,0,0,0,0
 Sludge amended soil,LDPE,Tampons,0,0,0,0
 Sludge amended soil (MP),LDPE,Tampons,0,0,0,0
 Release,LDPE,Tampons,0,0,0,0
 Incineration,HDPE,Tampons,0,0,0,0
-Landfill,HDPE,Tampons,3.816572849939164e-4,5.242071671434563e-4,0.741290819733549,1.018164662173731
+Landfill,HDPE,Tampons,3.958802618821858e-4,5.753396299256263e-4,0.7689160285559736,1.1174789599511052
 Sludge amended soil,HDPE,Tampons,0,0,0,0
 Sludge amended soil (MP),HDPE,Tampons,0,0,0,0
-Release,HDPE,Tampons,9.393079541932919e-6,1.2034881596334553e-5,0.018244126097508848,0.023375283519310393
+Release,HDPE,Tampons,9.399056043088841e-6,1.2015979646304039e-5,0.01825573422242931,0.023338570367004378
 Incineration,PP,Tampons,0,0,0,0
-Landfill,PP,Tampons,3.5218238678098185e-4,5.272385717580234e-4,0.6840418890386261,1.0240525424789957
+Landfill,PP,Tampons,3.6990148668106427e-4,5.613183520961996e-4,0.7184575981219261,1.0902455100876938
 Sludge amended soil,PP,Tampons,0,0,0,0
 Sludge amended soil (MP),PP,Tampons,0,0,0,0
-Release,PP,Tampons,8.836340465320595e-6,1.206507925963872e-5,0.017162774888697975,0.023433936272617962
+Release,PP,Tampons,9.090754016976482e-6,1.2339445256792735e-5,0.01765692091360962,0.023966835821333646
 Incineration,PS,Tampons,0,0,0,0
 Landfill,PS,Tampons,0,0,0,0
 Sludge amended soil,PS,Tampons,0,0,0,0
@@ -1290,10 +1290,10 @@ Sludge amended soil,PVC,Tampons,0,0,0,0
 Sludge amended soil (MP),PVC,Tampons,0,0,0,0
 Release,PVC,Tampons,0,0,0,0
 Incineration,PET,Tampons,0,0,0,0
-Landfill,PET,Tampons,4.8813213939462525e-4,6.797642005408952e-4,0.9480963366280316,1.3203022220642613
+Landfill,PET,Tampons,4.870157667121037e-4,6.659696979560669e-4,0.9459280121822721,1.2935092364958425
 Sludge amended soil,PET,Tampons,0,0,0,0
 Sludge amended soil (MP),PET,Tampons,0,0,0,0
-Release,PET,Tampons,1.1925548976191803e-5,1.4978723545729527e-5,0.023162927379926004,0.02909309134752411
+Release,PET,Tampons,1.2326433634839896e-5,1.5815717394023747e-5,0.023941563420457983,0.030718779839029913
 Incineration,LDPE,PantyLiners,0,0,0,0
 Landfill,LDPE,PantyLiners,0,0,0,0
 Sludge amended soil,LDPE,PantyLiners,0,0,0,0
@@ -1305,10 +1305,10 @@ Sludge amended soil,HDPE,PantyLiners,0,0,0,0
 Sludge amended soil (MP),HDPE,PantyLiners,0,0,0,0
 Release,HDPE,PantyLiners,0,0,0,0
 Incineration,PP,PantyLiners,0,0,0,0
-Landfill,PP,PantyLiners,7.216124992202152e-4,0.0010960405371743288,1.4015839395950611,2.1288334330526633
+Landfill,PP,PantyLiners,7.25515997084792e-4,0.0011170324411454416,1.409165681764365,2.169605891261504
 Sludge amended soil,PP,PantyLiners,0,0,0,0
 Sludge amended soil (MP),PP,PantyLiners,0,0,0,0
-Release,PP,PantyLiners,1.8669984291814104e-5,2.527383372580587e-5,0.03626260654322888,0.04908922653136488
+Release,PP,PantyLiners,1.8450247910937087e-5,2.5198883032667913e-5,0.035835813794052866,0.04894365021737754
 Incineration,PS,PantyLiners,0,0,0,0
 Landfill,PS,PantyLiners,0,0,0,0
 Sludge amended soil,PS,PantyLiners,0,0,0,0
@@ -1335,15 +1335,15 @@ Sludge amended soil,LDPE,SanitaryNapkins,0,0,0,0
 Sludge amended soil (MP),LDPE,SanitaryNapkins,0,0,0,0
 Release,LDPE,SanitaryNapkins,0,0,0,0
 Incineration,HDPE,SanitaryNapkins,0,0,0,0
-Landfill,HDPE,SanitaryNapkins,0.0011551661353978303,0.0018043214562788535,2.2436727532952583,3.5045235188137505
+Landfill,HDPE,SanitaryNapkins,0.0011753227854685048,0.0018557323893664563,2.282822902503627,3.604378687914959
 Sludge amended soil,HDPE,SanitaryNapkins,0,0,0,0
 Sludge amended soil (MP),HDPE,SanitaryNapkins,0,0,0,0
-Release,HDPE,SanitaryNapkins,3.307532008968041e-5,4.287913786423824e-5,0.06424201006046443,0.0832839107403798
+Release,HDPE,SanitaryNapkins,3.305827787287207e-5,4.4588982577038085e-5,0.06420890905764162,0.08660493260634176
 Incineration,PP,SanitaryNapkins,0,0,0,0
-Landfill,PP,SanitaryNapkins,0.001155686679886712,0.0019217581894071575,2.244683803957837,3.7326202317296273
+Landfill,PP,SanitaryNapkins,0.0011600198257601237,0.0019040249385813,2.2531000490625974,3.6981770373819813
 Sludge amended soil,PP,SanitaryNapkins,0,0,0,0
 Sludge amended soil (MP),PP,SanitaryNapkins,0,0,0,0
-Release,PP,SanitaryNapkins,3.391437927031285e-5,4.647467121488182e-5,0.06587171003547183,0.09026749514889011
+Release,PP,SanitaryNapkins,3.377610677428247e-5,4.5475054451401003e-5,0.06560314413627617,0.08832594507463462
 Incineration,PS,SanitaryNapkins,0,0,0,0
 Landfill,PS,SanitaryNapkins,0,0,0,0
 Sludge amended soil,PS,SanitaryNapkins,0,0,0,0
@@ -1360,10 +1360,10 @@ Sludge amended soil,PVC,SanitaryNapkins,0,0,0,0
 Sludge amended soil (MP),PVC,SanitaryNapkins,0,0,0,0
 Release,PVC,SanitaryNapkins,0,0,0,0
 Incineration,PET,SanitaryNapkins,0,0,0,0
-Landfill,PET,SanitaryNapkins,6.620800626529046e-4,0.001200342591122953,1.285954419502393,2.331418731726317
+Landfill,PET,SanitaryNapkins,6.467743707023852e-4,0.0011575597699574256,1.2562262592426707,2.2483218963735916
 Sludge amended soil,PET,SanitaryNapkins,0,0,0,0
 Sludge amended soil (MP),PET,SanitaryNapkins,0,0,0,0
-Release,PET,SanitaryNapkins,1.9017161655298408e-5,2.9558863571144445e-5,0.03693692720338427,0.05741201614268958
+Release,PET,SanitaryNapkins,1.9197500353180146e-5,2.9564129968676253e-5,0.037287198052228576,0.05742224503729449
 Incineration,LDPE,Agrotextiles,0,0,0,0
 Landfill,LDPE,Agrotextiles,0,0,0,0
 Sludge amended soil,LDPE,Agrotextiles,0,0,0,0
@@ -1373,12 +1373,12 @@ Incineration,HDPE,Agrotextiles,0,0,0,0
 Landfill,HDPE,Agrotextiles,0,0,0,0
 Sludge amended soil,HDPE,Agrotextiles,0,0,0,0
 Sludge amended soil (MP),HDPE,Agrotextiles,0,0,0,0
-Release,HDPE,Agrotextiles,1.7422254357998465e-4,1.4639633317423126e-4,0.3383914763962371,0.2843447828499894
+Release,HDPE,Agrotextiles,1.7498974773762005e-4,1.4662223527462685e-4,0.33988161276013645,0.2847835512418581
 Incineration,PP,Agrotextiles,0,0,0,0
 Landfill,PP,Agrotextiles,0,0,0,0
 Sludge amended soil,PP,Agrotextiles,0,0,0,0
 Sludge amended soil (MP),PP,Agrotextiles,0,0,0,0
-Release,PP,Agrotextiles,0.0014973702405932674,0.0011167036336340987,2.9083338815652318,2.1689672502628867
+Release,PP,Agrotextiles,0.0014896244978291721,0.0011189427987801082,2.893289368519626,2.1733163682592345
 Incineration,PS,Agrotextiles,0,0,0,0
 Landfill,PS,Agrotextiles,0,0,0,0
 Sludge amended soil,PS,Agrotextiles,0,0,0,0
@@ -1398,7 +1398,7 @@ Incineration,PET,Agrotextiles,0,0,0,0
 Landfill,PET,Agrotextiles,0,0,0,0
 Sludge amended soil,PET,Agrotextiles,0,0,0,0
 Sludge amended soil (MP),PET,Agrotextiles,0,0,0,0
-Release,PET,Agrotextiles,2.526432465359796e-4,1.9185589920362638e-4,0.4907075711335805,0.37264064484879506
+Release,PET,Agrotextiles,2.4968019248785195e-4,1.8906958856568324e-4,0.48495244775296337,0.36722880920974493
 Incineration,LDPE,MobilityTextiles,0,0,0,0
 Landfill,LDPE,MobilityTextiles,0,0,0,0
 Sludge amended soil,LDPE,MobilityTextiles,0,0,0,0
@@ -1443,12 +1443,12 @@ Incineration,HDPE,Geotextiles,0,0,0,0
 Landfill,HDPE,Geotextiles,0,0,0,0
 Sludge amended soil,HDPE,Geotextiles,0,0,0,0
 Sludge amended soil (MP),HDPE,Geotextiles,0,0,0,0
-Release,HDPE,Geotextiles,1.9418632779497697e-5,1.8083994423284866e-5,0.03771670233269114,0.0351244416841341
+Release,HDPE,Geotextiles,1.953647236249967e-5,1.7887087191320434e-5,0.03794558149867375,0.03474198986378774
 Incineration,PP,Geotextiles,0,0,0,0
 Landfill,PP,Geotextiles,0,0,0,0
 Sludge amended soil,PP,Geotextiles,0,0,0,0
 Sludge amended soil (MP),PP,Geotextiles,0,0,0,0
-Release,PP,Geotextiles,3.4164571420736557e-4,2.81965819569938e-4,0.6635765685627324,0.5476606414814619
+Release,PP,Geotextiles,3.491795234364723e-4,2.9282072951835475e-4,0.6782094442832881,0.5687440726386161
 Incineration,PS,Geotextiles,0,0,0,0
 Landfill,PS,Geotextiles,0,0,0,0
 Sludge amended soil,PS,Geotextiles,0,0,0,0
@@ -1468,7 +1468,7 @@ Incineration,PET,Geotextiles,0,0,0,0
 Landfill,PET,Geotextiles,0,0,0,0
 Sludge amended soil,PET,Geotextiles,0,0,0,0
 Sludge amended soil (MP),PET,Geotextiles,0,0,0,0
-Release,PET,Geotextiles,2.2382890000563824e-4,1.8677689013810763e-4,0.43474162629407936,0.3627757138186628
+Release,PET,Geotextiles,2.1859620277327462e-4,1.847212280863696e-4,0.4245781875931566,0.35878301286064934
 Incineration,LDPE,BuildingTextiles,0,0,0,0
 Landfill,LDPE,BuildingTextiles,0,0,0,0
 Sludge amended soil,LDPE,BuildingTextiles,0,0,0,0
@@ -1478,12 +1478,12 @@ Incineration,HDPE,BuildingTextiles,0,0,0,0
 Landfill,HDPE,BuildingTextiles,0,0,0,0
 Sludge amended soil,HDPE,BuildingTextiles,0,0,0,0
 Sludge amended soil (MP),HDPE,BuildingTextiles,0,0,0,0
-Release,HDPE,BuildingTextiles,7.733827686082189e-5,6.686513330598069e-5,0.15021370455919023,0.12987177614275996
+Release,HDPE,BuildingTextiles,7.566912443166625e-5,6.565322272813356e-5,0.1469717190891926,0.12751788897482508
 Incineration,PP,BuildingTextiles,0,0,0,0
 Landfill,PP,BuildingTextiles,0,0,0,0
 Sludge amended soil,PP,BuildingTextiles,0,0,0,0
 Sludge amended soil (MP),PP,BuildingTextiles,0,0,0,0
-Release,PP,BuildingTextiles,0.001394281939129965,0.0010715766389847168,2.7081060475861456,2.081317339803861
+Release,PP,BuildingTextiles,0.0013925412367509782,0.001077442900532605,2.704725091046951,2.0927113469474024
 Incineration,PS,BuildingTextiles,0,0,0,0
 Landfill,PS,BuildingTextiles,0,0,0,0
 Sludge amended soil,PS,BuildingTextiles,0,0,0,0
@@ -1503,22 +1503,22 @@ Incineration,PET,BuildingTextiles,0,0,0,0
 Landfill,PET,BuildingTextiles,0,0,0,0
 Sludge amended soil,PET,BuildingTextiles,0,0,0,0
 Sludge amended soil (MP),PET,BuildingTextiles,0,0,0,0
-Release,PET,BuildingTextiles,0.0019084538923539378,0.0014864939129385006,3.7067793696359903,2.8872088509162785
+Release,PET,BuildingTextiles,0.0019315904295436424,0.001505065912448614,3.7517173370048695,2.9232811421635487
 Incineration,LDPE,TechnicalHouseholdTextiles,0,0,0,0
 Landfill,LDPE,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil,LDPE,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil (MP),LDPE,TechnicalHouseholdTextiles,0,0,0,0
 Release,LDPE,TechnicalHouseholdTextiles,0,0,0,0
 Incineration,HDPE,TechnicalHouseholdTextiles,0,0,0,0
-Landfill,HDPE,TechnicalHouseholdTextiles,4.967511914897274e-7,3.143124003709054e-7,9.648370735250262e-4,6.104872252787783e-4
+Landfill,HDPE,TechnicalHouseholdTextiles,7.901988476684994e-7,4.8013563638836e-7,0.001534798822325702,9.325647733601889e-4
 Sludge amended soil,HDPE,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil (MP),HDPE,TechnicalHouseholdTextiles,0,0,0,0
-Release,HDPE,TechnicalHouseholdTextiles,1.1900556188846393e-6,1.027352528046479e-6,0.002311438402821453,0.0019954210953501065
+Release,HDPE,TechnicalHouseholdTextiles,1.3502258648539628e-6,1.0951857633222525e-6,0.0026225361798058924,0.002127173210558803
 Incineration,PP,TechnicalHouseholdTextiles,0,0,0,0
-Landfill,PP,TechnicalHouseholdTextiles,1.8865718273742835e-5,9.975990904107767e-6,0.03664277956656308,0.01937631159085134
+Landfill,PP,TechnicalHouseholdTextiles,3.0471715996860532e-5,1.5147984699450996e-5,0.05918504432677265,0.029421846344021126
 Sludge amended soil,PP,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil (MP),PP,TechnicalHouseholdTextiles,0,0,0,0
-Release,PP,TechnicalHouseholdTextiles,4.557040940544468e-5,3.5241636156875086e-5,0.08851115247097664,0.06844963369662349
+Release,PP,TechnicalHouseholdTextiles,5.245409393812707e-5,3.75974765117322e-5,0.1018812946132932,0.07302536930151635
 Incineration,PS,TechnicalHouseholdTextiles,0,0,0,0
 Landfill,PS,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil,PS,TechnicalHouseholdTextiles,0,0,0,0
@@ -1535,25 +1535,25 @@ Sludge amended soil,PVC,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil (MP),PVC,TechnicalHouseholdTextiles,0,0,0,0
 Release,PVC,TechnicalHouseholdTextiles,0,0,0,0
 Incineration,PET,TechnicalHouseholdTextiles,0,0,0,0
-Landfill,PET,TechnicalHouseholdTextiles,8.436841281718124e-5,4.43393471019166e-5,0.16386829848633352,0.08612006701288052
+Landfill,PET,TechnicalHouseholdTextiles,1.3523579961834857e-4,6.716960174421692e-5,0.26266774066163984,0.1304631434951917
 Sludge amended soil,PET,TechnicalHouseholdTextiles,0,0,0,0
 Sludge amended soil (MP),PET,TechnicalHouseholdTextiles,0,0,0,0
-Release,PET,TechnicalHouseholdTextiles,2.0400781166089073e-4,1.5639688034020573e-4,0.3962432367577099,0.3037687899315452
+Release,PET,TechnicalHouseholdTextiles,2.2938540117042918e-4,1.6448739983738258e-4,0.4455339875701492,0.31948296090624073
 Incineration,LDPE,TechnicalClothing,0,0,0,0
 Landfill,LDPE,TechnicalClothing,0,0,0,0
 Sludge amended soil,LDPE,TechnicalClothing,0,0,0,0
 Sludge amended soil (MP),LDPE,TechnicalClothing,0,0,0,0
 Release,LDPE,TechnicalClothing,0,0,0,0
 Incineration,HDPE,TechnicalClothing,0,0,0,0
-Landfill,HDPE,TechnicalClothing,3.868569071655519e-5,2.8937198243250843e-5,0.0751390016928168,0.05620455903749763
+Landfill,HDPE,TechnicalClothing,4.233120099452013e-5,3.155957959726082e-5,0.0822196560090125,0.0612979957410549
 Sludge amended soil,HDPE,TechnicalClothing,0,0,0,0
 Sludge amended soil (MP),HDPE,TechnicalClothing,0,0,0,0
-Release,HDPE,TechnicalClothing,2.750175709989362e-5,2.421859904061481e-5,0.05341650969669833,0.0470396500774292
+Release,HDPE,TechnicalClothing,2.9734649496313405e-5,2.59250884244358e-5,0.05775344416644183,0.050354154906596615
 Incineration,PP,TechnicalClothing,0,0,0,0
-Landfill,PP,TechnicalClothing,6.827829525792081e-4,4.5347536153089e-4,1.3261655273411117,0.8807826699379243
+Landfill,PP,TechnicalClothing,7.606902526533869e-4,4.987687503930194e-4,1.4774844425195188,0.9687557669499558
 Sludge amended soil,PP,TechnicalClothing,0,0,0,0
 Sludge amended soil (MP),PP,TechnicalClothing,0,0,0,0
-Release,PP,TechnicalClothing,4.951295943595845e-4,4.095814971431517e-4,0.9616874544475329,0.7955278615205285
+Release,PP,TechnicalClothing,5.344217989445971e-4,4.3677467388744657e-4,1.0380044846502356,0.8483450173105953
 Incineration,PS,TechnicalClothing,0,0,0,0
 Landfill,PS,TechnicalClothing,0,0,0,0
 Sludge amended soil,PS,TechnicalClothing,0,0,0,0
@@ -1570,10 +1570,10 @@ Sludge amended soil,PVC,TechnicalClothing,0,0,0,0
 Sludge amended soil (MP),PVC,TechnicalClothing,0,0,0,0
 Release,PVC,TechnicalClothing,0,0,0,0
 Incineration,PET,TechnicalClothing,0,0,0,0
-Landfill,PET,TechnicalClothing,0.0015172972914182306,0.00102283126460782,2.9470380814369688,1.9866394705457262
+Landfill,PET,TechnicalClothing,0.0016975038110791372,0.0011634251937266801,3.297052201258873,2.259714276304358
 Sludge amended soil,PET,TechnicalClothing,0,0,0,0
 Sludge amended soil (MP),PET,TechnicalClothing,0,0,0,0
-Release,PET,TechnicalClothing,0.0010947663178072652,9.031730557662809e-4,2.1263585238703424,1.754227997720292
+Release,PET,TechnicalClothing,0.0011837097834104643,9.959820038126686e-4,2.2991129219109543,1.9344903007888987
 Incineration,LDPE,OtherTechnicalTextiles,0,0,0,0
 Landfill,LDPE,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil,LDPE,OtherTechnicalTextiles,0,0,0,0
@@ -1583,12 +1583,12 @@ Incineration,HDPE,OtherTechnicalTextiles,0,0,0,0
 Landfill,HDPE,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil,HDPE,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil (MP),HDPE,OtherTechnicalTextiles,0,0,0,0
-Release,HDPE,OtherTechnicalTextiles,1.4065060122413256e-9,4.8435530838931924e-8,2.731848796731751e-6,9.40760618794261e-5
+Release,HDPE,OtherTechnicalTextiles,8.96037011892271e-10,3.278456296825136e-8,1.7403676994343476e-6,6.367727412232835e-5
 Incineration,PP,OtherTechnicalTextiles,0,0,0,0
 Landfill,PP,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil,PP,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil (MP),PP,OtherTechnicalTextiles,0,0,0,0
-Release,PP,OtherTechnicalTextiles,3.4064416593091587e-6,1.276167425661438e-5,0.006616312669215913,0.02478692885689054
+Release,PP,OtherTechnicalTextiles,3.405750323033678e-6,1.258630984426888e-5,0.006614969890617122,0.0244463195351485
 Incineration,PS,OtherTechnicalTextiles,0,0,0,0
 Landfill,PS,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil,PS,OtherTechnicalTextiles,0,0,0,0
@@ -1608,39 +1608,39 @@ Incineration,PET,OtherTechnicalTextiles,0,0,0,0
 Landfill,PET,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil,PET,OtherTechnicalTextiles,0,0,0,0
 Sludge amended soil (MP),PET,OtherTechnicalTextiles,0,0,0,0
-Release,PET,OtherTechnicalTextiles,6.286550359456059e-5,8.276066353860931e-5,0.12210331762255507,0.16074557601384723
-Incineration,LDPE,Post-consumer processes,0.8266971083953268,0.40746042158838464,1605.6891909281776,791.4081082797771
-Landfill,LDPE,Post-consumer processes,2.961523435218971,0.9553162497476948,5752.150479686457,1855.5054330786236
+Release,PET,OtherTechnicalTextiles,6.277220214757578e-5,8.327009940720199e-5,0.12192209874154039,0.16173505046508627
+Incineration,LDPE,Post-consumer processes,0.4727141698458372,0.29103785908401036,918.1501002143073,565.2812133202754
+Landfill,LDPE,Post-consumer processes,2.824607936815842,0.809570721634046,5486.220269427008,1572.42470527439
 Sludge amended soil,LDPE,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),LDPE,Post-consumer processes,0,0,0,0
-Release,LDPE,Post-consumer processes,0.001212488127914641,7.16723185060282e-4,2.35500894021548,1.392087451923905
-Incineration,HDPE,Post-consumer processes,0.720630529513896,0.47592432103464666,1399.676665301679,924.385158995536
-Landfill,HDPE,Post-consumer processes,4.444190623297335,1.2371930586803852,8631.926704212518,2402.9931896949342
+Release,LDPE,Post-consumer processes,0.0013674697816139852,7.24299003721955e-4,2.656028943321877,1.406801922331443
+Incineration,HDPE,Post-consumer processes,0.5583860060283963,0.3670495388102561,1084.5500306462911,712.9182756509232
+Landfill,HDPE,Post-consumer processes,3.86119551472774,1.0426333423540166,7499.578550713774,2025.1009359023737
 Sludge amended soil,HDPE,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),HDPE,Post-consumer processes,0,0,0,0
-Release,HDPE,Post-consumer processes,0.002830417690923344,0.002292528217595662,5.497504522483698,4.452764793185774
-Incineration,PP,Post-consumer processes,1.1188117578346035,0.7026175790153852,2173.0618481603624,1364.6902118370904
-Landfill,PP,Post-consumer processes,5.83040133360682,1.545345333379938,11324.35604899791,3001.51563717928
+Release,HDPE,Post-consumer processes,0.0031101951047052445,0.002363912971081487,6.040914635587193,4.591415002440468
+Incineration,PP,Post-consumer processes,0.8481383927690163,0.5468087538808254,1647.3344781909786,1062.0635982574227
+Landfill,PP,Post-consumer processes,5.265038411443037,1.323717883195408,10226.254792986447,2571.0498746159756
 Sludge amended soil,PP,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),PP,Post-consumer processes,0,0,0,0
-Release,PP,Post-consumer processes,0.0019648880550019146,0.0011602976068638498,3.8163911295450457,2.253639581753794
-Incineration,PS,Post-consumer processes,0.3093619317375976,0.21372428451122094,600.8719576144694,415.1154878775984
-Landfill,PS,Post-consumer processes,1.471869957312721,0.4458153525555216,2858.8048233244717,865.9046771528325
+Release,PP,Post-consumer processes,0.00309613712916571,0.0013724296088279567,6.0136099079657575,2.665662388105305
+Incineration,PS,Post-consumer processes,0.21118837875917137,0.16406452147446993,410.1900122542684,318.6616066163676
+Landfill,PS,Post-consumer processes,1.3841696975242754,0.4054506060658808,2688.4650970161997,787.5044547802406
 Sludge amended soil,PS,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),PS,Post-consumer processes,0,0,0,0
-Release,PS,Post-consumer processes,1.7044716738084524e-4,8.339172002212545e-5,0.331058584224384,0.16197127350831875
-Incineration,EPS,Post-consumer processes,1.6468168934485075,0.6655227261685315,3198.6032833487243,1292.6410856814666
-Landfill,EPS,Post-consumer processes,0.26291721638074905,0.08558962524005351,510.66264556185536,166.24025257607192
+Release,PS,Post-consumer processes,5.06510142552868e-4,2.268234384271106e-4,0.9837918298411553,0.440557901597752
+Incineration,EPS,Post-consumer processes,0.23219715219465625,0.22066712987108014,450.99523592983707,428.60053776515747
+Landfill,EPS,Post-consumer processes,1.5385882255612755,0.6019424781200686,2988.391344283877,1169.149523885499
 Sludge amended soil,EPS,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),EPS,Post-consumer processes,0,0,0,0
-Release,EPS,Post-consumer processes,0.0027180241886000283,0.002576647797483453,5.279203248681722,5.004608671341354
-Incineration,PVC,Post-consumer processes,3.2220716529909335,1.2440890727933562,6258.211832440072,2416.387279512399
-Landfill,PVC,Post-consumer processes,1.107107103991657,0.37277776297636844,2150.327964167886,724.0441735563769
+Release,EPS,Post-consumer processes,0.0026837978731439663,0.0025350512000760967,5.212725666729402,4.923815831789721
+Incineration,PVC,Post-consumer processes,0.4389588257704044,0.34527948897266086,852.5872833524087,670.6344290580083
+Landfill,PVC,Post-consumer processes,3.180919778879551,0.9905043186517248,6178.282776470172,1923.8510233982865
 Sludge amended soil,PVC,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),PVC,Post-consumer processes,0,0,0,0
-Release,PVC,Post-consumer processes,0.005161177225646497,0.004862046009007234,10.024525790070012,9.443524893430645
-Incineration,PET,Post-consumer processes,0.7912856977518986,0.5309739904359357,1536.909805191556,1031.3078253798365
-Landfill,PET,Post-consumer processes,4.033794875933405,1.2578157986510359,7834.817329021579,2443.0486227210304
+Release,PVC,Post-consumer processes,0.005415801932657769,0.004714365789496572,10.519081940852802,9.156686425297554
+Incineration,PET,Post-consumer processes,0.6117217542133173,0.4233044111995888,1188.1437573944456,822.1818010888285
+Landfill,PET,Post-consumer processes,3.4696774896451097,1.0956853507740714,6739.135270406445,2128.1435564849744
 Sludge amended soil,PET,Post-consumer processes,0,0,0,0
 Sludge amended soil (MP),PET,Post-consumer processes,0,0,0,0
-Release,PET,Post-consumer processes,8.190649106410303e-4,3.893291638479329e-4,1.5908652157229324,0.7561918673178524
+Release,PET,Post-consumer processes,9.021880177620209e-4,3.894091295623192e-4,1.7523147638889025,0.7563471842796889

@@ -1,102 +1,102 @@
 "prod","dest","mean","sd"
 "Pre-consumer processes","Soil",0,0
-"Pre-consumer processes","Soil (MP)",0.000511538714789325,0.000125117148452106
+"Pre-consumer processes","Soil (MP)",0.000418324513841265,0.00010557460976795
 "Pre-consumer processes","Fresh water",0,0
-"Pre-consumer processes","Fresh water (MP)",1.44875950760092e-05,4.56931690776484e-06
-"Pre-consumer processes","Subsurface soil (MP)",6.30902670765274e-06,5.31888569206422e-06
+"Pre-consumer processes","Fresh water (MP)",1.40255447571436e-05,4.35661804339089e-06
+"Pre-consumer processes","Subsurface soil (MP)",5.95206419067931e-06,5.18676084840019e-06
 "Pre-consumer processes","Coastal and ocean water",0,0
 "Pre-consumer processes","Coastal and ocean water (MP)",0,0
-"ConsumerFilms","Soil",0.00581397235249632,0.00265663640883043
-"ConsumerFilms","Soil (MP)",0.000290224845377342,0.000109931518715992
-"ConsumerFilms","Fresh water",6.1784713992267e-05,3.22319484255297e-05
+"ConsumerFilms","Soil",0.00589937758181965,0.00273920528711401
+"ConsumerFilms","Soil (MP)",0.000290895317794873,0.000109103720721362
+"ConsumerFilms","Fresh water",6.21781400189585e-05,3.26490418052031e-05
 "ConsumerFilms","Fresh water (MP)",0,0
 "ConsumerFilms","Subsurface soil (MP)",0,0
-"ConsumerFilms","Coastal and ocean water",1.15397130061512e-05,5.89644268596726e-06
+"ConsumerFilms","Coastal and ocean water",1.16336628554523e-05,6.01855782035637e-06
 "ConsumerFilms","Coastal and ocean water (MP)",0,0
-"ConsumerBags","Soil",0.0064390139641255,0.00405822190852654
-"ConsumerBags","Soil (MP)",0.000291394732998183,0.000137669406401596
-"ConsumerBags","Fresh water",6.91952559499253e-05,5.06453433661305e-05
+"ConsumerBags","Soil",0.00650150283390264,0.00407343986104444
+"ConsumerBags","Soil (MP)",0.000290501203606249,0.000139615492051405
+"ConsumerBags","Fresh water",6.90124140654284e-05,4.96574106167171e-05
 "ConsumerBags","Fresh water (MP)",0,0
 "ConsumerBags","Subsurface soil (MP)",0,0
-"ConsumerBags","Coastal and ocean water",1.28678491757687e-05,9.15723258200943e-06
+"ConsumerBags","Coastal and ocean water",1.29066400125316e-05,9.06961790222787e-06
 "ConsumerBags","Coastal and ocean water (MP)",0,0
-"ConsumerBottles","Soil",0.0061857678655318,0.00543875986173966
-"ConsumerBottles","Soil (MP)",5.89539152008097e-05,2.71326418860441e-05
-"ConsumerBottles","Fresh water",7.00453562224973e-05,6.60416574901603e-05
+"ConsumerBottles","Soil",0.00633552543245999,0.00559403832725933
+"ConsumerBottles","Soil (MP)",5.88158396837229e-05,2.68755653877918e-05
+"ConsumerBottles","Fresh water",6.98932862639015e-05,6.80938182276826e-05
 "ConsumerBottles","Fresh water (MP)",0,0
 "ConsumerBottles","Subsurface soil (MP)",0,0
-"ConsumerBottles","Coastal and ocean water",1.31676423567735e-05,1.23794513037969e-05
+"ConsumerBottles","Coastal and ocean water",1.29736497203813e-05,1.2243961893172e-05
 "ConsumerBottles","Coastal and ocean water (MP)",0,0
-"ConsumerOther","Soil",0.00210408638099647,0.000849087718854677
-"ConsumerOther","Soil (MP)",5.84692067747732e-05,2.00821012064367e-05
-"ConsumerOther","Fresh water",2.17047718008259e-05,1.03223774979578e-05
+"ConsumerOther","Soil",0.00212792606779282,0.000872488113601818
+"ConsumerOther","Soil (MP)",5.90294785600029e-05,2.05383704376527e-05
+"ConsumerOther","Fresh water",2.16740704953716e-05,1.01616951074233e-05
 "ConsumerOther","Fresh water (MP)",0,0
 "ConsumerOther","Subsurface soil (MP)",0,0
-"ConsumerOther","Coastal and ocean water",4.10089941893462e-06,1.8840750949339e-06
+"ConsumerOther","Coastal and ocean water",4.08338668278269e-06,1.85189718108565e-06
 "ConsumerOther","Coastal and ocean water (MP)",0,0
-"AgriculturalPackagingFilms","Soil",0.0013721992085607,0.000346001180425037
-"AgriculturalPackagingFilms","Soil (MP)",0.000290301599839527,0.000137732350516928
-"AgriculturalPackagingFilms","Fresh water",7.13042814815382e-07,3.03343267256778e-07
+"AgriculturalPackagingFilms","Soil",0.00137344118771629,0.000349266440032954
+"AgriculturalPackagingFilms","Soil (MP)",0.000290432810986236,0.00013672619664331
+"AgriculturalPackagingFilms","Fresh water",7.19498338995776e-07,3.04023183843476e-07
 "AgriculturalPackagingFilms","Fresh water (MP)",0,0
 "AgriculturalPackagingFilms","Subsurface soil (MP)",0,0
-"AgriculturalPackagingFilms","Coastal and ocean water",2.06325343288155e-07,9.19980362307498e-08
+"AgriculturalPackagingFilms","Coastal and ocean water",2.07342584597118e-07,9.19526036685203e-08
 "AgriculturalPackagingFilms","Coastal and ocean water (MP)",0,0
-"AgriculturalPackagingBottles","Soil",0.0128532800434785,0.00770692899825449
-"AgriculturalPackagingBottles","Soil (MP)",5.86510346207454e-05,3.71469123836814e-05
-"AgriculturalPackagingBottles","Fresh water",7.22482077102283e-07,4.09391689830742e-07
+"AgriculturalPackagingBottles","Soil",0.0128685286270039,0.00776759219888915
+"AgriculturalPackagingBottles","Soil (MP)",5.8915465973442e-05,3.75455541095097e-05
+"AgriculturalPackagingBottles","Fresh water",7.17862110246321e-07,4.1261050184993e-07
 "AgriculturalPackagingBottles","Fresh water (MP)",0,0
 "AgriculturalPackagingBottles","Subsurface soil (MP)",0,0
-"AgriculturalPackagingBottles","Coastal and ocean water",2.07824233536775e-07,1.22252980329242e-07
+"AgriculturalPackagingBottles","Coastal and ocean water",2.08227959390053e-07,1.2458068128505e-07
 "AgriculturalPackagingBottles","Coastal and ocean water (MP)",0,0
-"BuildingPackagingFilms","Soil",0.000699664172240281,0.000532499995097954
+"BuildingPackagingFilms","Soil",0.000696704942605414,0.000529634907491891
 "BuildingPackagingFilms","Soil (MP)",0,0
 "BuildingPackagingFilms","Fresh water",0,0
 "BuildingPackagingFilms","Fresh water (MP)",0,0
 "BuildingPackagingFilms","Subsurface soil (MP)",0,0
 "BuildingPackagingFilms","Coastal and ocean water",0,0
 "BuildingPackagingFilms","Coastal and ocean water (MP)",0,0
-"OtherNonConsumerFilms","Soil",0.000941066421819247,0.000470515667485967
+"OtherNonConsumerFilms","Soil",0.000938020835208988,0.000463634735877235
 "OtherNonConsumerFilms","Soil (MP)",0,0
-"OtherNonConsumerFilms","Fresh water",0.000118207110703559,7.08397224878847e-05
+"OtherNonConsumerFilms","Fresh water",0.000117820664602781,7.04317863458822e-05
 "OtherNonConsumerFilms","Fresh water (MP)",0,0
 "OtherNonConsumerFilms","Subsurface soil (MP)",0,0
-"OtherNonConsumerFilms","Coastal and ocean water",1.99397505788385e-05,1.27810243705628e-05
+"OtherNonConsumerFilms","Coastal and ocean water",1.98091348349216e-05,1.27969257817598e-05
 "OtherNonConsumerFilms","Coastal and ocean water (MP)",0,0
-"NonConsumerBags","Soil",0.000942726361749714,0.000579868343358455
+"NonConsumerBags","Soil",0.000937736277603409,0.000573022337825879
 "NonConsumerBags","Soil (MP)",0,0
-"NonConsumerBags","Fresh water",0.00011817618754779,8.5770736574185e-05
+"NonConsumerBags","Fresh water",0.000118183233278774,8.71360287413567e-05
 "NonConsumerBags","Fresh water (MP)",0,0
 "NonConsumerBags","Subsurface soil (MP)",0,0
-"NonConsumerBags","Coastal and ocean water",1.98909497908132e-05,1.56051717525687e-05
+"NonConsumerBags","Coastal and ocean water",1.97498673936751e-05,1.56172910143e-05
 "NonConsumerBags","Coastal and ocean water (MP)",0,0
-"NonConsumerOther","Soil",0.000938905087194855,0.000317877932093095
+"NonConsumerOther","Soil",0.000944438399084687,0.000319731958603927
 "NonConsumerOther","Soil (MP)",0,0
-"NonConsumerOther","Fresh water",0.000118041043579349,4.80089988090189e-05
+"NonConsumerOther","Fresh water",0.000118838479834845,4.81085316335866e-05
 "NonConsumerOther","Fresh water (MP)",0,0
 "NonConsumerOther","Subsurface soil (MP)",0,0
-"NonConsumerOther","Coastal and ocean water",1.97542747810214e-05,8.71164670091145e-06
+"NonConsumerOther","Coastal and ocean water",1.99228016871588e-05,8.65570082333364e-06
 "NonConsumerOther","Coastal and ocean water (MP)",0,0
 "PipesDucts","Soil",0,0
-"PipesDucts","Soil (MP)",9.00421301014574e-07,1.0677780959841e-07
+"PipesDucts","Soil (MP)",9.01272904920051e-07,1.07761861280115e-07
 "PipesDucts","Fresh water",0,0
 "PipesDucts","Fresh water (MP)",0,0
-"PipesDucts","Subsurface soil (MP)",6.29441027424425e-06,7.60309303552115e-07
+"PipesDucts","Subsurface soil (MP)",6.2934871697158e-06,7.50368891765949e-07
 "PipesDucts","Coastal and ocean water",0,0
 "PipesDucts","Coastal and ocean water (MP)",0,0
-"Insulation","Soil",0.000679289207376165,0.00046670016235835
-"Insulation","Soil (MP)",9.69767961270137e-05,1.94816504124292e-05
-"Insulation","Fresh water",1.09906249598199e-05,8.66622043926675e-06
-"Insulation","Fresh water (MP)",1.76225240116866e-06,1.11191449419835e-06
+"Insulation","Soil",0.000680059856833953,0.000467165868305358
+"Insulation","Soil (MP)",0.000105893186278703,2.28358634020136e-05
+"Insulation","Fresh water",1.07919967136873e-05,8.54156059852573e-06
+"Insulation","Fresh water (MP)",1.9295396138138e-06,1.12174182416161e-06
 "Insulation","Subsurface soil (MP)",0,0
-"Insulation","Coastal and ocean water",7.52170250441235e-06,5.99460723657182e-06
-"Insulation","Coastal and ocean water (MP)",1.26472858269265e-06,8.73292113580902e-07
-"WallFloorCoverings","Soil",0.000685150202651313,0.000548067675259666
-"WallFloorCoverings","Soil (MP)",0.000389318312206624,0.00030475926291329
+"Insulation","Coastal and ocean water",7.40378382264825e-06,5.90236959350978e-06
+"Insulation","Coastal and ocean water (MP)",1.38720520384581e-06,8.82205718722072e-07
+"WallFloorCoverings","Soil",0.000690695198675863,0.000548075368091277
+"WallFloorCoverings","Soil (MP)",0.000384576261388907,0.000302929121195865
 "WallFloorCoverings","Fresh water",0,0
-"WallFloorCoverings","Fresh water (MP)",1.00487116858366e-05,8.10406907857607e-06
-"WallFloorCoverings","Subsurface soil (MP)",1.03993336216565e-05,1.01541775431719e-05
+"WallFloorCoverings","Fresh water (MP)",9.97265172140545e-06,8.06860236636846e-06
+"WallFloorCoverings","Subsurface soil (MP)",1.03492809314302e-05,1.0252334408994e-05
 "WallFloorCoverings","Coastal and ocean water",0,0
-"WallFloorCoverings","Coastal and ocean water (MP)",5.09271423313098e-06,5.88145374350807e-06
+"WallFloorCoverings","Coastal and ocean water (MP)",5.06022018185582e-06,5.82787066101771e-06
 "WindowsProfilesFittedFurniture","Soil",0,0
 "WindowsProfilesFittedFurniture","Soil (MP)",0,0
 "WindowsProfilesFittedFurniture","Fresh water",0,0
@@ -104,108 +104,108 @@
 "WindowsProfilesFittedFurniture","Subsurface soil (MP)",0,0
 "WindowsProfilesFittedFurniture","Coastal and ocean water",0,0
 "WindowsProfilesFittedFurniture","Coastal and ocean water (MP)",0,0
-"Lining","Soil",0.000695345259177876,0.000547610789944431
+"Lining","Soil",0.00069636700313248,0.000548977757855114
 "Lining","Soil (MP)",0,0
 "Lining","Fresh water",0,0
 "Lining","Fresh water (MP)",0,0
 "Lining","Subsurface soil (MP)",0,0
 "Lining","Coastal and ocean water",0,0
 "Lining","Coastal and ocean water (MP)",0,0
-"AutomotivePC","Soil",0.000694410096941663,0.000161700944518069
+"AutomotivePC","Soil",0.00069236490111475,0.000163937585369329
 "AutomotivePC","Soil (MP)",0,0
 "AutomotivePC","Fresh water",0,0
 "AutomotivePC","Fresh water (MP)",0,0
 "AutomotivePC","Subsurface soil (MP)",0,0
 "AutomotivePC","Coastal and ocean water",0,0
 "AutomotivePC","Coastal and ocean water (MP)",0,0
-"EEEPC","Soil",0.000241121713037631,8.99748170970622e-05
+"EEEPC","Soil",0.000240160707841801,9.06904193692596e-05
 "EEEPC","Soil (MP)",0,0
-"EEEPC","Fresh water",7.21047183973562e-07,2.66902489884437e-07
+"EEEPC","Fresh water",7.20094998940057e-07,2.6739190003886e-07
 "EEEPC","Fresh water (MP)",0,0
 "EEEPC","Subsurface soil (MP)",0,0
-"EEEPC","Coastal and ocean water",2.08560585448861e-07,7.98670847385843e-08
+"EEEPC","Coastal and ocean water",2.07334884122239e-07,7.9448019807018e-08
 "EEEPC","Coastal and ocean water (MP)",0,0
-"AgriculturalFilms","Soil",0.00239283654065782,0.000937172394972058
-"AgriculturalFilms","Soil (MP)",0.0256601939486182,0.00650916761096538
-"AgriculturalFilms","Fresh water",7.16514747258972e-07,4.08399532810251e-07
+"AgriculturalFilms","Soil",0.00240515212676098,0.000939318758664954
+"AgriculturalFilms","Soil (MP)",0.0255859857787058,0.00658871250984306
+"AgriculturalFilms","Fresh water",7.16048836832966e-07,3.9616680568812e-07
 "AgriculturalFilms","Fresh water (MP)",0,0
 "AgriculturalFilms","Subsurface soil (MP)",0,0
-"AgriculturalFilms","Coastal and ocean water",2.07264069013745e-07,1.22430118065556e-07
+"AgriculturalFilms","Coastal and ocean water",2.07104381984252e-07,1.20152989709571e-07
 "AgriculturalFilms","Coastal and ocean water (MP)",0,0
-"AgriculturalPipes","Soil",0.0301655278573679,0.00979576261990693
-"AgriculturalPipes","Soil (MP)",0.00105988785170923,0.000222090105306339
-"AgriculturalPipes","Fresh water",7.16836986122011e-07,2.17045531178866e-07
+"AgriculturalPipes","Soil",0.0300976215292245,0.0098179794700697
+"AgriculturalPipes","Soil (MP)",0.00106186174091484,0.000224870617039593
+"AgriculturalPipes","Fresh water",7.1854051104386e-07,2.19701580618408e-07
 "AgriculturalPipes","Fresh water (MP)",0,0
 "AgriculturalPipes","Subsurface soil (MP)",0,0
-"AgriculturalPipes","Coastal and ocean water",2.07444492550342e-07,6.57394618788373e-08
+"AgriculturalPipes","Coastal and ocean water",2.07109074417801e-07,6.56544052075795e-08
 "AgriculturalPipes","Coastal and ocean water (MP)",0,0
-"AgriculturalOther","Soil",0.0209100331638297,0.00740611531875828
-"AgriculturalOther","Soil (MP)",0.00105728419890533,0.000294108932274319
-"AgriculturalOther","Fresh water",7.17891834267273e-07,2.85102728475023e-07
+"AgriculturalOther","Soil",0.020910332432624,0.00732903667634481
+"AgriculturalOther","Soil (MP)",0.00106006554751742,0.00029910071914842
+"AgriculturalOther","Fresh water",7.14025348596959e-07,2.88562318933213e-07
 "AgriculturalOther","Fresh water (MP)",0,0
 "AgriculturalOther","Subsurface soil (MP)",0,0
-"AgriculturalOther","Coastal and ocean water",2.07551487500705e-07,8.61794320554175e-08
+"AgriculturalOther","Coastal and ocean water",2.06878346220676e-07,8.83584291741467e-08
 "AgriculturalOther","Coastal and ocean water (MP)",0,0
-"Household","Soil",0.000310533540821328,6.9884156004337e-05
-"Household","Soil (MP)",0.000445855172296335,0.000144558720107325
-"Household","Fresh water",7.18278650127063e-07,1.94625394292863e-07
-"Household","Fresh water (MP)",1.00026224855256e-05,3.76454525624228e-06
-"Household","Subsurface soil (MP)",1.03984528776751e-05,4.89866304647194e-06
-"Household","Coastal and ocean water",2.07527624317818e-07,5.84275858762648e-08
-"Household","Coastal and ocean water (MP)",5.03566203883066e-06,2.72734207665833e-06
-"TamponApplicators","Soil",0.000242520669246589,0.000140048156367057
+"Household","Soil",0.000310359504288208,6.98428121980487e-05
+"Household","Soil (MP)",0.000444356376443254,0.000146153577647776
+"Household","Fresh water",7.17244915309279e-07,1.94858109971212e-07
+"Household","Fresh water (MP)",9.99995550256264e-06,3.78941739158575e-06
+"Household","Subsurface soil (MP)",1.0336235907716e-05,4.84405123458979e-06
+"Household","Coastal and ocean water",2.07337629160042e-07,5.90226579597141e-08
+"Household","Coastal and ocean water (MP)",5.04798639481666e-06,2.73017393635137e-06
+"TamponApplicators","Soil",0.000243645196503752,0.000139364411664542
 "TamponApplicators","Soil (MP)",0,0
-"TamponApplicators","Fresh water",0.00549527180357648,0.00405852380995719
+"TamponApplicators","Fresh water",0.00554279143738745,0.00403108397029116
 "TamponApplicators","Fresh water (MP)",0,0
 "TamponApplicators","Subsurface soil (MP)",0,0
-"TamponApplicators","Coastal and ocean water",2.08501890473217e-07,1.22277937968942e-07
+"TamponApplicators","Coastal and ocean water",2.08982997146289e-07,1.2284380699887e-07
 "TamponApplicators","Coastal and ocean water (MP)",0,0
-"Furniture","Soil",0.000240121734889672,7.19006139643328e-05
+"Furniture","Soil",0.000241244830658023,7.1442891558971e-05
 "Furniture","Soil (MP)",0,0
-"Furniture","Fresh water",7.17383773366465e-07,2.08515530500241e-07
+"Furniture","Fresh water",7.20004536896108e-07,2.08624031623639e-07
 "Furniture","Fresh water (MP)",0,0
 "Furniture","Subsurface soil (MP)",0,0
-"Furniture","Coastal and ocean water",2.07326892928327e-07,6.39495705306862e-08
+"Furniture","Coastal and ocean water",2.07905818290052e-07,6.30704278180627e-08
 "Furniture","Coastal and ocean water (MP)",0,0
-"FabricCoatings","Soil",0.000240678509092271,0.000138848686169902
-"FabricCoatings","Soil (MP)",0.00540546252216843,0.00129527059941646
-"FabricCoatings","Fresh water",7.18745612383514e-07,4.05957505153774e-07
-"FabricCoatings","Fresh water (MP)",0.000328996497120278,0.000131432636736222
-"FabricCoatings","Subsurface soil (MP)",0.000296223964990353,0.000218987385417771
-"FabricCoatings","Coastal and ocean water",2.08450070004144e-07,1.23683549560509e-07
-"FabricCoatings","Coastal and ocean water (MP)",3.79024441347105e-05,2.99045095307273e-05
+"FabricCoatings","Soil",0.000237135014653036,0.000135714970289387
+"FabricCoatings","Soil (MP)",0.00541876084553649,0.00129604884534819
+"FabricCoatings","Fresh water",7.13145599844561e-07,3.99954307358499e-07
+"FabricCoatings","Fresh water (MP)",0.000328950817037853,0.000136287295237731
+"FabricCoatings","Subsurface soil (MP)",0.000298598160859606,0.000220012096978026
+"FabricCoatings","Coastal and ocean water",2.0638257867191e-07,1.21598730202438e-07
+"FabricCoatings","Coastal and ocean water (MP)",3.82908842953827e-05,3.02150633419354e-05
 "Cosmetics","Soil",0,0
 "Cosmetics","Soil (MP)",0,0
 "Cosmetics","Fresh water",0,0
-"Cosmetics","Fresh water (MP)",0.0310166294846764,0.0208277078600455
-"Cosmetics","Subsurface soil (MP)",0.107487294402189,0.0615957333365569
+"Cosmetics","Fresh water (MP)",0.030655393724426,0.0212511904415862
+"Cosmetics","Subsurface soil (MP)",0.107684668387215,0.0613230026050796
 "Cosmetics","Coastal and ocean water",0,0
 "Cosmetics","Coastal and ocean water (MP)",0,0
-"ShotgunCartridges","Soil",0.614079515450427,0.225450710858561
+"ShotgunCartridges","Soil",0.614109504135358,0.222192035290801
 "ShotgunCartridges","Soil (MP)",0,0
-"ShotgunCartridges","Fresh water",0.0991063880229642,0.0408084016930258
+"ShotgunCartridges","Fresh water",0.0993807129223531,0.0405208035415651
 "ShotgunCartridges","Fresh water (MP)",0,0
 "ShotgunCartridges","Subsurface soil (MP)",0,0
-"ShotgunCartridges","Coastal and ocean water",2.0696679949028e-07,1.2167860709272e-07
+"ShotgunCartridges","Coastal and ocean water",2.05303188201763e-07,1.217494853152e-07
 "ShotgunCartridges","Coastal and ocean water (MP)",0,0
-"OtherOther","Soil",0.000240782692444771,6.96062288047893e-05
+"OtherOther","Soil",0.000239276491495888,6.90262001656589e-05
 "OtherOther","Soil (MP)",0,0
-"OtherOther","Fresh water",7.18246694696983e-07,2.01399522338273e-07
+"OtherOther","Fresh water",7.14403412104385e-07,2.03350244083697e-07
 "OtherOther","Fresh water (MP)",0,0
 "OtherOther","Subsurface soil (MP)",0,0
-"OtherOther","Coastal and ocean water",2.07849811475367e-07,6.20341725344774e-08
+"OtherOther","Coastal and ocean water",2.06131356311315e-07,6.08609267407393e-08
 "OtherOther","Coastal and ocean water (MP)",0,0
 "FishingGearOcean","Soil",0,0
 "FishingGearOcean","Soil (MP)",0,0
 "FishingGearOcean","Fresh water",0,0
 "FishingGearOcean","Fresh water (MP)",0,0
 "FishingGearOcean","Subsurface soil (MP)",0,0
-"FishingGearOcean","Coastal and ocean water",0.0418639881652367,0.013869731836313
-"FishingGearOcean","Coastal and ocean water (MP)",0.00739053147322356,0.000903344741392995
+"FishingGearOcean","Coastal and ocean water",0.0770797921444154,0.00813140308238586
+"FishingGearOcean","Coastal and ocean water (MP)",0.000206214146247886,8.50579470717651e-05
 "FishingGearInland","Soil",0,0
 "FishingGearInland","Soil (MP)",0,0
 "FishingGearInland","Fresh water",0,0
-"FishingGearInland","Fresh water (MP)",0.00369902976434371,0.000457713930521329
+"FishingGearInland","Fresh water (MP)",0.0001085727043689,5.3179715687782e-05
 "FishingGearInland","Subsurface soil (MP)",0,0
 "FishingGearInland","Coastal and ocean water",0,0
 "FishingGearInland","Coastal and ocean water (MP)",0,0
@@ -216,20 +216,20 @@
 "FishingGearAqua","Subsurface soil (MP)",0,0
 "FishingGearAqua","Coastal and ocean water",0,0
 "FishingGearAqua","Coastal and ocean water (MP)",0,0
-"ApparelPC","Soil",0.000236816075775409,0.000124856924278791
-"ApparelPC","Soil (MP)",0.00225423314684571,0.0015591466602441
-"ApparelPC","Fresh water",7.08674908051923e-07,3.68307343649133e-07
-"ApparelPC","Fresh water (MP)",0.000296875312344205,0.000168660505254796
-"ApparelPC","Subsurface soil (MP)",0.000903991561504218,0.000492923071411958
-"ApparelPC","Coastal and ocean water",2.04931894775404e-07,1.0989805869527e-07
-"ApparelPC","Coastal and ocean water (MP)",2.9629686337e-05,2.9617291088549e-05
-"HouseholdTextilesPC","Soil",0.000238695152130914,0.000109427463339146
-"HouseholdTextilesPC","Soil (MP)",0.000777877578264309,0.00071320130100735
-"HouseholdTextilesPC","Fresh water",7.09975231121823e-07,3.17011487559047e-07
-"HouseholdTextilesPC","Fresh water (MP)",3.91284040976922e-05,2.22346556867753e-05
-"HouseholdTextilesPC","Subsurface soil (MP)",8.89437923888339e-05,4.49466013468906e-05
-"HouseholdTextilesPC","Coastal and ocean water",2.0635574046292e-07,9.61227408890941e-08
-"HouseholdTextilesPC","Coastal and ocean water (MP)",1.02394305573529e-05,1.21621876463922e-05
+"ApparelPC","Soil",0.000236587254034855,0.000125543627698169
+"ApparelPC","Soil (MP)",0.00241779315738809,0.00166643697832937
+"ApparelPC","Fresh water",7.07360696281046e-07,3.68776784553784e-07
+"ApparelPC","Fresh water (MP)",0.000331579740395974,0.00018896476074175
+"ApparelPC","Subsurface soil (MP)",0.00100546996666985,0.000549600581357777
+"ApparelPC","Coastal and ocean water",2.03525332883846e-07,1.11435309211066e-07
+"ApparelPC","Coastal and ocean water (MP)",3.16945112678524e-05,3.16723480995586e-05
+"HouseholdTextilesPC","Soil",0.000238977087114675,0.000107616797682476
+"HouseholdTextilesPC","Soil (MP)",0.000866983889279567,0.000706188169929463
+"HouseholdTextilesPC","Fresh water",7.1490026711725e-07,3.17412366884921e-07
+"HouseholdTextilesPC","Fresh water (MP)",5.64383608845155e-05,2.85108321503275e-05
+"HouseholdTextilesPC","Subsurface soil (MP)",0.000142282445400728,6.93375820204605e-05
+"HouseholdTextilesPC","Coastal and ocean water",2.05539194953121e-07,9.64306404355633e-08
+"HouseholdTextilesPC","Coastal and ocean water (MP)",1.12957595357717e-05,1.1686377996313e-05
 "HygieneMedicalTextiles","Soil",0,0
 "HygieneMedicalTextiles","Soil (MP)",0,0
 "HygieneMedicalTextiles","Fresh water",0,0
@@ -237,47 +237,47 @@
 "HygieneMedicalTextiles","Subsurface soil (MP)",0,0
 "HygieneMedicalTextiles","Coastal and ocean water",0,0
 "HygieneMedicalTextiles","Coastal and ocean water (MP)",0,0
-"DisposableCleaningCloths","Soil",0.000239738164779928,0.000137847260199808
+"DisposableCleaningCloths","Soil",0.000241469852875429,0.000137448016116544
 "DisposableCleaningCloths","Soil (MP)",0,0
-"DisposableCleaningCloths","Fresh water",7.31227798656609e-05,5.87727047332487e-05
+"DisposableCleaningCloths","Fresh water",7.20031532785204e-05,5.74870170742423e-05
 "DisposableCleaningCloths","Fresh water (MP)",0,0
 "DisposableCleaningCloths","Subsurface soil (MP)",0,0
-"DisposableCleaningCloths","Coastal and ocean water",2.085074855761e-07,1.23701716160539e-07
+"DisposableCleaningCloths","Coastal and ocean water",2.0677654604735e-07,1.21145754278764e-07
 "DisposableCleaningCloths","Coastal and ocean water (MP)",0,0
-"WetWipes","Soil",0.000239904932313351,9.36792724523522e-05
+"WetWipes","Soil",0.000240211556556343,9.48234990966204e-05
 "WetWipes","Soil (MP)",0,0
-"WetWipes","Fresh water",0.00221543942305463,0.00138015708270257
+"WetWipes","Fresh water",0.00221147891652655,0.00138069284733051
 "WetWipes","Fresh water (MP)",0,0
 "WetWipes","Subsurface soil (MP)",0,0
-"WetWipes","Coastal and ocean water",2.0721485990301e-07,8.41315313549925e-08
+"WetWipes","Coastal and ocean water",2.06822291178264e-07,8.42945436733575e-08
 "WetWipes","Coastal and ocean water (MP)",0,0
-"Tampons","Soil",0.000240233726705203,8.94844389413686e-05
+"Tampons","Soil",0.000241166605994292,9.07817138171414e-05
 "Tampons","Soil (MP)",0,0
-"Tampons","Fresh water",0.00594539982019673,0.00255120214405044
+"Tampons","Fresh water",0.00590512692776907,0.00255162147683938
 "Tampons","Fresh water (MP)",0,0
 "Tampons","Subsurface soil (MP)",0,0
-"Tampons","Coastal and ocean water",2.07888210011556e-07,7.93910030918068e-08
+"Tampons","Coastal and ocean water",2.07687747379342e-07,8.03811259484312e-08
 "Tampons","Coastal and ocean water (MP)",0,0
-"PantyLiners","Soil",0.000240181261476134,0.000137748002677737
+"PantyLiners","Soil",0.000240976500902101,0.000138168296104315
 "PantyLiners","Soil (MP)",0,0
-"PantyLiners","Fresh water",0.00405615239794568,0.00310206022923907
+"PantyLiners","Fresh water",0.00401494221246454,0.00308821556611411
 "PantyLiners","Fresh water (MP)",0,0
 "PantyLiners","Subsurface soil (MP)",0,0
-"PantyLiners","Coastal and ocean water",2.08027298989439e-07,1.22751942495818e-07
+"PantyLiners","Coastal and ocean water",2.07941285440916e-07,1.23649005925512e-07
 "PantyLiners","Coastal and ocean water (MP)",0,0
-"SanitaryNapkins","Soil",0.000241742612225551,9.25192997169673e-05
+"SanitaryNapkins","Soil",0.000242134491087164,9.2956606171126e-05
 "SanitaryNapkins","Soil (MP)",0,0
-"SanitaryNapkins","Fresh water",0.00183668821479477,0.00103120555475185
+"SanitaryNapkins","Fresh water",0.00183417407098311,0.00104179066096458
 "SanitaryNapkins","Fresh water (MP)",0,0
 "SanitaryNapkins","Subsurface soil (MP)",0,0
-"SanitaryNapkins","Coastal and ocean water",2.08273949588269e-07,8.16779287594196e-08
+"SanitaryNapkins","Coastal and ocean water",2.07792945526904e-07,8.26257051291731e-08
 "SanitaryNapkins","Coastal and ocean water (MP)",0,0
-"Agrotextiles","Soil",0.00119770113245112,0.000307527240728863
-"Agrotextiles","Soil (MP)",0.0124958746943849,0.00599977600244936
-"Agrotextiles","Fresh water",7.17233281260252e-07,3.17316058075739e-07
+"Agrotextiles","Soil",0.00119550600486385,0.000306223340393273
+"Agrotextiles","Soil (MP)",0.0123595811323631,0.00595316590060997
+"Agrotextiles","Fresh water",7.18161081427758e-07,3.15028310225129e-07
 "Agrotextiles","Fresh water (MP)",0,0
 "Agrotextiles","Subsurface soil (MP)",0,0
-"Agrotextiles","Coastal and ocean water",2.07770182100557e-07,9.56863730700928e-08
+"Agrotextiles","Coastal and ocean water",2.07053995165503e-07,9.48098980513469e-08
 "Agrotextiles","Coastal and ocean water (MP)",0,0
 "MobilityTextiles","Soil",0,0
 "MobilityTextiles","Soil (MP)",0,0
@@ -286,34 +286,34 @@
 "MobilityTextiles","Subsurface soil (MP)",0,0
 "MobilityTextiles","Coastal and ocean water",0,0
 "MobilityTextiles","Coastal and ocean water (MP)",0,0
-"Geotextiles","Soil",0.0306138278046329,0.0137612513358564
+"Geotextiles","Soil",0.0307115965547219,0.013786152392029
 "Geotextiles","Soil (MP)",0,0
 "Geotextiles","Fresh water",0,0
 "Geotextiles","Fresh water (MP)",0,0
-"Geotextiles","Subsurface soil (MP)",0.0120781439031362,0.00573333113542736
+"Geotextiles","Subsurface soil (MP)",0.0121036443696458,0.00575605680452242
 "Geotextiles","Coastal and ocean water",0,0
 "Geotextiles","Coastal and ocean water (MP)",0,0
-"BuildingTextiles","Soil",0.0305546729692999,0.0132974876440755
+"BuildingTextiles","Soil",0.0305083288165424,0.0133349968855412
 "BuildingTextiles","Soil (MP)",0,0
 "BuildingTextiles","Fresh water",0,0
 "BuildingTextiles","Fresh water (MP)",0,0
 "BuildingTextiles","Subsurface soil (MP)",0,0
 "BuildingTextiles","Coastal and ocean water",0,0
 "BuildingTextiles","Coastal and ocean water (MP)",0,0
-"TechnicalHouseholdTextiles","Soil",0.000240525177815646,0.000113535663004417
-"TechnicalHouseholdTextiles","Soil (MP)",0.000778130508210462,0.000727889925413172
-"TechnicalHouseholdTextiles","Fresh water",7.17340964524285e-07,3.32228691336477e-07
-"TechnicalHouseholdTextiles","Fresh water (MP)",3.9106830649169e-05,2.30378228133759e-05
-"TechnicalHouseholdTextiles","Subsurface soil (MP)",8.87140078315641e-05,4.72704129379405e-05
-"TechnicalHouseholdTextiles","Coastal and ocean water",2.08560528900553e-07,1.01038669084736e-07
-"TechnicalHouseholdTextiles","Coastal and ocean water (MP)",1.02425999499276e-05,1.25640517480647e-05
-"TechnicalClothing","Soil",0.000236954276087204,0.000106381682563466
-"TechnicalClothing","Soil (MP)",0.00225519134840775,0.00150967454251858
-"TechnicalClothing","Fresh water",7.0921666104316e-07,3.13864801558573e-07
-"TechnicalClothing","Fresh water (MP)",0.000296036184985993,0.000144306893656152
-"TechnicalClothing","Subsurface soil (MP)",0.00090552490777968,0.000420792724556329
-"TechnicalClothing","Coastal and ocean water",2.05382839342803e-07,9.37531635300877e-08
-"TechnicalClothing","Coastal and ocean water (MP)",2.94760524042748e-05,2.66549348203027e-05
+"TechnicalHouseholdTextiles","Soil",0.000239998033789853,0.000113785161314882
+"TechnicalHouseholdTextiles","Soil (MP)",0.000869806358093353,0.000728183510231493
+"TechnicalHouseholdTextiles","Fresh water",7.19838653328847e-07,3.37744107895719e-07
+"TechnicalHouseholdTextiles","Fresh water (MP)",5.63832835130553e-05,2.9589097699752e-05
+"TechnicalHouseholdTextiles","Subsurface soil (MP)",0.000142166930999022,7.30948978586533e-05
+"TechnicalHouseholdTextiles","Coastal and ocean water",2.07126119652264e-07,1.02913538080803e-07
+"TechnicalHouseholdTextiles","Coastal and ocean water (MP)",1.13222331334845e-05,1.22167041053204e-05
+"TechnicalClothing","Soil",0.000238695111735824,0.000107039085933555
+"TechnicalClothing","Soil (MP)",0.00241919756864251,0.00161221349319996
+"TechnicalClothing","Fresh water",7.14779747907854e-07,3.1669962106314e-07
+"TechnicalClothing","Fresh water (MP)",0.000332587744395046,0.000165649308883825
+"TechnicalClothing","Subsurface soil (MP)",0.00100480044263608,0.00047016876791924
+"TechnicalClothing","Coastal and ocean water",2.04758340253509e-07,9.40704106864833e-08
+"TechnicalClothing","Coastal and ocean water (MP)",3.16297000744201e-05,2.82168942162753e-05
 "OtherTechnicalTextiles","Soil",NA,NA
 "OtherTechnicalTextiles","Soil (MP)",NA,NA
 "OtherTechnicalTextiles","Fresh water",NA,NA
@@ -321,10 +321,10 @@
 "OtherTechnicalTextiles","Subsurface soil (MP)",NA,NA
 "OtherTechnicalTextiles","Coastal and ocean water",NA,NA
 "OtherTechnicalTextiles","Coastal and ocean water (MP)",NA,NA
-"Post-consumer processes","Soil",0.00256651258689512,0.00118209805202987
-"Post-consumer processes","Soil (MP)",8.59072622327589e-05,2.31838529381423e-05
+"Post-consumer processes","Soil",0.00291783018384834,0.00133892470617067
+"Post-consumer processes","Soil (MP)",0.000110057927851737,2.59890923222716e-05
 "Post-consumer processes","Fresh water",0,0
-"Post-consumer processes","Fresh water (MP)",1.81377054463037e-05,9.25300536911941e-06
-"Post-consumer processes","Subsurface soil (MP)",5.78752608846991e-05,2.90839425658023e-05
+"Post-consumer processes","Fresh water (MP)",2.6980933779837e-05,1.21408555119594e-05
+"Post-consumer processes","Subsurface soil (MP)",7.30303902456389e-05,3.47115001854562e-05
 "Post-consumer processes","Coastal and ocean water",0,0
-"Post-consumer processes","Coastal and ocean water (MP)",4.01929441230028e-07,2.62563981255443e-07
+"Post-consumer processes","Coastal and ocean water (MP)",5.18661462712763e-07,3.19719367511111e-07

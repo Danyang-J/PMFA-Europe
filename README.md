@@ -29,7 +29,7 @@ The framework repository contains a simplified model and a synthetic input datas
 
 The geographical scope comprises the 27 Member States of the European Union, Norway, Switzerland, and the United Kingdom. Results are calculated for each of the 30 modeled countries and are additionally aggregated across the complete modeled region. The regional aggregate is identified as `EU` in the model outputs.
 
-The revised workflow and heatmaps use `Input/20261119_FeedData.xlsx`. The other archived outputs were generated with `Input/20260618_FeedData.xlsx`. The data sources, proxy assumptions, geographical adaptations, and uncertainty distributions should be interpreted together with the methods and supporting information of the associated study.
+The model inputs used for the results in this repository are in `Input/FeedData.xlsx`. The data sources, proxy assumptions, geographical adaptations, and uncertainty distributions should be interpreted together with the methods and supporting information of the associated study.
 
 ## Repository structure
 
@@ -52,8 +52,7 @@ The revised workflow and heatmaps use `Input/20261119_FeedData.xlsx`. The other 
 │   ├── TC_Textiles.R
 │   └── functions.needed*.R
 ├── Input/
-│   ├── 20261119_FeedData.xlsx
-│   └── 20260618_FeedData.xlsx
+│   └── FeedData.xlsx
 ├── Results/
 │   ├── Graphs/
 │   └── Tables/
@@ -134,12 +133,12 @@ The relative file paths used by the scripts assume that the current working dire
 To use another workbook, place it in `Input/` and change the following setting in `Code/00_MasterScript.R`:
 
 ``` r
-excel.file <- "20261119_FeedData.xlsx"
+excel.file <- "FeedData.xlsx"
 ```
 
 ## Input data
 
-`Input/20261119_FeedData.xlsx` contains the input data used for the European model application.
+`Input/FeedData.xlsx` contains the input data used for the European model application.
 
 | Worksheet | Content |
 |----|----|

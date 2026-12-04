@@ -212,7 +212,6 @@ clean_name <- function(x) {
 
 #### Load data #################################################################
 
-EM_data <- read.csv("Results/Tables/EM/EM_agg_lifecycle.csv")
 EM_percap_data <- read.csv("Results/Tables/EM/EM_agg_percap_lifecycle.csv")
 EM_EOL_percap_data <- read.csv("Results/Tables/EM/EM_agg_EOL_percap.csv")
 
@@ -539,7 +538,7 @@ maps_export <- maps_country_names %>%
   ) %>%
   left_join(
     summarise_mean_sd(
-      EM_percap_data,
+      EM_EOL_percap_data %>% filter(dest == "Release"),
       "Total_MP_MaP_mean_g_cap",
       "Total_MP_MaP_sd_g_cap"
     ),

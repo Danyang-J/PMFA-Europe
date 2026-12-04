@@ -47,7 +47,7 @@ country_df <- bind_rows(lapply(seq_along(files), function(i) {
   )
 }))
 
-source("Code/heatmap_exact_uncertainty.R")
+source("Code/functions.needed.analysis.R")
 exact_tot <- load_heatmap_exact_emissions(country_df$country, excel.file = excel.file)$total
 exact_sd <- exact_tot %>%
   dplyr::select(country, phase, tot_sd) %>%
